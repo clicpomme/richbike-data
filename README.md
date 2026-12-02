@@ -10,6 +10,8 @@ Ce repo contient les données de composants vélo pour l'onglet Spécifications 
 - microshift.json - 14 groupes (catalogue 2025)
 - sunrace.json - 24 entrées (groupe MZ, cassettes)
 - kmc.json - 34 chaînes (catalogue 2025-2026)
+- campagnolo.json - 4 groupes 13 vitesses (Super Record 13, Record 13, Ekar, Ekar GT)
+- campagnolo.json - 4 groupes 13 vitesses (Super Record 13, Record 13, Ekar, Ekar GT)
 
 Dernière mise à jour: décembre 2026 (v10.0). Sources: catalogue SHIMANO Genuine Parts 2026, catalogue microSHIFT 2025, catalogue KMC 2025-2026, fiches SRAM et SunRace.
 
@@ -19,7 +21,7 @@ Dernière mise à jour: décembre 2026 (v10.0). Sources: catalogue SHIMANO Genui
 2. Cliquer sur l'icône ✏️ (Edit)
 3. Modifier le JSON
 4. Cliquer sur "Commit changes"
-5. Augmenter le numéro `?v=` dans le HTML (fonction `loadComponentsData`) pour forcer le rechargement
+5. Augmenter le numéro `?v=` (actuellement 10.1) dans le HTML (fonction `loadComponentsData`) pour forcer le rechargement
 
 ## ⚠️ Important
 

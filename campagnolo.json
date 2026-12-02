@@ -1,0 +1,255 @@
+{
+  "Super Record 13 (2x13 sans fil)": {
+    "speeds": 13,
+    "category": "Route",
+    "crank": {
+      "partNumber": "Super Record 13",
+      "chainrings": [
+        "45-29",
+        "48-32",
+        "50-34",
+        "52-36",
+        "53-39",
+        "54-39",
+        "55-39"
+      ],
+      "bcd": "Spider 4 bras",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "13v"
+    },
+    "cassette": {
+      "partNumber": "Super Record 13",
+      "options": [
+        "10-29",
+        "10-33",
+        "11-32",
+        "11-36"
+      ],
+      "speeds": "13v",
+      "technology": "10-33: 10-11-12-13-14-15-16-18-20-23-26-29-33",
+      "freehubType": "N3W (Campagnolo)",
+      "note": "Version Ultra titane: 10-33 / 10-36"
+    },
+    "chain": {
+      "partNumber": "Super Record 13",
+      "technology": "13v Campagnolo"
+    },
+    "rdRear": {
+      "partNumber": "Super Record 13",
+      "cageLength": "Clutch",
+      "maxCassette": "36t",
+      "capacity": {
+        "maxCassette": "36t",
+        "minCassette": "10t"
+      },
+      "type": "Électronique sans fil",
+      "note": "Version Super Record X 1x gravel: cassette 48t"
+    },
+    "rdFront": {
+      "partNumber": "Super Record 13",
+      "mounting": "Braze-on",
+      "chainrings": "2x (double)",
+      "type": "Électronique sans fil"
+    },
+    "shifters": {
+      "partNumber": "Super Record 13 Ergopower",
+      "type": "Shift-brake sans fil, bouton pouce",
+      "speed": "13v"
+    },
+    "brakes": {
+      "partNumber": "Super Record 13",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat mount",
+      "rotor": "140/160mm"
+    }
+  },
+  "Record 13 (2026)": {
+    "speeds": 13,
+    "category": "Route / All Road / Gravel",
+    "crank": {
+      "partNumber": "Record 13",
+      "chainrings": [
+        "45-29",
+        "48-32",
+        "50-34",
+        "52-36",
+        "53-39",
+        "54-39",
+        "55-39",
+        "1x 38-52T"
+      ],
+      "bcd": "Spider 4 bras",
+      "compatibility": "13v, ligne de chaîne 1x 45,8mm"
+    },
+    "cassette": {
+      "partNumber": "Record 13",
+      "options": [
+        "10-33",
+        "11-36",
+        "10-48"
+      ],
+      "speeds": "13v",
+      "technology": "Même étagement que Super Record 13",
+      "freehubType": "N3W (Campagnolo)",
+      "note": "10-48: seulement avec le dérailleur Record X gravel"
+    },
+    "chain": {
+      "partNumber": "Record 13",
+      "technology": "13v Campagnolo"
+    },
+    "rdRear": {
+      "partNumber": "Record 13 / Record X (Nano Clutch)",
+      "cageLength": "Standard / X (cage longue gravel)",
+      "maxCassette": "36t (Record) / 48t (Record X)",
+      "capacity": {
+        "maxCassette": "36t (Record) / 48t (Record X)",
+        "minCassette": "10t"
+      },
+      "type": "Électronique sans fil"
+    },
+    "shifters": {
+      "partNumber": "Record 13 Ergopower",
+      "type": "Shift-brake sans fil",
+      "speed": "13v",
+      "note": "Entièrement compatible avec Super Record 13"
+    }
+  },
+  "Ekar (1x13)": {
+    "speeds": 13,
+    "category": "Gravel",
+    "crank": {
+      "partNumber": "Ekar (carbone)",
+      "chainrings": [
+        "38T",
+        "40T",
+        "42T",
+        "44T"
+      ],
+      "bcd": "123mm",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "1x13"
+    },
+    "cassette": {
+      "partNumber": "Ekar",
+      "options": [
+        "9-36",
+        "9-42",
+        "10-44"
+      ],
+      "speeds": "13v",
+      "weight": "340g (9-36) / 390g (9-42) / 410g (10-44)",
+      "technology": "Pignons acier",
+      "freehubType": "N3W (Campagnolo)"
+    },
+    "chain": {
+      "partNumber": "Ekar C13",
+      "links": "118",
+      "weight": "242g (118 maillons)",
+      "technology": "Chaîne 13v spécifique, 0,25mm plus étroite que la 12v Campagnolo",
+      "note": "Goupille classique ou C-Link"
+    },
+    "rdRear": {
+      "partNumber": "Ekar",
+      "weight": "275g",
+      "cageLength": "Unique (toutes cassettes Ekar)",
+      "maxCassette": "44t",
+      "capacity": {
+        "maxCassette": "44t",
+        "minCassette": "9t"
+      },
+      "type": "Mécanique",
+      "clutch": true,
+      "note": "Non compatible avec la cassette 10-48 (Ekar GT)"
+    },
+    "shifters": {
+      "partNumber": "Ekar Ergopower",
+      "type": "Ergopower mécanique hydraulique",
+      "speed": "13v",
+      "weight": "420g (paire avec durites)"
+    },
+    "brakes": {
+      "partNumber": "Ekar",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat mount",
+      "rotor": "140/160mm"
+    }
+  },
+  "Ekar GT (1x13)": {
+    "speeds": 13,
+    "category": "Gravel",
+    "crank": {
+      "partNumber": "Ekar GT (alu)",
+      "chainrings": [
+        "36T",
+        "38T",
+        "40T",
+        "42T",
+        "44T"
+      ],
+      "bcd": "104mm (4 vis)",
+      "cranklengths": [
+        "170",
+        "172.5",
+        "175"
+      ],
+      "weight": "850g (172.5mm, 38T)",
+      "compatibility": "1x13, facteur Q 151mm",
+      "note": "Plateaux non compatibles Ekar (BCD différent)"
+    },
+    "cassette": {
+      "partNumber": "Ekar GT",
+      "options": [
+        "9-36",
+        "9-42",
+        "10-44",
+        "10-48"
+      ],
+      "speeds": "13v",
+      "weight": "340g (9-36) / 380g (9-42) / 400g (10-44) / 435g (10-48)",
+      "freehubType": "N3W (Campagnolo)"
+    },
+    "chain": {
+      "partNumber": "Ekar C13",
+      "links": "118",
+      "weight": "242g (118 maillons)",
+      "technology": "Chaîne 13v spécifique, 0,25mm plus étroite que la 12v Campagnolo",
+      "note": "Même chaîne que Ekar"
+    },
+    "rdRear": {
+      "partNumber": "Ekar GT",
+      "weight": "310g",
+      "cageLength": "Cage 21mm plus longue que Ekar",
+      "maxCassette": "48t",
+      "capacity": {
+        "max": "39T",
+        "maxCassette": "48t",
+        "minCassette": "9t"
+      },
+      "type": "Mécanique",
+      "clutch": true,
+      "note": "Accepte toutes les cassettes 9-36 à 10-48"
+    },
+    "shifters": {
+      "partNumber": "Ekar GT Ergopower",
+      "type": "Ergopower mécanique hydraulique",
+      "speed": "13v",
+      "weight": "230g (droite) / 170g (gauche)"
+    },
+    "brakes": {
+      "partNumber": "Ekar GT",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat mount",
+      "rotor": "140/160mm"
+    }
+  }
+}
