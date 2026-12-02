@@ -1,8 +1,9 @@
 {
-  "Ultegra R8100": {
+  "Dura-Ace R9200 / R9270 Di2": {
     "speeds": 12,
+    "category": "Route",
     "crank": {
-      "partNumber": "FC-R8100",
+      "partNumber": "FC-R9200",
       "chainrings": [
         "54-40",
         "52-36",
@@ -10,134 +11,678 @@
       ],
       "bcd": "110mm asymétrique",
       "cranklengths": [
+        "160",
+        "165",
+        "170",
+        "172.5",
+        "175",
+        "177.5"
+      ],
+      "weight": "686g",
+      "compatibility": "12v",
+      "axleType": "Hollowtech II 24mm"
+    },
+    "cassette": {
+      "partNumber": "CS-R9200-12",
+      "options": [
+        "11-30",
+        "11-34"
+      ],
+      "speeds": "12v",
+      "weight": "223g (11-30) / 253g (11-34)",
+      "technology": "Hyperglide+",
+      "freehubType": "HG L2 (route 12v)"
+    },
+    "bb": {
+      "partNumber": "BB-R9100",
+      "standard": "BSA 68mm / Italien 70mm",
+      "axle": "24mm"
+    },
+    "chain": {
+      "partNumber": "CN-M9100",
+      "links": "116 / 126 / 138",
+      "weight": "242g",
+      "technology": "Hyperglide+ 12v, SIL-TEC, Quick-Link SM-CN910-12"
+    },
+    "rdRear": {
+      "partNumber": "RD-R9250",
+      "weight": "215g",
+      "cageLength": "Short/Medium",
+      "maxCassette": "34t",
+      "capacity": {
+        "maxCassette": "34t",
+        "minCassette": "11t"
+      },
+      "type": "Di2 électronique"
+    },
+    "rdFront": {
+      "partNumber": "FD-R9250",
+      "weight": "90g",
+      "mounting": "Braze-on",
+      "capacity": "16T",
+      "chainrings": "2x (double)",
+      "type": "Di2 électronique"
+    },
+    "shifters": {
+      "partNumber": "ST-R9270",
+      "type": "Di2 semi-sans-fil (disque)",
+      "speed": "12v",
+      "note": "Version jante: ST-R9250"
+    },
+    "brakes": {
+      "partNumber": "BR-R9270",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat mount",
+      "pads": "K05Ti-RX (résine) / K04Ti-MX (métal)",
+      "rotor": "140/160mm",
+      "note": "Version jante: BR-R9200, patins R55C4"
+    }
+  },
+  "Ultegra R8100 / R8170 Di2": {
+    "speeds": 12,
+    "category": "Route",
+    "crank": {
+      "partNumber": "FC-R8100",
+      "chainrings": [
+        "52-36",
+        "50-34"
+      ],
+      "bcd": "110mm asymétrique",
+      "cranklengths": [
+        "160",
+        "165",
+        "170",
+        "172.5",
+        "175",
+        "177.5"
+      ],
+      "weight": "703g",
+      "compatibility": "12v",
+      "axleType": "Hollowtech II 24mm"
+    },
+    "cassette": {
+      "partNumber": "CS-R8101-12",
+      "options": [
+        "11-30",
+        "11-34"
+      ],
+      "speeds": "12v",
+      "weight": "291g (11-30) / 345g (11-34)",
+      "technology": "Hyperglide+",
+      "freehubType": "HG L2 (route 12v)"
+    },
+    "bb": {
+      "partNumber": "SM-BBR60",
+      "standard": "BSA 68mm / Italien 70mm",
+      "axle": "24mm"
+    },
+    "chain": {
+      "partNumber": "CN-M8100",
+      "links": "116 / 126 / 138",
+      "weight": "252g",
+      "technology": "Hyperglide+ 12v, Quick-Link SM-CN910-12"
+    },
+    "rdRear": {
+      "partNumber": "RD-R8150",
+      "cageLength": "Short/Medium",
+      "maxCassette": "34t",
+      "capacity": {
+        "maxCassette": "34t",
+        "minCassette": "11t"
+      },
+      "type": "Di2 électronique"
+    },
+    "rdFront": {
+      "partNumber": "FD-R8150",
+      "mounting": "Braze-on",
+      "capacity": "16T",
+      "chainrings": "2x (double)",
+      "type": "Di2 électronique"
+    },
+    "shifters": {
+      "partNumber": "ST-R8170",
+      "type": "Di2 semi-sans-fil (disque)",
+      "speed": "12v",
+      "note": "Version jante: ST-R8150"
+    },
+    "brakes": {
+      "partNumber": "BR-R8170",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat mount",
+      "pads": "L05A-RF / K05S-RX (résine), L04C-MF / K04S-MX (métal)",
+      "rotor": "140/160mm",
+      "note": "Version jante: BR-R8100, patins R55C4"
+    }
+  },
+  "105 R7100 (mécanique)": {
+    "speeds": 12,
+    "category": "Route",
+    "crank": {
+      "partNumber": "FC-R7100",
+      "chainrings": [
+        "52-36",
+        "50-34"
+      ],
+      "bcd": "110mm asymétrique",
+      "cranklengths": [
+        "160",
         "165",
         "170",
         "172.5",
         "175"
       ],
-      "weight": "703g",
-      "compatibility": "12v"
+      "weight": "752g",
+      "compatibility": "12v",
+      "axleType": "Hollowtech II 24mm"
     },
     "cassette": {
-      "partNumber": "CS-R8100",
+      "partNumber": "CS-R7101-12",
       "options": [
-        "11-30",
-        "11-34",
-        "12-28"
+        "11-34"
       ],
       "speeds": "12v",
-      "weight": "293g",
-      "technology": "Hyperglide+"
+      "weight": "361g",
+      "technology": "Hyperglide",
+      "freehubType": "HG L2 (route 12v)",
+      "note": "11-36: CS-HG710-12 (391g)"
     },
     "bb": {
-      "partNumber": "SM-BB8100",
-      "standard": "BSA 68/70mm",
-      "axle": "24mm",
-      "weight": "74g"
+      "partNumber": "SM-BBR60",
+      "standard": "BSA 68mm / Italien 70mm",
+      "axle": "24mm"
     },
     "chain": {
-      "partNumber": "CN-M9100",
-      "links": "126",
-      "weight": "242g",
-      "technology": "HG+ 12v"
+      "partNumber": "CN-M7100",
+      "links": "116 / 126 / 138",
+      "weight": "252g",
+      "technology": "Hyperglide+ 12v, Quick-Link SM-CN910-12"
     },
     "rdRear": {
-      "partNumber": "RD-R8100",
-      "weight": "227g",
+      "partNumber": "RD-R7100",
+      "weight": "262g",
       "cageLength": "Short/Medium",
-      "maxCassette": "34t",
+      "maxCassette": "36t",
       "capacity": {
-        "max": "34t",
-        "maxCassette": "34t",
+        "maxCassette": "36t",
         "minCassette": "11t"
       },
       "type": "Mécanique"
     },
     "rdFront": {
-      "partNumber": "FD-R8100",
-      "weight": "95g",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
+      "partNumber": "FD-R7100",
+      "weight": "107g",
+      "mounting": "Braze-on",
       "capacity": "16T",
+      "chainrings": "2x (double)",
       "type": "Mécanique"
     },
     "shifters": {
-      "partNumber": "ST-R8170",
-      "weight": "280g (paire)",
+      "partNumber": "ST-R7120",
+      "type": "STI mécanique hydraulique",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "BR-R7170",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat mount",
+      "pads": "L05A-RF / K05S-RX (résine), L04C-MF / K04S-MX (métal)",
+      "rotor": "140/160mm"
+    }
+  },
+  "105 R7150 / R7170 Di2": {
+    "speeds": 12,
+    "category": "Route",
+    "crank": {
+      "partNumber": "FC-R7100",
+      "chainrings": [
+        "52-36",
+        "50-34"
+      ],
+      "bcd": "110mm asymétrique",
+      "cranklengths": [
+        "160",
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "weight": "752g",
+      "compatibility": "12v"
+    },
+    "cassette": {
+      "partNumber": "CS-R7101-12",
+      "options": [
+        "11-34"
+      ],
+      "speeds": "12v",
+      "weight": "361g",
+      "technology": "Hyperglide",
+      "freehubType": "HG L2 (route 12v)",
+      "note": "11-36: CS-HG710-12 (391g)"
+    },
+    "chain": {
+      "partNumber": "CN-M7100",
+      "links": "116 / 126 / 138",
+      "weight": "252g",
+      "technology": "Hyperglide+ 12v"
+    },
+    "rdRear": {
+      "partNumber": "RD-R7150",
+      "weight": "279g",
+      "cageLength": "Short/Medium",
+      "maxCassette": "36t",
+      "capacity": {
+        "maxCassette": "36t",
+        "minCassette": "11t"
+      },
       "type": "Di2 électronique"
     },
-    "brakes": {
-      "partNumber": "BR-R8100",
-      "type": "Rim brake (étrier sur jante)",
-      "mounting": "Direct mount / Standard",
-      "weight": "155g (avant)",
-      "activation": "Câble mécanique"
-    }
-  },
-  "Ultegra R8170 (Di2)": {
-    "speeds": 12,
-    "rdRear": {
-      "partNumber": "RD-R8150-Di2",
-      "weight": "227g",
-      "cageLength": "Short/Medium",
-      "maxCassette": "34t",
-      "type": "Di2 électronique",
-      "capacity": {
-        "max": "34t",
-        "maxCassette": "34t",
-        "minCassette": "11t"
-      }
-    },
     "rdFront": {
-      "partNumber": "FD-R8150",
-      "weight": "95g",
-      "mounting": "Braze-on / Band",
-      "type": "Di2 électronique",
-      "chainrings": "2x (double)",
-      "capacity": "16T"
-    },
-    "brakes": {
-      "partNumber": "BR-R8170",
-      "type": "Hydraulique à disque",
-      "rotor": "140/160mm",
-      "weight": "350g (paire)",
-      "technology": "Servo Wave"
-    }
-  },
-  "Ultegra R8070": {
-    "speeds": 11,
-    "rdRear": {
-      "partNumber": "RD-R8000",
-      "weight": "210g",
-      "cageLength": "Short (SS)",
-      "maxCassette": "34t",
-      "type": "Mécanique",
-      "capacity": {
-        "max": "34t",
-        "maxCassette": "34t",
-        "minCassette": "11t"
-      }
-    },
-    "rdFront": {
-      "partNumber": "FD-R8000",
-      "weight": "92g",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
+      "partNumber": "FD-R7150",
+      "weight": "124g",
+      "mounting": "Braze-on",
       "capacity": "16T",
+      "chainrings": "2x (double)",
+      "type": "Di2 électronique"
+    },
+    "shifters": {
+      "partNumber": "ST-R7170",
+      "type": "Di2 semi-sans-fil (disque)",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "BR-R7170",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat mount",
+      "pads": "L05A-RF / K05S-RX (résine), L04C-MF / K04S-MX (métal)",
+      "rotor": "140/160mm"
+    }
+  },
+  "GRX RX820 (12v)": {
+    "speeds": 12,
+    "category": "Gravel",
+    "crank": {
+      "partNumber": "FC-RX820-2 / FC-RX820-1",
+      "chainrings": [
+        "48-31",
+        "40T",
+        "42T"
+      ],
+      "bcd": "110mm asymétrique (2x)",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "weight": "732g (48-31)",
+      "compatibility": "12v gravel"
+    },
+    "cassette": {
+      "partNumber": "CS-R8101-12 / CS-HG710-12 / CS-M8100-12",
+      "options": [
+        "11-34",
+        "11-36",
+        "10-45",
+        "10-51"
+      ],
+      "speeds": "12v",
+      "technology": "Hyperglide+",
+      "freehubType": "HG L2 (2x) / MICRO SPLINE (1x)",
+      "note": "2x: 11-34 ou 11-36. 1x: 10-45 ou 10-51 MICRO SPLINE"
+    },
+    "chain": {
+      "partNumber": "CN-M8100",
+      "links": "116 / 126 / 138",
+      "weight": "252g",
+      "technology": "Hyperglide+ 12v"
+    },
+    "rdRear": {
+      "partNumber": "RD-RX820 (2x) / RD-RX822-SGS (1x)",
+      "cageLength": "GS (2x) / SGS (1x)",
+      "maxCassette": "36t (2x) / 51t (1x)",
+      "capacity": {
+        "maxCassette": "36t (2x) / 51t (1x)",
+        "minCassette": "10t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "rdFront": {
+      "partNumber": "FD-RX820",
+      "weight": "110g",
+      "mounting": "Braze-on",
+      "capacity": "17T",
+      "chainrings": "2x (double)",
       "type": "Mécanique"
     },
+    "shifters": {
+      "partNumber": "ST-RX820",
+      "type": "STI mécanique hydraulique",
+      "speed": "12v"
+    },
     "brakes": {
-      "partNumber": "BR-R8070",
+      "partNumber": "BR-RX820",
       "type": "Hydraulique à disque",
-      "activation": "Huile hydraulique",
-      "brakeSurface": "Rotor (disque)",
-      "rotor": "140/160mm",
-      "weight": "365g (paire)",
-      "technology": "Flat mount"
+      "mounting": "Flat mount",
+      "pads": "L05A-RF / K05S-RX (résine), L04C-MF / K04S-MX (métal)",
+      "rotor": "140/160mm"
+    }
+  },
+  "GRX RX610 (12v)": {
+    "speeds": 12,
+    "category": "Gravel",
+    "crank": {
+      "partNumber": "FC-RX610-2 / FC-RX610-1",
+      "chainrings": [
+        "46-30",
+        "38T",
+        "40T"
+      ],
+      "bcd": "110mm asymétrique (2x)",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "12v gravel"
+    },
+    "cassette": {
+      "partNumber": "CS-HG710-12 / CS-M7100-12",
+      "options": [
+        "11-36",
+        "10-45",
+        "10-51"
+      ],
+      "speeds": "12v",
+      "technology": "Hyperglide+",
+      "freehubType": "HG L2 (2x) / MICRO SPLINE (1x)"
+    },
+    "chain": {
+      "partNumber": "CN-M7100",
+      "links": "116 / 126 / 138",
+      "weight": "252g",
+      "technology": "Hyperglide+ 12v"
+    },
+    "rdRear": {
+      "partNumber": "RD-RX820 (2x) / RD-RX822-SGS (1x)",
+      "cageLength": "GS (2x) / SGS (1x)",
+      "maxCassette": "36t (2x) / 51t (1x)",
+      "capacity": {
+        "maxCassette": "36t (2x) / 51t (1x)",
+        "minCassette": "10t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "rdFront": {
+      "partNumber": "FD-RX820",
+      "weight": "110g",
+      "mounting": "Braze-on",
+      "capacity": "17T",
+      "chainrings": "2x (double)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "ST-RX610",
+      "type": "STI mécanique hydraulique",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "BR-RX820",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat mount",
+      "pads": "L05A-RF / K05S-RX (résine), L04C-MF / K04S-MX (métal)",
+      "rotor": "140/160mm"
+    }
+  },
+  "GRX RX810 (11v)": {
+    "speeds": 11,
+    "category": "Gravel",
+    "crank": {
+      "partNumber": "FC-RX810-2 / FC-RX810-1",
+      "chainrings": [
+        "48-31",
+        "40T",
+        "42T"
+      ],
+      "bcd": "110/80mm (2x)",
+      "cranklengths": [
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "11v gravel"
+    },
+    "cassette": {
+      "partNumber": "CS-HG800-11 / CS-R8000 / CS-M8000",
+      "options": [
+        "11-30",
+        "11-32",
+        "11-34",
+        "11-40",
+        "11-42"
+      ],
+      "speeds": "11v",
+      "weight": "335g (11-34 HG800)",
+      "technology": "HG-EV",
+      "freehubType": "HG L (2x) / HG M (1x)"
+    },
+    "chain": {
+      "partNumber": "CN-HG701-11",
+      "links": "116 / 126 / 138",
+      "weight": "257g",
+      "technology": "HG-X11, SIL-TEC"
+    },
+    "rdRear": {
+      "partNumber": "RD-RX810 (2x) / RD-RX812 (1x)",
+      "cageLength": "GS",
+      "maxCassette": "34t (2x) / 42t (1x)",
+      "capacity": {
+        "maxCassette": "34t (2x) / 42t (1x)",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "rdFront": {
+      "partNumber": "FD-RX810",
+      "mounting": "Braze-on",
+      "capacity": "17T",
+      "chainrings": "2x (double)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "ST-RX810",
+      "type": "STI mécanique hydraulique",
+      "speed": "11v"
+    },
+    "brakes": {
+      "partNumber": "BR-RX810",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat mount",
+      "pads": "L05A-RF / K05S-RX (résine), L04C-MF / K04S-MX (métal)",
+      "rotor": "140/160mm"
+    }
+  },
+  "GRX RX600 / RX400": {
+    "speeds": 10,
+    "category": "Gravel",
+    "crank": {
+      "partNumber": "FC-RX600-10 / FC-RX600-11",
+      "chainrings": [
+        "46-30",
+        "40T (1x)"
+      ],
+      "bcd": "110/80mm",
+      "cranklengths": [
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "10v (RX400) / 11v (RX600)"
+    },
+    "cassette": {
+      "partNumber": "CS-HG500-10",
+      "options": [
+        "11-32",
+        "11-34"
+      ],
+      "speeds": "10v",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "chain": {
+      "partNumber": "CN-HG54",
+      "links": "116",
+      "weight": "273g",
+      "technology": "HG-X 10v"
+    },
+    "rdRear": {
+      "partNumber": "RD-RX400",
+      "cageLength": "GS",
+      "maxCassette": "36t",
+      "capacity": {
+        "maxCassette": "36t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "shifters": {
+      "partNumber": "ST-RX400 (10v) / ST-RX600 (11v)",
+      "type": "STI mécanique hydraulique",
+      "speed": "10v / 11v"
+    },
+    "brakes": {
+      "partNumber": "BR-RX400",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat mount",
+      "pads": "L05A-RF / K05S-RX (résine), L04C-MF / K04S-MX (métal)",
+      "rotor": "140/160mm"
+    }
+  },
+  "Dura-Ace R9100": {
+    "speeds": 11,
+    "category": "Route",
+    "crank": {
+      "partNumber": "FC-R9100",
+      "chainrings": [
+        "55-42",
+        "54-42",
+        "53-39",
+        "52-36",
+        "50-34"
+      ],
+      "bcd": "110mm",
+      "cranklengths": [
+        "165",
+        "167.5",
+        "170",
+        "172.5",
+        "175",
+        "177.5",
+        "180"
+      ],
+      "weight": "683g",
+      "compatibility": "11v"
+    },
+    "cassette": {
+      "partNumber": "CS-R9100",
+      "options": [
+        "11-25",
+        "11-28",
+        "11-30",
+        "12-25",
+        "12-28"
+      ],
+      "speeds": "11v",
+      "weight": "175g (11-25) / 211g (11-30)",
+      "technology": "HG-EV",
+      "freehubType": "HG L"
+    },
+    "bb": {
+      "partNumber": "BB-R9100",
+      "standard": "BSA 68mm / Italien 70mm",
+      "axle": "24mm"
+    },
+    "chain": {
+      "partNumber": "CN-HG901-11",
+      "links": "116 / 138",
+      "weight": "247g",
+      "technology": "HG-X11, SIL-TEC, Quick-Link SM-CN900-11"
+    },
+    "rdRear": {
+      "partNumber": "RD-R9100-SS",
+      "weight": "166g",
+      "cageLength": "Short (SS)",
+      "maxCassette": "30t",
+      "capacity": {
+        "maxCassette": "30t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "rdFront": {
+      "partNumber": "FD-R9100",
+      "weight": "87g",
+      "mounting": "Braze-on",
+      "capacity": "16T",
+      "chainrings": "2x (double)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "ST-R9100",
+      "type": "STI mécanique",
+      "speed": "11v"
+    },
+    "brakes": {
+      "partNumber": "BR-R9100",
+      "type": "Étrier sur jante",
+      "mounting": "Standard / Direct mount",
+      "pads": "R55C4 (cartouche)",
+      "weight": "145g (avant)"
+    }
+  },
+  "Dura-Ace R9150 / R9170 Di2": {
+    "speeds": 11,
+    "category": "Route",
+    "rdRear": {
+      "partNumber": "RD-R9150",
+      "weight": "166g",
+      "cageLength": "Short (SS)",
+      "maxCassette": "30t",
+      "capacity": {
+        "maxCassette": "30t",
+        "minCassette": "11t"
+      },
+      "type": "Di2 électronique"
+    },
+    "rdFront": {
+      "partNumber": "FD-R9150",
+      "weight": "87g",
+      "mounting": "Braze-on",
+      "capacity": "16T",
+      "chainrings": "2x (double)",
+      "type": "Di2 électronique"
+    },
+    "shifters": {
+      "partNumber": "ST-R9170 (disque) / ST-R9150 (jante)",
+      "type": "Di2 filaire",
+      "speed": "11v"
+    },
+    "brakes": {
+      "partNumber": "BR-R9170",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat mount",
+      "pads": "K05Ti-RX (résine) / K04Ti-MX (métal)",
+      "rotor": "140/160mm"
     }
   },
   "Ultegra R8000": {
     "speeds": 11,
+    "category": "Route",
     "crank": {
       "partNumber": "FC-R8000",
       "chainrings": [
@@ -165,34 +710,32 @@
         "11-28",
         "11-30",
         "11-32",
-        "11-34",
         "12-25",
         "14-28"
       ],
       "speeds": "11v",
-      "weight": "232g",
-      "technology": "HG-EV"
+      "weight": "232g (11-25) / 292g (11-32)",
+      "technology": "HG-EV",
+      "freehubType": "HG L",
+      "note": "11-34: CS-HG800-11 (335g)"
     },
     "bb": {
-      "partNumber": "SM-BB8000",
-      "standard": "BSA 68/70mm",
-      "axle": "24mm",
-      "weight": "74g"
+      "partNumber": "SM-BBR60",
+      "standard": "BSA 68mm / Italien 70mm",
+      "axle": "24mm"
     },
     "chain": {
-      "partNumber": "CN-HG701",
-      "links": "116",
+      "partNumber": "CN-HG701-11",
+      "links": "116 / 126 / 138",
       "weight": "257g",
-      "technology": "HG-EV 11v"
+      "technology": "HG-X11, SIL-TEC, Quick-Link SM-CN900-11"
     },
     "rdRear": {
-      "partNumber": "RD-R8000",
-      "weight": "184g",
-      "cageLength": "Short",
-      "maxCassette": "32t",
+      "partNumber": "RD-R8000-SS / -GS",
+      "cageLength": "SS / GS",
+      "maxCassette": "30t (SS) / 34t (GS)",
       "capacity": {
-        "max": "32t",
-        "maxCassette": "32t",
+        "maxCassette": "30t (SS) / 34t (GS)",
         "minCassette": "11t"
       },
       "type": "Mécanique"
@@ -200,61 +743,1382 @@
     "rdFront": {
       "partNumber": "FD-R8000",
       "weight": "92g",
-      "mounting": "Braze-on"
+      "mounting": "Braze-on",
+      "capacity": "16T",
+      "chainrings": "2x (double)",
+      "type": "Mécanique"
     },
     "shifters": {
-      "partNumber": "ST-R8050",
-      "weight": "290g (paire)",
-      "type": "Di2 électronique"
+      "partNumber": "ST-R8000",
+      "type": "STI mécanique",
+      "speed": "11v",
+      "note": "Disque: ST-R8020 / BR-R8070"
     },
     "brakes": {
       "partNumber": "BR-R8000",
-      "type": "Rim brake (étrier sur jante)",
-      "mounting": "Direct mount / Standard",
-      "weight": "158g (avant)",
-      "rimBrake": true,
-      "brakeSurface": "Jante (rim brake)",
-      "activation": "Câble mécanique"
-    },
-    "brakePads": {
-      "partNumber": "R55C4",
-      "type": "Patins mixtes",
-      "material": "Cork/Rubber compound",
-      "weight": "40g (paire)",
-      "compatibility": "Jantes alu/carbone",
-      "conditions": "Toutes conditions"
+      "type": "Étrier sur jante",
+      "mounting": "Standard / Direct mount",
+      "pads": "R55C4 (cartouche)",
+      "weight": "158g (avant)"
     }
   },
-  "Ultegra R8070 (Di2)": {
+  "Ultegra R8050 / R8070 Di2": {
     "speeds": 11,
+    "category": "Route",
     "rdRear": {
-      "partNumber": "RD-6870",
-      "weight": "210g",
-      "cageLength": "Short (SS)",
-      "maxCassette": "30t",
-      "type": "Di2 électronique",
+      "partNumber": "RD-R8050-SS / -GS",
+      "cageLength": "SS / GS",
+      "maxCassette": "30t (SS) / 34t (GS)",
       "capacity": {
-        "max": "30t",
-        "maxCassette": "30t",
+        "maxCassette": "30t (SS) / 34t (GS)",
         "minCassette": "11t"
-      }
-    },
-    "rdFront": {
-      "partNumber": "FD-6870",
-      "weight": "110g",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
-      "capacity": "16T",
+      },
       "type": "Di2 électronique"
     },
+    "rdFront": {
+      "partNumber": "FD-R8050",
+      "mounting": "Braze-on",
+      "capacity": "16T",
+      "chainrings": "2x (double)",
+      "type": "Di2 électronique"
+    },
+    "shifters": {
+      "partNumber": "ST-R8070 (disque) / ST-R8050 (jante)",
+      "type": "Di2 filaire",
+      "speed": "11v"
+    },
     "brakes": {
-      "partNumber": "BR-6870",
+      "partNumber": "BR-R8070",
       "type": "Hydraulique à disque",
-      "activation": "Huile hydraulique",
-      "brakeSurface": "Rotor (disque)",
-      "rotor": "140/160mm",
-      "weight": "375g (paire)",
-      "technology": "Flat mount Di2"
+      "mounting": "Flat mount",
+      "pads": "L05A-RF / K05S-RX (résine), L04C-MF / K04S-MX (métal)",
+      "rotor": "140/160mm"
+    }
+  },
+  "105 R7000": {
+    "speeds": 11,
+    "category": "Route",
+    "crank": {
+      "partNumber": "FC-R7000",
+      "chainrings": [
+        "53-39",
+        "52-36",
+        "50-34"
+      ],
+      "bcd": "110mm",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "weight": "766g",
+      "compatibility": "11v"
+    },
+    "cassette": {
+      "partNumber": "CS-R7000",
+      "options": [
+        "11-28",
+        "11-30",
+        "11-32",
+        "12-25"
+      ],
+      "speeds": "11v",
+      "weight": "284g (11-28) / 320g (11-32)",
+      "technology": "HG-EV",
+      "freehubType": "HG L",
+      "note": "11-34: CS-HG700-11 (379g, HG M)"
+    },
+    "bb": {
+      "partNumber": "SM-BBR60",
+      "standard": "BSA 68mm / Italien 70mm",
+      "axle": "24mm"
+    },
+    "chain": {
+      "partNumber": "CN-HG601-11",
+      "links": "116 / 126 / 138",
+      "weight": "257g",
+      "technology": "HG-X11, Quick-Link SM-CN900-11"
+    },
+    "rdRear": {
+      "partNumber": "RD-R7000-SS / -GS",
+      "cageLength": "SS / GS",
+      "maxCassette": "30t (SS) / 34t (GS)",
+      "capacity": {
+        "maxCassette": "30t (SS) / 34t (GS)",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "rdFront": {
+      "partNumber": "FD-R7000",
+      "weight": "95g",
+      "mounting": "Braze-on",
+      "capacity": "16T",
+      "chainrings": "2x (double)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "ST-R7000",
+      "type": "STI mécanique",
+      "speed": "11v",
+      "note": "Disque: ST-R7020 / BR-R7070"
+    },
+    "brakes": {
+      "partNumber": "BR-R7000",
+      "type": "Étrier sur jante",
+      "mounting": "Standard / Direct mount",
+      "pads": "R55C4 (cartouche)",
+      "weight": "170g (avant)"
+    }
+  },
+  "Tiagra 4700": {
+    "speeds": 10,
+    "category": "Route",
+    "crank": {
+      "partNumber": "FC-4700 / FC-4703 (triple)",
+      "chainrings": [
+        "52-36",
+        "50-34",
+        "48-34",
+        "50-39-30"
+      ],
+      "bcd": "110mm",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "weight": "795g",
+      "compatibility": "10v"
+    },
+    "cassette": {
+      "partNumber": "CS-HG500-10",
+      "options": [
+        "11-25",
+        "11-32",
+        "11-34",
+        "12-28"
+      ],
+      "speeds": "10v",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "bb": {
+      "partNumber": "BB-RS501",
+      "standard": "BSA 68mm / Italien 70mm",
+      "axle": "24mm"
+    },
+    "chain": {
+      "partNumber": "CN-4601",
+      "links": "116",
+      "weight": "277g",
+      "technology": "Double HG directionnelle 10v"
+    },
+    "rdRear": {
+      "partNumber": "RD-4700-SS / -GS",
+      "cageLength": "SS / GS",
+      "maxCassette": "28t (SS) / 34t (GS)",
+      "capacity": {
+        "maxCassette": "28t (SS) / 34t (GS)",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "rdFront": {
+      "partNumber": "FD-4700",
+      "weight": "92g",
+      "mounting": "Braze-on / Band",
+      "capacity": "16T",
+      "chainrings": "2x (double)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "ST-4700",
+      "type": "STI mécanique",
+      "speed": "10v",
+      "note": "Disque hydraulique: ST-4720 / BR-4770"
+    },
+    "brakes": {
+      "partNumber": "BR-4700",
+      "type": "Étrier sur jante",
+      "mounting": "Standard",
+      "pads": "R50T4",
+      "weight": "185g (avant)"
+    }
+  },
+  "Sora R3000": {
+    "speeds": 9,
+    "category": "Route",
+    "crank": {
+      "partNumber": "FC-R3000 / FC-R3030 (triple)",
+      "chainrings": [
+        "50-34",
+        "50-39-30"
+      ],
+      "bcd": "110mm",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "weight": "840g",
+      "compatibility": "9v"
+    },
+    "cassette": {
+      "partNumber": "CS-HG400-9 / CS-HG50-9",
+      "options": [
+        "11-25",
+        "11-30",
+        "12-25",
+        "13-25",
+        "14-25"
+      ],
+      "speeds": "9v",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "chain": {
+      "partNumber": "CN-HG53",
+      "links": "116",
+      "weight": "299g",
+      "technology": "HG 9v"
+    },
+    "rdRear": {
+      "partNumber": "RD-R3000-SS / -GS",
+      "cageLength": "SS / GS",
+      "maxCassette": "30t (SS) / 34t (GS)",
+      "capacity": {
+        "maxCassette": "30t (SS) / 34t (GS)",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "rdFront": {
+      "partNumber": "FD-R3000",
+      "weight": "98g",
+      "mounting": "Braze-on / Band",
+      "capacity": "16T",
+      "chainrings": "2x (double)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "ST-R3000",
+      "type": "STI mécanique",
+      "speed": "9v"
+    },
+    "brakes": {
+      "partNumber": "BR-R3000",
+      "type": "Étrier sur jante",
+      "mounting": "Standard",
+      "pads": "R50T4",
+      "weight": "195g (avant)"
+    }
+  },
+  "Claris R2000": {
+    "speeds": 8,
+    "category": "Route",
+    "crank": {
+      "partNumber": "FC-R2000 / FC-R2030 (triple)",
+      "chainrings": [
+        "50-34",
+        "50-39-30"
+      ],
+      "bcd": "110mm",
+      "cranklengths": [
+        "165",
+        "170",
+        "175"
+      ],
+      "weight": "872g",
+      "compatibility": "8v"
+    },
+    "cassette": {
+      "partNumber": "CS-HG50-8",
+      "options": [
+        "11-28",
+        "11-30",
+        "11-32",
+        "11-34",
+        "12-25",
+        "13-26"
+      ],
+      "speeds": "8v",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "chain": {
+      "partNumber": "CN-HG40",
+      "links": "116",
+      "weight": "324g",
+      "technology": "HG 6/7/8v, Quick-Link SM-UG51"
+    },
+    "rdRear": {
+      "partNumber": "RD-R2000-SS / -GS",
+      "cageLength": "SS / GS",
+      "maxCassette": "32t (SS) / 34t (GS)",
+      "capacity": {
+        "maxCassette": "32t (SS) / 34t (GS)",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "rdFront": {
+      "partNumber": "FD-R2000",
+      "weight": "105g",
+      "mounting": "Braze-on / Band",
+      "capacity": "16T",
+      "chainrings": "2x (double)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "ST-R2000",
+      "type": "STI mécanique",
+      "speed": "8v"
+    },
+    "brakes": {
+      "partNumber": "BR-R2000",
+      "type": "Étrier sur jante",
+      "mounting": "Standard",
+      "pads": "R50T4",
+      "weight": "205g (avant)"
+    }
+  },
+  "XTR M9200 Di2": {
+    "speeds": 12,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-M9200 (XC) / FC-M9220 (trail)",
+      "chainrings": [
+        "28T",
+        "30T",
+        "32T",
+        "34T",
+        "36T",
+        "38T"
+      ],
+      "bcd": "Direct Mount (SM-CRM96)",
+      "cranklengths": [
+        "165",
+        "170",
+        "175"
+      ],
+      "compatibility": "12v",
+      "axleType": "Hollowtech II 24mm"
+    },
+    "cassette": {
+      "partNumber": "CS-M9200-12",
+      "options": [
+        "9-45",
+        "10-51"
+      ],
+      "speeds": "12v",
+      "weight": "327g (9-45) / 369g (10-51)",
+      "technology": "Hyperglide+",
+      "freehubType": "MICRO SPLINE",
+      "note": "9-45: outil TL-LR021 requis (lockring intégré au 9T)"
+    },
+    "bb": {
+      "partNumber": "SM-BB93",
+      "standard": "BSA 68/73mm",
+      "axle": "24mm"
+    },
+    "chain": {
+      "partNumber": "CN-M9100",
+      "links": "116 / 126 / 138",
+      "weight": "242g",
+      "technology": "Hyperglide+ 12v, SIL-TEC, Quick-Link SM-CN910-12"
+    },
+    "rdRear": {
+      "partNumber": "RD-M9250-GS / -SGS",
+      "cageLength": "GS (9-45) / SGS (10-51)",
+      "maxCassette": "45t (GS) / 51t (SGS)",
+      "capacity": {
+        "maxCassette": "45t (GS) / 51t (SGS)",
+        "minCassette": "9t"
+      },
+      "type": "Di2 sans fil",
+      "note": "E-MTB filaire: RD-M9260-12 (12v) / RD-M9260-11L (LinkGlide 11v)"
+    },
+    "shifters": {
+      "partNumber": "SW-M9250-R / SW-M9250-IR",
+      "type": "Commande Di2 sans fil",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "BR-M9200 (2 pistons) / BR-M9220 (4 pistons)",
+      "type": "Hydraulique disque VTT",
+      "mounting": "Post mount",
+      "pads": "K04Ti-MX / K05Ti-RX (2p), P04C-MF / P03A-RF (4p)",
+      "note": "Huile SHIMANO basse viscosité seulement (non compatible huile minérale)"
+    }
+  },
+  "XTR M9100": {
+    "speeds": 12,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-M9100-1 / FC-M9120-1",
+      "chainrings": [
+        "30T",
+        "32T",
+        "34T",
+        "36T",
+        "38T"
+      ],
+      "bcd": "Direct Mount (SM-CRM95)",
+      "cranklengths": [
+        "165",
+        "170",
+        "175"
+      ],
+      "compatibility": "12v"
+    },
+    "cassette": {
+      "partNumber": "CS-M9101-12",
+      "options": [
+        "10-45",
+        "10-51"
+      ],
+      "speeds": "12v",
+      "weight": "357g (10-45) / 367g (10-51)",
+      "technology": "Hyperglide+",
+      "freehubType": "MICRO SPLINE"
+    },
+    "bb": {
+      "partNumber": "SM-BB93",
+      "standard": "BSA 68/73mm",
+      "axle": "24mm"
+    },
+    "chain": {
+      "partNumber": "CN-M9100",
+      "links": "116 / 126 / 138",
+      "weight": "242g",
+      "technology": "Hyperglide+ 12v, SIL-TEC"
+    },
+    "rdRear": {
+      "partNumber": "RD-M9100-GS / -SGS",
+      "cageLength": "GS / SGS",
+      "maxCassette": "45t (GS) / 51t (SGS)",
+      "capacity": {
+        "maxCassette": "45t (GS) / 51t (SGS)",
+        "minCassette": "10t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "shifters": {
+      "partNumber": "SL-M9100",
+      "type": "Rapidfire Plus",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "BR-M9100 (2 pistons) / BR-M9120 (4 pistons)",
+      "type": "Hydraulique disque VTT",
+      "mounting": "Post mount",
+      "pads": "G05A-RX / K05Ti-RX (2p), N03A-RF / N04C-MF (4p)"
+    }
+  },
+  "Deore XT M8200": {
+    "speeds": 12,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-M8200",
+      "chainrings": [
+        "28T",
+        "30T",
+        "32T",
+        "34T",
+        "36T"
+      ],
+      "bcd": "Direct Mount (SM-CRM86)",
+      "cranklengths": [
+        "165",
+        "170",
+        "175"
+      ],
+      "compatibility": "12v",
+      "axleType": "Hollowtech II 24mm"
+    },
+    "cassette": {
+      "partNumber": "CS-M8200-12",
+      "options": [
+        "9-45",
+        "10-51"
+      ],
+      "speeds": "12v",
+      "weight": "426g (9-45) / 463g (10-51)",
+      "technology": "Hyperglide+",
+      "freehubType": "MICRO SPLINE",
+      "note": "9-45: outil TL-LR021 requis"
+    },
+    "bb": {
+      "partNumber": "BB-MT801",
+      "standard": "BSA 68/73mm",
+      "axle": "24mm"
+    },
+    "chain": {
+      "partNumber": "CN-M8100",
+      "links": "116 / 126 / 138",
+      "weight": "252g",
+      "technology": "Hyperglide+ 12v, Quick-Link SM-CN910-12"
+    },
+    "rdRear": {
+      "partNumber": "RD-M8200 (mécanique) / RD-M8250 (Di2)",
+      "cageLength": "GS (9-45) / SGS (10-51)",
+      "maxCassette": "45t (GS) / 51t (SGS)",
+      "capacity": {
+        "maxCassette": "45t (GS) / 51t (SGS)",
+        "minCassette": "9t"
+      },
+      "type": "Mécanique",
+      "note": "LinkGlide 11v: RD-M8230 + SL-M8230. E-MTB Di2: RD-M8260"
+    },
+    "shifters": {
+      "partNumber": "SL-M8200 / SW-M8250-R (Di2)",
+      "type": "Rapidfire Plus ou commande Di2 sans fil",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "BR-M8200 (2 pistons) / BR-M8220 (4 pistons)",
+      "type": "Hydraulique disque VTT",
+      "mounting": "Post mount",
+      "pads": "G04S-MX / G05A-RX (2p), P04C-MF / P03A-RF (4p)",
+      "note": "Huile SHIMANO basse viscosité seulement (non compatible huile minérale)"
+    }
+  },
+  "Deore XT M8100": {
+    "speeds": 12,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-M8100-1 / FC-M8120-1",
+      "chainrings": [
+        "28T",
+        "30T",
+        "32T",
+        "34T",
+        "36T"
+      ],
+      "bcd": "Direct Mount (SM-CRM85)",
+      "cranklengths": [
+        "165",
+        "170",
+        "175"
+      ],
+      "compatibility": "12v"
+    },
+    "cassette": {
+      "partNumber": "CS-M8100-12",
+      "options": [
+        "10-45",
+        "10-51"
+      ],
+      "speeds": "12v",
+      "weight": "440g (10-45) / 450g (10-51)",
+      "technology": "Hyperglide+",
+      "freehubType": "MICRO SPLINE"
+    },
+    "bb": {
+      "partNumber": "BB-MT801",
+      "standard": "BSA 68/73mm",
+      "axle": "24mm"
+    },
+    "chain": {
+      "partNumber": "CN-M8100",
+      "links": "116 / 126 / 138",
+      "weight": "252g",
+      "technology": "Hyperglide+ 12v"
+    },
+    "rdRear": {
+      "partNumber": "RD-M8100-SGS",
+      "weight": "328g",
+      "cageLength": "Long (SGS)",
+      "maxCassette": "51t",
+      "capacity": {
+        "max": "47t",
+        "maxCassette": "51t",
+        "minCassette": "10t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "rdFront": {
+      "partNumber": "FD-M8100",
+      "weight": "113g",
+      "mounting": "Side-swing",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SL-M8100",
+      "type": "Rapidfire Plus",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "BR-M8100 (2 pistons) / BR-M8120 (4 pistons)",
+      "type": "Hydraulique disque VTT",
+      "mounting": "Post mount",
+      "pads": "G05A-RX (2p), N04C-MF / D03S-RX (4p)",
+      "rotor": "160-203mm"
+    }
+  },
+  "SLX M7100": {
+    "speeds": 12,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-M7100-1 / FC-M7120-1",
+      "chainrings": [
+        "30T",
+        "32T",
+        "34T"
+      ],
+      "bcd": "Direct Mount (SM-CRM75)",
+      "cranklengths": [
+        "165",
+        "170",
+        "175"
+      ],
+      "compatibility": "12v"
+    },
+    "cassette": {
+      "partNumber": "CS-M7100-12",
+      "options": [
+        "10-45",
+        "10-51"
+      ],
+      "speeds": "12v",
+      "weight": "520g (10-45) / 540g (10-51)",
+      "technology": "Hyperglide+",
+      "freehubType": "MICRO SPLINE"
+    },
+    "bb": {
+      "partNumber": "BB-MT801",
+      "standard": "BSA 68/73mm",
+      "axle": "24mm"
+    },
+    "chain": {
+      "partNumber": "CN-M7100",
+      "links": "116 / 126 / 138",
+      "weight": "252g",
+      "technology": "Hyperglide+ 12v"
+    },
+    "rdRear": {
+      "partNumber": "RD-M7100-SGS",
+      "weight": "352g",
+      "cageLength": "Long (SGS)",
+      "maxCassette": "51t",
+      "capacity": {
+        "max": "47t",
+        "maxCassette": "51t",
+        "minCassette": "10t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "shifters": {
+      "partNumber": "SL-M7100",
+      "type": "Rapidfire Plus",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "BR-M7100 (2 pistons) / BR-M7120 (4 pistons)",
+      "type": "Hydraulique disque VTT",
+      "mounting": "Post mount",
+      "pads": "G05S-RX (2p), D03S-RX (4p)",
+      "rotor": "160-203mm"
+    }
+  },
+  "Deore M6100 / M6250 Di2": {
+    "speeds": 12,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-M6100-1 / FC-M6120-1",
+      "chainrings": [
+        "30T",
+        "32T"
+      ],
+      "bcd": "Direct Mount",
+      "cranklengths": [
+        "165",
+        "170",
+        "175"
+      ],
+      "compatibility": "12v"
+    },
+    "cassette": {
+      "partNumber": "CS-M6100-12",
+      "options": [
+        "10-51"
+      ],
+      "speeds": "12v",
+      "technology": "Hyperglide+",
+      "freehubType": "MICRO SPLINE"
+    },
+    "chain": {
+      "partNumber": "CN-M6100",
+      "links": "116 / 126 / 138",
+      "technology": "Hyperglide+ 12v"
+    },
+    "rdRear": {
+      "partNumber": "RD-M6100-SGS / RD-M6250-SGS (Di2)",
+      "weight": "378g (M6100)",
+      "cageLength": "Long (SGS)",
+      "maxCassette": "51t",
+      "capacity": {
+        "max": "47t",
+        "maxCassette": "51t",
+        "minCassette": "10t"
+      },
+      "type": "Mécanique",
+      "note": "Di2 sans fil: RD-M6250-SGS + SW-M6250"
+    },
+    "shifters": {
+      "partNumber": "SL-M6100",
+      "type": "Rapidfire Plus",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "BR-M6100 (2 pistons) / BR-M6120 (4 pistons)",
+      "type": "Hydraulique disque VTT",
+      "mounting": "Post mount",
+      "pads": "G05S-RX (2p), D03S-RX (4p)",
+      "rotor": "160-203mm"
+    }
+  },
+  "CUES U8000 (11v LinkGlide)": {
+    "speeds": 11,
+    "category": "VTT / Trekking",
+    "crank": {
+      "partNumber": "FC-U8000-1 / FC-U8000-2",
+      "chainrings": [
+        "40T",
+        "42T",
+        "46-32"
+      ],
+      "bcd": "110mm",
+      "compatibility": "LinkGlide 11/10/9v"
+    },
+    "cassette": {
+      "partNumber": "CS-LG700-11",
+      "options": [
+        "11-45",
+        "11-50"
+      ],
+      "speeds": "11v",
+      "weight": "609g (11-50)",
+      "technology": "LinkGlide",
+      "freehubType": "HG M",
+      "note": "Économique: CS-LG400-11"
+    },
+    "chain": {
+      "partNumber": "CN-LG500",
+      "links": "116 / 126 / 138",
+      "weight": "257g",
+      "technology": "LinkGlide 11/10v, Quick-Link SM-CN900-11"
+    },
+    "rdRear": {
+      "partNumber": "RD-U8000",
+      "cageLength": "Long",
+      "maxCassette": "50t",
+      "capacity": {
+        "maxCassette": "50t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "shifters": {
+      "partNumber": "SL-U8000-11R",
+      "type": "Rapidfire Plus",
+      "speed": "11v"
+    }
+  },
+  "CUES U6000 (11v / 10v LinkGlide)": {
+    "speeds": 11,
+    "category": "VTT / Trekking",
+    "crank": {
+      "partNumber": "FC-U6000-1 / FC-U6000-2",
+      "chainrings": [
+        "30T",
+        "32T",
+        "40T",
+        "42T",
+        "36-22",
+        "46-30"
+      ],
+      "bcd": "96mm / 110mm",
+      "compatibility": "LinkGlide 11/10/9v"
+    },
+    "cassette": {
+      "partNumber": "CS-LG400-11 / CS-LG400-10",
+      "options": [
+        "11-45",
+        "11-50",
+        "11-39",
+        "11-43",
+        "11-48"
+      ],
+      "speeds": "11v",
+      "technology": "LinkGlide",
+      "freehubType": "HG M"
+    },
+    "chain": {
+      "partNumber": "CN-LG500",
+      "links": "116 / 126 / 138",
+      "weight": "257g",
+      "technology": "LinkGlide 11/10v"
+    },
+    "rdRear": {
+      "partNumber": "RD-U6000-11 / RD-U6000-10",
+      "cageLength": "Long",
+      "maxCassette": "50t (11v) / 48t (10v)",
+      "capacity": {
+        "maxCassette": "50t (11v) / 48t (10v)",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "shifters": {
+      "partNumber": "SL-U6000-11R / SL-U6000-10R",
+      "type": "Rapidfire Plus",
+      "speed": "11v / 10v"
+    }
+  },
+  "CUES U4000 (9v LinkGlide)": {
+    "speeds": 9,
+    "category": "VTT / Trekking",
+    "cassette": {
+      "partNumber": "CS-LG400-9 / CS-LG300-9",
+      "options": [
+        "11-36",
+        "11-41",
+        "11-46"
+      ],
+      "speeds": "9v",
+      "technology": "LinkGlide",
+      "freehubType": "HG M"
+    },
+    "chain": {
+      "partNumber": "CN-LG500",
+      "links": "116 / 126 / 138",
+      "weight": "257g",
+      "technology": "LinkGlide (compatible 9v CUES)"
+    },
+    "rdRear": {
+      "partNumber": "RD-U4000",
+      "cageLength": "Long",
+      "maxCassette": "46t",
+      "capacity": {
+        "maxCassette": "46t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SL-U4000-9R",
+      "type": "Rapidfire Plus",
+      "speed": "9v"
+    }
+  },
+  "Deore XT M8000": {
+    "speeds": 11,
+    "category": "VTT",
+    "cassette": {
+      "partNumber": "CS-M8000",
+      "options": [
+        "11-40",
+        "11-42",
+        "11-46"
+      ],
+      "speeds": "11v",
+      "weight": "411g (11-40) / 437g (11-46)",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "chain": {
+      "partNumber": "CN-HG701-11",
+      "links": "116 / 126 / 138",
+      "weight": "257g",
+      "technology": "HG-X11"
+    },
+    "rdRear": {
+      "partNumber": "RD-M8000-SGS",
+      "weight": "268g",
+      "cageLength": "Long (SGS)",
+      "maxCassette": "46t",
+      "capacity": {
+        "max": "45t",
+        "maxCassette": "46t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "rdFront": {
+      "partNumber": "FD-M8000",
+      "weight": "100g",
+      "mounting": "Side-swing",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SL-M8000",
+      "type": "Rapidfire Plus",
+      "speed": "11v"
+    },
+    "brakes": {
+      "partNumber": "BR-M8000 (2 pistons) / BR-M8020 (4 pistons)",
+      "type": "Hydraulique disque VTT",
+      "mounting": "Post mount",
+      "pads": "G05A-RX (2p), H03C-MF (4p)",
+      "rotor": "160-203mm"
+    }
+  },
+  "SLX M7000": {
+    "speeds": 11,
+    "category": "VTT",
+    "cassette": {
+      "partNumber": "CS-M7000-11",
+      "options": [
+        "11-40",
+        "11-42",
+        "11-46"
+      ],
+      "speeds": "11v",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "chain": {
+      "partNumber": "CN-HG601-11",
+      "links": "116 / 126 / 138",
+      "weight": "257g",
+      "technology": "HG-X11"
+    },
+    "rdRear": {
+      "partNumber": "RD-M7000-11-SGS",
+      "weight": "295g",
+      "cageLength": "Long (SGS)",
+      "maxCassette": "46t",
+      "capacity": {
+        "max": "45t",
+        "maxCassette": "46t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "shifters": {
+      "partNumber": "SL-M7000-11",
+      "type": "Rapidfire Plus",
+      "speed": "11v"
+    },
+    "brakes": {
+      "partNumber": "BR-M7000",
+      "type": "Hydraulique 2 pistons",
+      "mounting": "Post mount",
+      "pads": "J05A-RF",
+      "rotor": "160/180mm"
+    }
+  },
+  "Deore M5100": {
+    "speeds": 11,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-M5100-1 / FC-M5100-2",
+      "chainrings": [
+        "30T",
+        "32T",
+        "36-26"
+      ],
+      "bcd": "Direct Mount (1x) / 96mm (2x)",
+      "cranklengths": [
+        "170",
+        "175"
+      ],
+      "compatibility": "10/11v"
+    },
+    "cassette": {
+      "partNumber": "CS-M5100-11",
+      "options": [
+        "11-42",
+        "11-51"
+      ],
+      "speeds": "11v",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "chain": {
+      "partNumber": "CN-HG601-11",
+      "links": "116 / 126 / 138",
+      "weight": "257g",
+      "technology": "HG-X11"
+    },
+    "rdRear": {
+      "partNumber": "RD-M5100-SGS",
+      "weight": "320g",
+      "cageLength": "Long (SGS)",
+      "maxCassette": "51t",
+      "capacity": {
+        "max": "47t",
+        "maxCassette": "51t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "shifters": {
+      "partNumber": "SL-M5100",
+      "type": "Rapidfire Plus",
+      "speed": "11v"
+    },
+    "brakes": {
+      "partNumber": "BR-MT500",
+      "type": "Hydraulique 2 pistons",
+      "mounting": "Post mount",
+      "pads": "B05S-RX",
+      "rotor": "160/180mm"
+    }
+  },
+  "Deore M4100 / M5120 (10v)": {
+    "speeds": 10,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-M4100-2",
+      "chainrings": [
+        "36-26"
+      ],
+      "bcd": "96mm",
+      "cranklengths": [
+        "170",
+        "175"
+      ],
+      "compatibility": "10v"
+    },
+    "cassette": {
+      "partNumber": "CS-M4100-10 / CS-HG50-10",
+      "options": [
+        "11-42",
+        "11-46",
+        "11-36"
+      ],
+      "speeds": "10v",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "chain": {
+      "partNumber": "CN-HG54",
+      "links": "116",
+      "weight": "273g",
+      "technology": "HG-X 10v"
+    },
+    "rdRear": {
+      "partNumber": "RD-M5120-SGS / RD-M4120-SGS",
+      "cageLength": "Long (SGS)",
+      "maxCassette": "46t",
+      "capacity": {
+        "maxCassette": "46t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "shifters": {
+      "partNumber": "SL-M4100",
+      "type": "Rapidfire Plus",
+      "speed": "10v"
+    }
+  },
+  "Deore XT M780 / M786 (10v)": {
+    "speeds": 10,
+    "category": "VTT",
+    "cassette": {
+      "partNumber": "CS-M771-10",
+      "options": [
+        "11-32",
+        "11-34",
+        "11-36"
+      ],
+      "speeds": "10v",
+      "weight": "294g (11-32) / 343g (11-36)",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "chain": {
+      "partNumber": "CN-HG95",
+      "links": "116",
+      "weight": "268g",
+      "technology": "HG-X 10v, SIL-TEC"
+    },
+    "rdRear": {
+      "partNumber": "RD-M786-SGS",
+      "cageLength": "Long (SGS)",
+      "maxCassette": "36t",
+      "capacity": {
+        "maxCassette": "36t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "clutch": true
+    },
+    "shifters": {
+      "partNumber": "SL-M780",
+      "type": "Rapidfire Plus",
+      "speed": "10v"
+    }
+  },
+  "Deore XT M770 (9v)": {
+    "speeds": 9,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-M770",
+      "chainrings": [
+        "44-32-22",
+        "42-32-24"
+      ],
+      "bcd": "104/64mm",
+      "cranklengths": [
+        "170",
+        "175",
+        "180"
+      ],
+      "compatibility": "9v triple"
+    },
+    "cassette": {
+      "partNumber": "CS-M770",
+      "options": [
+        "11-32",
+        "11-34"
+      ],
+      "speeds": "9v",
+      "weight": "264g (11-32) / 300g (11-34)",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "bb": {
+      "partNumber": "SM-BB70",
+      "standard": "BSA 68/73mm",
+      "axle": "24mm"
+    },
+    "chain": {
+      "partNumber": "CN-HG93",
+      "links": "116",
+      "weight": "299g",
+      "technology": "HG 9v"
+    },
+    "rdRear": {
+      "partNumber": "RD-M770-SGS",
+      "cageLength": "Long (SGS)",
+      "maxCassette": "34t",
+      "capacity": {
+        "maxCassette": "34t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "rdFront": {
+      "partNumber": "FD-M770",
+      "mounting": "Dual pull",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SL-M770",
+      "type": "Rapidfire Plus",
+      "speed": "9v"
+    },
+    "brakes": {
+      "partNumber": "BR-M775",
+      "type": "Hydraulique 2 pistons",
+      "mounting": "Post mount / IS",
+      "pads": "M06-MX",
+      "rotor": "160/180/203mm"
+    }
+  },
+  "SLX M660 (9v)": {
+    "speeds": 9,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-M660",
+      "chainrings": [
+        "44-32-22"
+      ],
+      "bcd": "104/64mm",
+      "cranklengths": [
+        "170",
+        "175"
+      ],
+      "compatibility": "9v triple"
+    },
+    "cassette": {
+      "partNumber": "CS-HG400-9",
+      "options": [
+        "11-32",
+        "11-34",
+        "11-36"
+      ],
+      "speeds": "9v",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "chain": {
+      "partNumber": "CN-HG53",
+      "links": "116",
+      "weight": "299g",
+      "technology": "HG 9v"
+    },
+    "rdRear": {
+      "partNumber": "RD-M660-SGS",
+      "cageLength": "Long (SGS)",
+      "maxCassette": "34t",
+      "capacity": {
+        "maxCassette": "34t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "rdFront": {
+      "partNumber": "FD-M660",
+      "mounting": "Dual pull",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SL-M660",
+      "type": "Rapidfire Plus",
+      "speed": "9v"
+    },
+    "brakes": {
+      "partNumber": "BR-M665",
+      "type": "Hydraulique 2 pistons",
+      "mounting": "Post mount / IS",
+      "pads": "M06-MX",
+      "rotor": "160/180/203mm"
+    }
+  },
+  "Deore M590 (9v)": {
+    "speeds": 9,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-M590",
+      "chainrings": [
+        "44-32-22",
+        "48-36-26"
+      ],
+      "bcd": "104/64mm",
+      "cranklengths": [
+        "170",
+        "175"
+      ],
+      "compatibility": "9v triple"
+    },
+    "cassette": {
+      "partNumber": "CS-HG400-9",
+      "options": [
+        "11-32",
+        "11-34",
+        "11-36"
+      ],
+      "speeds": "9v",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "chain": {
+      "partNumber": "CN-HG53",
+      "links": "116",
+      "weight": "299g",
+      "technology": "HG 9v"
+    },
+    "rdRear": {
+      "partNumber": "RD-M590-SGS",
+      "cageLength": "Long (SGS)",
+      "maxCassette": "34t",
+      "capacity": {
+        "maxCassette": "34t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "rdFront": {
+      "partNumber": "FD-M590",
+      "mounting": "Dual pull",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SL-M590",
+      "type": "Rapidfire Plus",
+      "speed": "9v"
+    },
+    "brakes": {
+      "partNumber": "BR-M595",
+      "type": "Hydraulique 2 pistons",
+      "mounting": "Post mount / IS",
+      "pads": "M06-MX",
+      "rotor": "160/180mm"
+    }
+  },
+  "Alivio M4000 (9v)": {
+    "speeds": 9,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-M4000 / FC-T4010",
+      "chainrings": [
+        "40-30-22",
+        "44-32-22"
+      ],
+      "bcd": "104/64mm",
+      "cranklengths": [
+        "170",
+        "175"
+      ],
+      "compatibility": "9v triple"
+    },
+    "cassette": {
+      "partNumber": "CS-HG400-9",
+      "options": [
+        "11-32",
+        "11-34",
+        "11-36",
+        "12-36"
+      ],
+      "speeds": "9v",
+      "technology": "HG",
+      "freehubType": "HG M"
+    },
+    "bb": {
+      "partNumber": "BB-UN300 / BB-ES300",
+      "standard": "BSA 68/73mm",
+      "axle": "Carré / Octalink"
+    },
+    "chain": {
+      "partNumber": "CN-HG53",
+      "links": "116",
+      "weight": "299g",
+      "technology": "HG 9v"
+    },
+    "rdRear": {
+      "partNumber": "RD-M4000-SGS",
+      "cageLength": "Long (SGS)",
+      "maxCassette": "36t",
+      "capacity": {
+        "maxCassette": "36t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "rdFront": {
+      "partNumber": "FD-M4000",
+      "mounting": "Dual pull",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SL-M4000",
+      "type": "Rapidfire Plus",
+      "speed": "9v"
+    },
+    "brakes": {
+      "partNumber": "BR-M4050",
+      "type": "Hydraulique 2 pistons",
+      "mounting": "Post mount",
+      "pads": "B05S-RX",
+      "rotor": "160/180mm"
     }
   },
   "Ultegra 6870 (Di2)": {
@@ -280,21 +2144,11 @@
       "type": "Di2 électronique"
     },
     "brakes": {
-      "partNumber": "BR-R8070",
-      "type": "Rim brake (étrier sur jante)",
-      "mounting": "Direct mount",
-      "weight": "160g (avant)",
-      "rimBrake": true,
-      "brakeSurface": "Jante (rim brake)",
-      "activation": "Câble mécanique"
-    },
-    "brakePads": {
-      "partNumber": "R55C4",
-      "type": "Patins mixtes",
-      "material": "Cork/Rubber compound",
-      "weight": "40g (paire)",
-      "compatibility": "Jantes alu/carbone",
-      "conditions": "Toutes conditions"
+      "partNumber": "BR-6800",
+      "type": "Étrier sur jante",
+      "mounting": "Standard",
+      "pads": "R55C4 (cartouche)",
+      "weight": "160g (avant)"
     }
   },
   "Ultegra 6770 (Di2)": {
@@ -326,989 +2180,8 @@
       "weight": "165g (avant)",
       "rimBrake": true,
       "brakeSurface": "Jante (rim brake)",
-      "activation": "Câble mécanique"
-    },
-    "brakePads": {
-      "partNumber": "R55C3",
-      "type": "Patins mixtes",
-      "material": "Cork/Rubber",
-      "weight": "42g (paire)",
-      "compatibility": "Jantes alu/carbone",
-      "conditions": "Toutes conditions"
-    }
-  },
-  "Dura-Ace R9270 (Di2)": {
-    "speeds": 12,
-    "rdRear": {
-      "partNumber": "RD-R9250-Di2",
-      "weight": "215g",
-      "cageLength": "Short/Medium",
-      "maxCassette": "34t",
-      "type": "Di2 électronique",
-      "capacity": {
-        "max": "34t",
-        "maxCassette": "34t",
-        "minCassette": "11t"
-      }
-    },
-    "rdFront": {
-      "partNumber": "FD-R9250",
-      "weight": "90g",
-      "mounting": "Braze-on / Band",
-      "type": "Di2 électronique",
-      "chainrings": "2x (double)",
-      "capacity": "16T"
-    },
-    "brakes": {
-      "partNumber": "BR-R9270",
-      "type": "Hydraulique à disque",
-      "rotor": "140/160mm",
-      "weight": "335g (paire)",
-      "technology": "Servo Wave"
-    }
-  },
-  "Dura-Ace R9200": {
-    "speeds": 12,
-    "category": "Route",
-    "level": "Pro",
-    "crank": {
-      "partNumber": "FC-R9200",
-      "chainrings": [
-        "54-40",
-        "52-36",
-        "50-34"
-      ],
-      "bcd": "110mm asymétrique",
-      "cranklengths": [
-        "160",
-        "165",
-        "170",
-        "172.5",
-        "175",
-        "177.5"
-      ],
-      "weight": "686g",
-      "material": "Carbone",
-      "axleType": "Hollowtech II (24mm)",
-      "compatibility": {
-        "cassettes": [
-          "Shimano 12v Route"
-        ],
-        "chains": [
-          "Shimano HG+ 12v",
-          "KMC X12"
-        ],
-        "bb": [
-          "SM-BB9200",
-          "SM-BB72",
-          "BSA/ITA"
-        ]
-      },
-      "features": [
-        "Bras carbone ultra-légers",
-        "Plateau Direct Mount",
-        "Rigidité optimale",
-        "Hollowtech II"
-      ],
-      "torqueSpecs": {
-        "crankBolt": "12-14 Nm",
-        "chainringBolts": "8-10 Nm",
-        "preload": "0.5-1 Nm puis 40°"
-      }
-    },
-    "cassette": {
-      "partNumber": "CS-R9200",
-      "options": [
-        "11-30",
-        "11-34",
-        "12-28"
-      ],
-      "speeds": "12v",
-      "weight": "215g",
-      "material": "Acier/Titane",
-      "technology": "Hyperglide+",
-      "freehubType": "Hyperglide (HG)",
-      "range": "273% (11-30t)",
-      "compatibility": {
-        "chains": [
-          "Shimano HG+ 12v",
-          "KMC X12"
-        ],
-        "derailleurs": [
-          "Shimano 12v Route"
-        ],
-        "freehubs": [
-          "HG 11/12v"
-        ]
-      },
-      "features": [
-        "Passage ultra-fluide sous charge",
-        "Construction Acier/Titane légère",
-        "Optimisée pour HG+"
-      ],
-      "torqueSpecs": {
-        "lockring": "40 Nm"
-      }
-    },
-    "bb": {
-      "partNumber": "SM-BB9200",
-      "standard": "BSA 68/70mm",
-      "axle": "24mm",
-      "axleType": "Hollowtech II",
-      "weight": "70g",
-      "material": "Aluminium",
-      "compatibility": {
-        "cranks": [
-          "Hollowtech II (Tiagra à Dura-Ace)"
-        ],
-        "frames": [
-          "BSA 68mm, 70mm"
-        ]
-      },
-      "features": [
-        "Roulements scellés",
-        "Ultra-léger",
-        "Installation facile"
-      ],
-      "torqueSpecs": {
-        "cups": "35-50 Nm"
-      }
-    },
-    "chain": {
-      "partNumber": "CN-M9100",
-      "links": "126",
-      "weight": "242g",
-      "material": "Acier traité",
-      "technology": "HG+ 12v",
-      "compatibility": {
-        "cassettes": [
-          "Shimano 12v"
-        ],
-        "derailleurs": [
-          "Shimano 12v"
-        ],
-        "speeds": "12v uniquement"
-      },
-      "features": [
-        "Attache rapide Quick-Link",
-        "Revêtement longévité",
-        "Passage fluide HG+"
-      ]
-    },
-    "rdRear": {
-      "partNumber": "RD-R9200",
-      "weight": "215g",
-      "cageLength": "Short/Medium",
-      "maxCassette": "34t",
-      "capacity": {
-        "max": "34t",
-        "maxCassette": "34t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "FD-R9200",
-      "weight": "90g",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
-      "capacity": "16T",
-      "type": "Mécanique"
-    },
-    "shifters": {
-      "partNumber": "ST-R9250",
-      "weight": "280g (paire)",
-      "type": "Di2 électronique"
-    },
-    "brakes": {
-      "partNumber": "BR-R9200",
-      "type": "Rim brake (étrier sur jante)",
-      "mounting": "Direct mount / Standard",
-      "weight": "140g (avant)",
-      "activation": "Câble mécanique"
-    }
-  },
-  "Dura-Ace R9170 (Di2)": {
-    "speeds": 11,
-    "rdRear": {
-      "partNumber": "RD-R9150",
-      "weight": "166g",
-      "cageLength": "Short (SS)",
-      "maxCassette": "30t",
-      "type": "Di2 électronique",
-      "capacity": {
-        "max": "30t",
-        "maxCassette": "30t",
-        "minCassette": "11t"
-      }
-    },
-    "rdFront": {
-      "partNumber": "FD-R9150",
-      "weight": "87g",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
-      "capacity": "16T",
-      "type": "Di2 électronique"
-    },
-    "brakes": {
-      "partNumber": "BR-R9170",
-      "type": "Hydraulique à disque",
-      "activation": "Huile hydraulique",
-      "brakeSurface": "Rotor (disque)",
-      "rotor": "140/160mm",
-      "weight": "340g (paire)",
-      "technology": "Servo Wave Di2"
-    }
-  },
-  "Dura-Ace 9150 (Di2)": {
-    "speeds": 11,
-    "rdRear": {
-      "partNumber": "RD-R9150",
-      "weight": "166g",
-      "cageLength": "Short (SS)",
-      "maxCassette": "30t",
-      "type": "Di2 électronique",
-      "capacity": {
-        "max": "30t",
-        "maxCassette": "30t",
-        "minCassette": "11t"
-      }
-    },
-    "rdFront": {
-      "partNumber": "FD-R9150",
-      "weight": "87g",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
-      "capacity": "16T",
-      "type": "Di2 électronique"
-    },
-    "brakes": {
-      "partNumber": "BR-R9110",
-      "type": "Rim brake (étrier sur jante)",
-      "mounting": "Direct mount",
-      "weight": "150g (avant)",
-      "rimBrake": true,
-      "brakeSurface": "Jante (rim brake)",
-      "activation": "Câble mécanique"
-    },
-    "brakePads": {
-      "partNumber": "R55C4",
-      "type": "Patins carbone haute performance",
-      "material": "Carbone",
-      "weight": "38g (paire)",
-      "compatibility": "Jantes carbone uniquement",
-      "conditions": "Sec et pluie"
-    }
-  },
-  "Dura-Ace 9100": {
-    "speeds": 11,
-    "crank": {
-      "partNumber": "FC-9100",
-      "chainrings": [
-        "54-42",
-        "53-39",
-        "52-36",
-        "50-34"
-      ],
-      "bcd": "110mm",
-      "cranklengths": [
-        "165",
-        "170",
-        "172.5",
-        "175",
-        "177.5",
-        "180"
-      ],
-      "weight": "683g",
-      "compatibility": "11v"
-    },
-    "cassette": {
-      "partNumber": "CS-9100",
-      "options": [
-        "11-25",
-        "11-28",
-        "11-30",
-        "12-25",
-        "12-28",
-        "14-28"
-      ],
-      "speeds": "11v",
-      "weight": "175g",
-      "technology": "HG-EV"
-    },
-    "bb": {
-      "partNumber": "SM-BB9100",
-      "standard": "BSA 68/70mm",
-      "axle": "24mm",
-      "weight": "67g"
-    },
-    "chain": {
-      "partNumber": "CN-HG701",
-      "links": "116",
-      "weight": "257g",
-      "technology": "HG-EV 11v"
-    },
-    "rdRear": {
-      "partNumber": "RD-R9100",
-      "weight": "166g",
-      "cageLength": "Short",
-      "maxCassette": "30t",
-      "capacity": {
-        "max": "30t",
-        "maxCassette": "30t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "FD-R9100",
-      "weight": "87g",
-      "mounting": "Braze-on"
-    },
-    "shifters": {
-      "partNumber": "ST-R9150",
-      "weight": "290g (paire)",
-      "type": "Di2 électronique"
-    },
-    "brakes": {
-      "partNumber": "BR-R9100",
-      "type": "Rim brake (étrier sur jante)",
-      "mounting": "Direct mount / Standard",
-      "weight": "145g (avant)",
-      "rimBrake": true,
-      "brakeSurface": "Jante (rim brake)",
-      "activation": "Câble mécanique"
-    },
-    "brakePads": {
-      "partNumber": "R55C4",
-      "type": "Patins carbone haute performance",
-      "material": "Carbone (jante carbone)",
-      "weight": "38g (paire)",
-      "compatibility": "Jantes carbone uniquement",
-      "conditions": "Sec et pluie"
-    }
-  },
-  "105 R7100": {
-    "speeds": 12,
-    "crank": {
-      "partNumber": "FC-R7100",
-      "chainrings": [
-        "52-36",
-        "50-34"
-      ],
-      "bcd": "110mm asymétrique",
-      "cranklengths": [
-        "165",
-        "170",
-        "172.5",
-        "175"
-      ],
-      "weight": "752g",
-      "compatibility": "12v"
-    },
-    "cassette": {
-      "partNumber": "CS-R7100",
-      "options": [
-        "11-30",
-        "11-34",
-        "11-36",
-        "12-28"
-      ],
-      "speeds": "12v",
-      "weight": "345g",
-      "technology": "Hyperglide+"
-    },
-    "bb": {
-      "partNumber": "SM-BB7100",
-      "standard": "BSA 68mm",
-      "axle": "24mm",
-      "weight": "88g"
-    },
-    "chain": {
-      "partNumber": "CN-M9100",
-      "links": "126",
-      "weight": "242g",
-      "technology": "HG+ 12v"
-    },
-    "rdRear": {
-      "partNumber": "RD-R7100",
-      "weight": "262g",
-      "cageLength": "Short/Medium",
-      "maxCassette": "34t",
-      "capacity": {
-        "max": "34t",
-        "maxCassette": "34t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "FD-R7100",
-      "weight": "107g",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
-      "capacity": "16T",
-      "type": "Mécanique"
-    },
-    "shifters": {
-      "partNumber": "ST-R7170",
-      "weight": "340g (paire)",
-      "type": "STI mécanique"
-    },
-    "brakes": {
-      "partNumber": "BR-R7100",
-      "type": "Rim brake (étrier sur jante)",
-      "mounting": "Direct mount / Standard",
-      "weight": "165g (avant)",
-      "activation": "Câble mécanique"
-    }
-  },
-  "105 R7170 (Di2)": {
-    "speeds": 12,
-    "rdRear": {
-      "partNumber": "RD-R7170",
-      "weight": "279g",
-      "cageLength": "Short/Medium",
-      "maxCassette": "34t",
-      "type": "Di2 électronique",
-      "capacity": {
-        "max": "34t",
-        "maxCassette": "34t",
-        "minCassette": "11t"
-      }
-    },
-    "rdFront": {
-      "partNumber": "FD-R7170",
-      "weight": "124g",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
-      "capacity": "16T",
-      "type": "Di2 électronique"
-    },
-    "brakes": {
-      "partNumber": "BR-R7170",
-      "type": "Hydraulique à disque",
-      "rotor": "140/160mm",
-      "weight": "365g (paire)",
-      "technology": "Servo Wave"
-    }
-  },
-  "105 R7150 (Di2)": {
-    "speeds": 11,
-    "rdRear": {
-      "partNumber": "RD-R7150",
-      "weight": "262g",
-      "cageLength": "Short (SS)",
-      "maxCassette": "34t",
-      "type": "Di2 électronique",
-      "capacity": {
-        "max": "34t",
-        "maxCassette": "34t",
-        "minCassette": "11t"
-      }
-    },
-    "rdFront": {
-      "partNumber": "FD-R7150",
-      "weight": "127g",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
-      "capacity": "16T",
-      "type": "Di2 électronique"
-    },
-    "brakes": {
-      "partNumber": "BR-R7070",
-      "type": "Hydraulique à disque",
-      "rotor": "140/160mm",
-      "weight": "365g (paire)"
-    }
-  },
-  "105 R7020": {
-    "speeds": 11,
-    "rdRear": {
-      "partNumber": "RD-R7000",
-      "weight": "234g",
-      "cageLength": "Short (SS)",
-      "maxCassette": "34t",
-      "type": "Mécanique",
-      "capacity": {
-        "max": "34t",
-        "maxCassette": "34t",
-        "minCassette": "11t"
-      }
-    },
-    "rdFront": {
-      "partNumber": "FD-R7000",
-      "weight": "95g",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
-      "capacity": "16T",
-      "type": "Mécanique"
-    },
-    "brakes": {
-      "partNumber": "BR-R7020",
-      "type": "Hydraulique à disque",
-      "activation": "Huile hydraulique",
-      "brakeSurface": "Rotor (disque)",
-      "rotor": "140/160mm",
-      "weight": "380g (paire)",
-      "technology": "Flat mount"
-    }
-  },
-  "105 R7000": {
-    "speeds": 11,
-    "crank": {
-      "partNumber": "FC-R7000",
-      "chainrings": [
-        "53-39",
-        "52-36",
-        "50-34"
-      ],
-      "bcd": "110mm",
-      "cranklengths": [
-        "165",
-        "170",
-        "172.5",
-        "175"
-      ],
-      "weight": "766g",
-      "compatibility": "11v"
-    },
-    "cassette": {
-      "partNumber": "CS-R7000",
-      "options": [
-        "11-25",
-        "11-28",
-        "11-30",
-        "11-32",
-        "11-34",
-        "12-25",
-        "14-28"
-      ],
-      "speeds": "11v",
-      "weight": "284g",
-      "technology": "HG-EV"
-    },
-    "bb": {
-      "partNumber": "SM-BB7000",
-      "standard": "BSA 68mm",
-      "axle": "24mm",
-      "weight": "88g"
-    },
-    "chain": {
-      "partNumber": "CN-HG601",
-      "links": "116",
-      "weight": "268g",
-      "technology": "HG-X 11v"
-    },
-    "rdRear": {
-      "partNumber": "RD-R7000",
-      "weight": "215g",
-      "cageLength": "Short",
-      "maxCassette": "34t",
-      "capacity": {
-        "max": "34t",
-        "maxCassette": "34t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "FD-R7000",
-      "weight": "95g",
-      "mounting": "Braze-on"
-    },
-    "shifters": {
-      "partNumber": "ST-R7000",
-      "weight": "290g (paire)",
-      "type": "STI mécanique"
-    },
-    "brakes": {
-      "partNumber": "BR-R7000",
-      "type": "Rim brake (étrier sur jante)",
-      "mounting": "Direct mount / Standard",
-      "weight": "170g (avant)",
-      "rimBrake": true,
-      "brakeSurface": "Jante (rim brake)",
-      "activation": "Câble mécanique"
-    },
-    "brakePads": {
-      "partNumber": "R55C4",
-      "type": "Patins standard",
-      "material": "Cork/Rubber",
-      "weight": "42g (paire)",
-      "compatibility": "Jantes alu principalement",
-      "conditions": "Toutes conditions"
-    }
-  },
-  "Tiagra 4700": {
-    "speeds": 10,
-    "crank": {
-      "partNumber": "FC-4700",
-      "chainrings": [
-        "52-36",
-        "50-34"
-      ],
-      "bcd": "110mm",
-      "cranklengths": [
-        "165",
-        "170",
-        "172.5",
-        "175"
-      ],
-      "weight": "795g",
-      "compatibility": "10v"
-    },
-    "cassette": {
-      "partNumber": "CS-HG500",
-      "options": [
-        "11-25",
-        "11-28",
-        "11-30",
-        "11-32",
-        "11-34",
-        "12-28"
-      ],
-      "speeds": "10v",
-      "weight": "269g",
-      "technology": "HG"
-    },
-    "bb": {
-      "partNumber": "SM-BB4700",
-      "standard": "BSA 68mm",
-      "axle": "24mm",
-      "weight": "88g"
-    },
-    "chain": {
-      "partNumber": "CN-HG54",
-      "links": "116",
-      "weight": "289g",
-      "technology": "HG 10v"
-    },
-    "rdRear": {
-      "partNumber": "RD-4700",
-      "weight": "248g",
-      "cageLength": "Short",
-      "maxCassette": "32t",
-      "capacity": {
-        "max": "32t",
-        "maxCassette": "32t",
-        "minCassette": "12t"
-      },
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "FD-4700",
-      "weight": "92g",
-      "mounting": "Braze-on"
-    },
-    "shifters": {
-      "partNumber": "ST-4700",
-      "weight": "340g (paire)",
-      "type": "STI 10v"
-    },
-    "brakes": {
-      "partNumber": "BR-4700",
-      "type": "Rim brake (étrier sur jante)",
-      "mounting": "Standard",
-      "weight": "185g (avant)",
-      "rimBrake": true,
-      "brakeSurface": "Jante (rim brake)",
-      "activation": "Câble mécanique"
-    },
-    "brakePads": {
-      "partNumber": "R50T2",
-      "type": "Patins standard",
-      "material": "Rubber",
-      "weight": "45g (paire)",
-      "compatibility": "Jantes alu",
-      "conditions": "Toutes conditions"
-    }
-  },
-  "GRX RX820": {
-    "speeds": 12,
-    "crank": {
-      "partNumber": "FC-RX820",
-      "chainrings": [
-        "48-31",
-        "46-30"
-      ],
-      "bcd": "110mm asymétrique",
-      "cranklengths": [
-        "170",
-        "172.5",
-        "175"
-      ],
-      "weight": "732g",
-      "compatibility": "12v gravel"
-    },
-    "cassette": {
-      "partNumber": "CS-RX820",
-      "options": [
-        "10-45",
-        "10-51"
-      ],
-      "speeds": "12v",
-      "weight": "358g",
-      "technology": "Hyperglide+ MTB"
-    },
-    "bb": {
-      "partNumber": "SM-BB8200",
-      "standard": "BSA 68mm",
-      "axle": "24mm",
-      "weight": "74g"
-    },
-    "chain": {
-      "partNumber": "CN-M9100",
-      "links": "126",
-      "weight": "242g",
-      "technology": "HG+ 12v"
-    },
-    "rdRear": {
-      "partNumber": "RD-RX820",
-      "weight": "303g",
-      "cageLength": "Medium",
-      "maxCassette": "45t",
-      "capacity": {
-        "max": "45t",
-        "maxCassette": "45t",
-        "minCassette": "10t"
-      },
-      "type": "Di2 électronique"
-    },
-    "rdFront": {
-      "partNumber": "FD-RX820",
-      "weight": "110g",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
-      "capacity": "17T",
-      "type": "Di2 électronique"
-    },
-    "shifters": {
-      "partNumber": "ST-RX820",
-      "weight": "280g (paire)",
-      "type": "STI mécanique"
-    },
-    "brakes": {
-      "partNumber": "BR-RX820",
-      "type": "Hydraulique à disque",
-      "rotor": "140/160mm",
-      "weight": "365g (paire)",
-      "technology": "Servo Wave gravel"
-    }
-  },
-  "GRX RX800": {
-    "speeds": 11,
-    "crank": {
-      "partNumber": "FC-RX800",
-      "chainrings": [
-        "48-31",
-        "46-30",
-        "42-32",
-        "40-30"
-      ],
-      "bcd": "110mm",
-      "cranklengths": [
-        "170",
-        "172.5",
-        "175"
-      ],
-      "weight": "758g",
-      "compatibility": "11v gravel"
-    },
-    "cassette": {
-      "partNumber": "CS-HG800",
-      "options": [
-        "11-34",
-        "11-40",
-        "11-42"
-      ],
-      "speeds": "11v",
-      "weight": "360g",
-      "technology": "HG-EV"
-    },
-    "bb": {
-      "partNumber": "SM-BB8000",
-      "standard": "BSA 68mm",
-      "axle": "24mm",
-      "weight": "74g"
-    },
-    "chain": {
-      "partNumber": "CN-HG601",
-      "links": "116",
-      "weight": "268g",
-      "technology": "HG-X 11v"
-    },
-    "rdRear": {
-      "partNumber": "RD-RX800",
-      "weight": "256g",
-      "cageLength": "Medium",
-      "maxCassette": "42t",
-      "capacity": {
-        "max": "42t",
-        "maxCassette": "42t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "FD-RX800",
-      "weight": "105g",
-      "mounting": "Braze-on"
-    },
-    "shifters": {
-      "partNumber": "ST-RX800",
-      "weight": "290g (paire)",
-      "type": "STI mécanique"
-    },
-    "brakes": {
-      "partNumber": "BR-RX810",
-      "type": "Hydraulique à disque",
-      "rotor": "140/160mm",
-      "weight": "375g (paire)"
-    }
-  },
-  "Sora R3000": {
-    "speeds": 9,
-    "crank": {
-      "partNumber": "FC-R3000",
-      "chainrings": [
-        "50-34"
-      ],
-      "bcd": "110mm",
-      "cranklengths": [
-        "165",
-        "170",
-        "172.5",
-        "175"
-      ],
-      "weight": "840g",
-      "compatibility": "9v"
-    },
-    "cassette": {
-      "partNumber": "CS-HG400",
-      "options": [
-        "11-25",
-        "11-28",
-        "11-30",
-        "11-32",
-        "11-34",
-        "12-25"
-      ],
-      "speeds": "9v",
-      "weight": "314g",
-      "technology": "HG"
-    },
-    "bb": {
-      "partNumber": "SM-BB3000",
-      "standard": "BSA 68mm",
-      "axle": "24mm",
-      "weight": "88g"
-    },
-    "chain": {
-      "partNumber": "CN-HG53",
-      "links": "116",
-      "weight": "303g",
-      "technology": "HG 9v"
-    },
-    "rdRear": {
-      "partNumber": "RD-R3000",
-      "weight": "252g",
-      "cageLength": "Short",
-      "maxCassette": "32t",
-      "capacity": {
-        "max": "32t",
-        "maxCassette": "32t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "FD-R3000",
-      "weight": "98g",
-      "mounting": "Braze-on"
-    },
-    "shifters": {
-      "partNumber": "ST-R3000",
-      "weight": "340g (paire)",
-      "type": "STI 9v"
-    },
-    "brakes": {
-      "partNumber": "BR-R3000",
-      "type": "Rim brake (étrier sur jante)",
-      "mounting": "Standard",
-      "weight": "195g (avant)",
-      "activation": "Câble mécanique"
-    }
-  },
-  "Claris R2000": {
-    "speeds": 8,
-    "crank": {
-      "partNumber": "FC-R2000",
-      "chainrings": [
-        "50-34"
-      ],
-      "bcd": "110mm",
-      "cranklengths": [
-        "165",
-        "170",
-        "175"
-      ],
-      "weight": "872g",
-      "compatibility": "8v"
-    },
-    "cassette": {
-      "partNumber": "CS-HG50",
-      "options": [
-        "11-28",
-        "11-30",
-        "11-32",
-        "11-34",
-        "12-28"
-      ],
-      "speeds": "8v",
-      "weight": "342g",
-      "technology": "HG"
-    },
-    "bb": {
-      "partNumber": "SM-BB2000",
-      "standard": "BSA 68mm",
-      "axle": "24mm",
-      "weight": "88g"
-    },
-    "chain": {
-      "partNumber": "CN-HG40",
-      "links": "116",
-      "weight": "310g",
-      "technology": "HG 8v"
-    },
-    "rdRear": {
-      "partNumber": "RD-R2000",
-      "weight": "268g",
-      "cageLength": "Short",
-      "maxCassette": "32t",
-      "capacity": {
-        "max": "32t",
-        "maxCassette": "32t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "FD-R2000",
-      "weight": "105g",
-      "mounting": "Braze-on"
-    },
-    "shifters": {
-      "partNumber": "ST-R2000",
-      "weight": "340g (paire)",
-      "type": "STI 8v"
-    },
-    "brakes": {
-      "partNumber": "BR-R2000",
-      "type": "Rim brake (étrier sur jante)",
-      "mounting": "Standard",
-      "weight": "205g (avant)",
-      "activation": "Câble mécanique"
+      "activation": "Câble mécanique",
+      "pads": "R55C4 (cartouche)"
     }
   },
   "Ultegra 6700": {
@@ -1342,7 +2215,8 @@
       ],
       "speeds": "10v",
       "weight": "242g (11-28T)",
-      "technology": "HG"
+      "technology": "HG",
+      "freehubType": "HG M (entretoise 1mm sur corps 11v)"
     },
     "bb": {
       "partNumber": "SM-BBR60",
@@ -1385,15 +2259,8 @@
       "weight": "165g (avant)",
       "rimBrake": true,
       "brakeSurface": "Jante (rim brake)",
-      "activation": "Câble mécanique"
-    },
-    "brakePads": {
-      "partNumber": "R55C3",
-      "type": "Patins mixtes",
-      "material": "Cork/Rubber",
-      "weight": "42g (paire)",
-      "compatibility": "Jantes alu/carbone",
-      "conditions": "Toutes conditions"
+      "activation": "Câble mécanique",
+      "pads": "R55C4 (cartouche)"
     }
   },
   "105 5700": {
@@ -1468,650 +2335,8 @@
       "weight": "175g (avant)",
       "rimBrake": true,
       "brakeSurface": "Jante (rim brake)",
-      "activation": "Câble mécanique"
-    },
-    "brakePads": {
-      "partNumber": "R55C3",
-      "type": "Patins standard",
-      "material": "Rubber compound",
-      "weight": "44g (paire)",
-      "compatibility": "Jantes alu",
-      "conditions": "Toutes conditions"
-    }
-  },
-  "Deore XT M770": {
-    "speeds": 10,
-    "crank": {
-      "partNumber": "FC-M770",
-      "chainrings": [
-        "42-32-24",
-        "44-32-22"
-      ],
-      "bcd": "104/64mm",
-      "cranklengths": [
-        "170",
-        "175",
-        "180"
-      ],
-      "weight": "795g",
-      "compatibility": "10v triple"
-    },
-    "cassette": {
-      "partNumber": "CS-M771",
-      "options": [
-        "11-32",
-        "11-34",
-        "11-36"
-      ],
-      "speeds": "10v",
-      "weight": "294g (11-32T)",
-      "technology": "HG"
-    },
-    "bb": {
-      "partNumber": "SM-BB80",
-      "standard": "BSA 68/73mm",
-      "axle": "24mm",
-      "weight": "88g"
-    },
-    "chain": {
-      "partNumber": "CN-HG95",
-      "links": "116",
-      "weight": "268g",
-      "technology": "HG-X 10v"
-    },
-    "rdRear": {
-      "partNumber": "RD-M770",
-      "weight": "215g",
-      "cageLength": "Medium",
-      "maxCassette": "36t",
-      "capacity": {
-        "max": "36t",
-        "maxCassette": "36t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "shifters": {
-      "partNumber": "SL-M770",
-      "weight": "145g (paire)",
-      "type": "Trigger 10v"
-    },
-    "rdFront": {
-      "partNumber": "FD-M770",
-      "weight": "95g",
-      "mounting": "Dual Pull"
-    },
-    "brakes": {
-      "partNumber": "BR-M775",
-      "type": "Hydraulique VTT",
-      "activation": "Huile hydraulique",
-      "brakeSurface": "Rotor (disque)",
-      "rotor": "160/180/203mm",
-      "weight": "310g (paire)",
-      "technology": "2 pistons"
-    }
-  },
-  "SLX M660": {
-    "speeds": 10,
-    "crank": {
-      "partNumber": "FC-M660",
-      "chainrings": [
-        "42-32-24",
-        "44-32-22"
-      ],
-      "bcd": "104/64mm",
-      "cranklengths": [
-        "170",
-        "175"
-      ],
-      "weight": "840g",
-      "compatibility": "10v triple"
-    },
-    "cassette": {
-      "partNumber": "CS-HG81",
-      "options": [
-        "11-32",
-        "11-34",
-        "11-36"
-      ],
-      "speeds": "10v",
-      "weight": "323g",
-      "technology": "HG"
-    },
-    "bb": {
-      "partNumber": "BB-MT500",
-      "standard": "BSA 68/73mm",
-      "axle": "24mm",
-      "weight": "88g"
-    },
-    "chain": {
-      "partNumber": "CN-HG54",
-      "links": "116",
-      "weight": "273g",
-      "technology": "HG 10v"
-    },
-    "rdRear": {
-      "partNumber": "RD-M660",
-      "weight": "235g",
-      "cageLength": "Medium",
-      "maxCassette": "36t",
-      "capacity": {
-        "max": "36t",
-        "maxCassette": "36t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "shifters": {
-      "partNumber": "SL-M660",
-      "weight": "145g (paire)",
-      "type": "Trigger 10v"
-    },
-    "rdFront": {
-      "partNumber": "FD-M660",
-      "weight": "102g",
-      "mounting": "Dual Pull"
-    },
-    "brakes": {
-      "partNumber": "BR-M665",
-      "type": "Hydraulique VTT",
-      "activation": "Huile hydraulique",
-      "brakeSurface": "Rotor (disque)",
-      "rotor": "160/180/203mm",
-      "weight": "330g (paire)",
-      "technology": "2 pistons"
-    }
-  },
-  "Deore M590": {
-    "speeds": 10,
-    "crank": {
-      "partNumber": "FC-M590",
-      "chainrings": [
-        "42-32-24",
-        "44-32-22"
-      ],
-      "bcd": "104/64mm",
-      "cranklengths": [
-        "170",
-        "175"
-      ],
-      "weight": "890g",
-      "compatibility": "10v triple"
-    },
-    "cassette": {
-      "partNumber": "CS-HG50",
-      "options": [
-        "11-32",
-        "11-34",
-        "11-36"
-      ],
-      "speeds": "10v",
-      "weight": "323g",
-      "technology": "HG"
-    },
-    "bb": {
-      "partNumber": "BB-ES300",
-      "standard": "BSA 68mm",
-      "axle": "24mm",
-      "weight": "88g"
-    },
-    "chain": {
-      "partNumber": "CN-HG54",
-      "links": "116",
-      "weight": "273g",
-      "technology": "HG 10v"
-    },
-    "rdRear": {
-      "partNumber": "RD-M590",
-      "weight": "265g",
-      "cageLength": "Medium",
-      "maxCassette": "36t",
-      "capacity": {
-        "max": "36t",
-        "maxCassette": "36t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "shifters": {
-      "partNumber": "SL-M590",
-      "weight": "145g (paire)",
-      "type": "Trigger 10v"
-    },
-    "rdFront": {
-      "partNumber": "FD-M590",
-      "weight": "110g",
-      "mounting": "Dual Pull"
-    },
-    "brakes": {
-      "partNumber": "BR-M595",
-      "type": "Hydraulique VTT",
-      "activation": "Huile hydraulique",
-      "brakeSurface": "Rotor (disque)",
-      "rotor": "160/180mm",
-      "weight": "350g (paire)",
-      "technology": "2 pistons"
-    }
-  },
-  "Alivio M4000": {
-    "speeds": 10,
-    "crank": {
-      "partNumber": "FC-M4000",
-      "chainrings": [
-        "40-30-22"
-      ],
-      "bcd": "104/64mm",
-      "cranklengths": [
-        "170",
-        "175"
-      ],
-      "weight": "950g",
-      "compatibility": "10v triple"
-    },
-    "cassette": {
-      "partNumber": "CS-HG50",
-      "options": [
-        "11-32",
-        "11-34",
-        "11-36"
-      ],
-      "speeds": "10v",
-      "weight": "323g",
-      "technology": "HG"
-    },
-    "bb": {
-      "partNumber": "BB-UN300",
-      "standard": "BSA 68mm",
-      "axle": "24mm",
-      "weight": "88g"
-    },
-    "chain": {
-      "partNumber": "CN-HG54",
-      "links": "116",
-      "weight": "289g",
-      "technology": "HG 10v"
-    },
-    "rdRear": {
-      "partNumber": "RD-M4000",
-      "weight": "290g",
-      "cageLength": "Medium",
-      "maxCassette": "36t",
-      "capacity": {
-        "max": "36t",
-        "maxCassette": "36t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "shifters": {
-      "partNumber": "SL-M4000",
-      "weight": "145g (paire)",
-      "type": "Trigger 10v"
-    },
-    "rdFront": {
-      "partNumber": "FD-M4000",
-      "weight": "115g",
-      "mounting": "Dual Pull"
-    },
-    "brakes": {
-      "partNumber": "BR-M4050",
-      "type": "Hydraulique VTT",
-      "activation": "Huile hydraulique",
-      "brakeSurface": "Rotor (disque)",
-      "rotor": "160/180mm",
-      "weight": "370g (paire)",
-      "technology": "2 pistons"
-    }
-  },
-  "Chaîne CN-M9100": {
-    "speeds": 12,
-    "chain": {
-      "partNumber": "CN-M9100",
-      "links": "126",
-      "weight": "242g",
-      "technology": "HG+ 12v MTB XTR, Quick-Link"
-    }
-  },
-  "Chaîne CN-M8100": {
-    "speeds": 12,
-    "chain": {
-      "partNumber": "CN-M8100",
-      "links": "126",
-      "weight": "257g",
-      "technology": "HG+ 12v MTB XT, Quick-Link"
-    }
-  },
-  "Chaîne CN-M7100": {
-    "speeds": 12,
-    "chain": {
-      "partNumber": "CN-M7100",
-      "links": "126",
-      "weight": "257g",
-      "technology": "HG+ 12v MTB SLX, Quick-Link"
-    }
-  },
-  "Chaîne CN-M6100": {
-    "speeds": 12,
-    "chain": {
-      "partNumber": "CN-M6100",
-      "links": "126",
-      "weight": "282g",
-      "technology": "HG+ 12v MTB Deore, Quick-Link"
-    }
-  },
-  "Chaîne CN-LG500": {
-    "speeds": 12,
-    "chain": {
-      "partNumber": "CN-LG500",
-      "links": "126",
-      "weight": "320g",
-      "technology": "Linkglide 12v E-bike ultra-résistant, 3x durée de vie"
-    }
-  },
-  "Chaîne CN-HG901": {
-    "speeds": 11,
-    "chain": {
-      "partNumber": "CN-HG901",
-      "links": "116",
-      "weight": "246g",
-      "technology": "HG-X11 Dura-Ace/Ultegra, Sil-Tec coating, Quick-Link"
-    }
-  },
-  "Chaîne CN-HG701": {
-    "speeds": 11,
-    "chain": {
-      "partNumber": "CN-HG701",
-      "links": "116",
-      "weight": "252g",
-      "technology": "HG-X11 Ultegra/105, Sil-Tec coating, Quick-Link"
-    }
-  },
-  "Chaîne CN-HG601": {
-    "speeds": 11,
-    "chain": {
-      "partNumber": "CN-HG601",
-      "links": "116",
-      "weight": "257g",
-      "technology": "HG-X11 105, Quick-Link"
-    }
-  },
-  "Chaîne CN-E8000": {
-    "speeds": 11,
-    "chain": {
-      "partNumber": "CN-E8000",
-      "links": "138",
-      "weight": "350g",
-      "technology": "E-MTB Steps 11v renforcé, Dynamic Chain"
-    }
-  },
-  "Chaîne CN-HG95": {
-    "speeds": 10,
-    "chain": {
-      "partNumber": "CN-HG95",
-      "links": "116",
-      "weight": "279g",
-      "technology": "HG-X 10v XT/SLX, Quick-Link"
-    }
-  },
-  "Chaîne CN-HG54": {
-    "speeds": 10,
-    "chain": {
-      "partNumber": "CN-HG54",
-      "links": "116",
-      "weight": "302g",
-      "technology": "HG 10v Tiagra/Deore"
-    }
-  },
-  "Chaîne CN-HG93": {
-    "speeds": 9,
-    "chain": {
-      "partNumber": "CN-HG93",
-      "links": "116",
-      "weight": "280g",
-      "technology": "HG 9v XTR/XT, Quick-Link"
-    }
-  },
-  "Chaîne CN-HG53": {
-    "speeds": 9,
-    "chain": {
-      "partNumber": "CN-HG53",
-      "links": "116",
-      "weight": "310g",
-      "technology": "HG 9v Deore/Alivio"
-    }
-  },
-  "Chaîne CN-E6070-9": {
-    "speeds": 9,
-    "chain": {
-      "partNumber": "CN-E6070-9",
-      "links": "138",
-      "weight": "380g",
-      "technology": "E-bike Steps 9v renforcé"
-    }
-  },
-  "Chaîne CN-HG40": {
-    "speeds": 8,
-    "chain": {
-      "partNumber": "CN-HG40",
-      "links": "116",
-      "weight": "320g",
-      "technology": "HG 6/7/8v Tourney/Altus économique"
-    }
-  },
-  "Chaîne CN-HG71": {
-    "speeds": 8,
-    "chain": {
-      "partNumber": "CN-HG71",
-      "links": "116",
-      "weight": "298g",
-      "technology": "HG 8v standard"
-    }
-  },
-  "Chaîne CN-NX10": {
-    "speeds": 1,
-    "chain": {
-      "partNumber": "CN-NX10",
-      "links": "116",
-      "weight": "380g",
-      "technology": "Single speed 1/2\" x 1/8\" Track/Fixie ultra-résistant"
-    }
-  },
-  "Deore XT M8100": {
-    "speeds": 12,
-    "rdRear": {
-      "partNumber": "RD-M8100-SGS",
-      "weight": "328g",
-      "cageLength": "Long (SGS)",
-      "maxCassette": "51t",
-      "capacity": {
-        "max": "47t",
-        "maxCassette": "51t",
-        "minCassette": "10t"
-      },
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "FD-M8100",
-      "weight": "113g",
-      "mounting": "Side-swing"
-    },
-    "cassette": {
-      "partNumber": "CS-M8100",
-      "options": [
-        "10-45",
-        "10-51"
-      ],
-      "speeds": "12v",
-      "weight": "461g",
-      "technology": "Hyperglide+"
-    },
-    "brakes": {
-      "partNumber": "BR-M8120",
-      "type": "Hydraulique 4 pistons",
-      "rotor": "180/203mm",
-      "weight": "405g (paire)",
-      "technology": "4-piston VTT"
-    }
-  },
-  "SLX M7100": {
-    "speeds": 12,
-    "rdRear": {
-      "partNumber": "RD-M7100-SGS",
-      "weight": "352g",
-      "cageLength": "Long (SGS)",
-      "maxCassette": "51t",
-      "capacity": {
-        "max": "47t",
-        "maxCassette": "51t",
-        "minCassette": "10t"
-      },
-      "type": "Mécanique"
-    },
-    "cassette": {
-      "partNumber": "CS-M7100",
-      "options": [
-        "10-51"
-      ],
-      "speeds": "12v",
-      "weight": "534g",
-      "technology": "Hyperglide+"
-    },
-    "brakes": {
-      "partNumber": "BR-M7120",
-      "type": "Hydraulique 4 pistons",
-      "rotor": "180/203mm",
-      "weight": "425g (paire)",
-      "technology": "4-piston VTT"
-    }
-  },
-  "Deore M6100": {
-    "speeds": 12,
-    "rdRear": {
-      "partNumber": "RD-M6100-SGS",
-      "weight": "378g",
-      "cageLength": "Long (SGS)",
-      "maxCassette": "51t",
-      "capacity": {
-        "max": "47t",
-        "maxCassette": "51t",
-        "minCassette": "10t"
-      },
-      "type": "Mécanique"
-    },
-    "cassette": {
-      "partNumber": "CS-M6100",
-      "options": [
-        "10-51"
-      ],
-      "speeds": "12v",
-      "weight": "563g",
-      "technology": "Hyperglide+"
-    },
-    "brakes": {
-      "partNumber": "BR-M6120",
-      "type": "Hydraulique 4 pistons",
-      "rotor": "180/203mm",
-      "weight": "445g (paire)",
-      "technology": "4-piston VTT"
-    }
-  },
-  "Deore XT M8000": {
-    "speeds": 11,
-    "rdRear": {
-      "partNumber": "RD-M8000-SGS",
-      "weight": "268g",
-      "cageLength": "Long (SGS)",
-      "maxCassette": "46t",
-      "capacity": {
-        "max": "45t",
-        "maxCassette": "46t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "FD-M8000",
-      "weight": "100g",
-      "mounting": "Side-swing"
-    },
-    "cassette": {
-      "partNumber": "CS-M8000",
-      "options": [
-        "11-40",
-        "11-42",
-        "11-46"
-      ],
-      "speeds": "11v",
-      "weight": "390g",
-      "technology": "Hyperglide"
-    },
-    "brakes": {
-      "partNumber": "BR-M8020",
-      "type": "Hydraulique 4 pistons",
-      "rotor": "180/203mm",
-      "weight": "395g (paire)",
-      "technology": "4-piston VTT"
-    }
-  },
-  "SLX M7000": {
-    "speeds": 11,
-    "rdRear": {
-      "partNumber": "RD-M7000-SGS",
-      "weight": "295g",
-      "cageLength": "Long (SGS)",
-      "maxCassette": "46t",
-      "capacity": {
-        "max": "45t",
-        "maxCassette": "46t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "cassette": {
-      "partNumber": "CS-M7000",
-      "options": [
-        "11-42"
-      ],
-      "speeds": "11v",
-      "weight": "465g",
-      "technology": "Hyperglide"
-    },
-    "brakes": {
-      "partNumber": "BR-M7000",
-      "type": "Hydraulique 2 pistons",
-      "rotor": "160/180mm",
-      "weight": "320g (paire)"
-    }
-  },
-  "Deore M5100": {
-    "speeds": 11,
-    "rdRear": {
-      "partNumber": "RD-M5100-SGS",
-      "weight": "320g",
-      "cageLength": "Long (SGS)",
-      "maxCassette": "51t",
-      "capacity": {
-        "max": "47t",
-        "maxCassette": "51t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "cassette": {
-      "partNumber": "CS-M5100",
-      "options": [
-        "11-42",
-        "11-51"
-      ],
-      "speeds": "11v",
-      "weight": "534g",
-      "technology": "Hyperglide"
-    },
-    "brakes": {
-      "partNumber": "BR-M5100",
-      "type": "Hydraulique 2 pistons",
-      "rotor": "160/180mm",
-      "weight": "340g (paire)"
+      "activation": "Câble mécanique",
+      "pads": "R55C4 (cartouche)"
     }
   },
   "Dura-Ace 7900 (10v)": {
@@ -2136,14 +2361,6 @@
       "capacity": "14T",
       "type": "Mécanique"
     },
-    "brakePads": {
-      "partNumber": "R55C3",
-      "type": "Patins carbone",
-      "material": "Carbone",
-      "weight": "38g (paire)",
-      "compatibility": "Jantes carbone",
-      "conditions": "Sec et pluie"
-    },
     "brakes": {
       "partNumber": "BR-7900",
       "type": "Rim brake (étrier sur jante)",
@@ -2151,7 +2368,227 @@
       "brakeSurface": "Jante (rim brake)",
       "mounting": "Standard",
       "weight": "145g (avant)",
-      "rimBrake": true
+      "rimBrake": true,
+      "pads": "R55C4 (cartouche)"
+    }
+  },
+  "Chaîne CN-M9100": {
+    "speeds": 12,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-M9100",
+      "links": "116 / 126 / 138",
+      "weight": "242g",
+      "technology": "Hyperglide+ 12v XTR / Dura-Ace, SIL-TEC, Quick-Link SM-CN910-12",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-M8100": {
+    "speeds": 12,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-M8100",
+      "links": "116 / 126 / 138",
+      "weight": "252g",
+      "technology": "Hyperglide+ 12v XT / Ultegra, Quick-Link SM-CN910-12",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-M7100": {
+    "speeds": 12,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-M7100",
+      "links": "116 / 126 / 138",
+      "weight": "252g",
+      "technology": "Hyperglide+ 12v SLX / 105, Quick-Link SM-CN910-12",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-M6100": {
+    "speeds": 12,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-M6100",
+      "links": "116 / 126 / 138",
+      "technology": "Hyperglide+ 12v Deore, Quick-Link SM-CN910-12",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-LG500": {
+    "speeds": 11,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-LG500",
+      "links": "116 / 126 / 138",
+      "weight": "257g",
+      "technology": "LinkGlide 11/10v (CUES), Quick-Link SM-CN900-11",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-HG901-11": {
+    "speeds": 11,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-HG901-11",
+      "links": "116 / 138",
+      "weight": "247g",
+      "technology": "HG-X11 Dura-Ace, SIL-TEC, Quick-Link SM-CN900-11",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-HG701-11": {
+    "speeds": 11,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-HG701-11",
+      "links": "116 / 126 / 138",
+      "weight": "257g",
+      "technology": "HG-X11 Ultegra / XT, SIL-TEC, Quick-Link SM-CN900-11",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-HG601-11": {
+    "speeds": 11,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-HG601-11",
+      "links": "116 / 126 / 138",
+      "weight": "257g",
+      "technology": "HG-X11 105 / SLX, Quick-Link SM-CN900-11",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-E8000-11": {
+    "speeds": 11,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-E8000-11",
+      "links": "116 / 126 / 138",
+      "weight": "257g",
+      "technology": "HG-X11 E-Bike, Quick-Link SM-CN900-11",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-E6090-10": {
+    "speeds": 10,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-E6090-10",
+      "links": "118 / 126 / 138",
+      "weight": "276g",
+      "technology": "HG-X 10v E-Bike",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-6701": {
+    "speeds": 10,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-6701",
+      "links": "116",
+      "weight": "267g",
+      "technology": "Double HG directionnelle 10v route",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-4601": {
+    "speeds": 10,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-4601",
+      "links": "116",
+      "weight": "277g",
+      "technology": "Double HG directionnelle 10v Tiagra",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-HG95": {
+    "speeds": 10,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-HG95",
+      "links": "116",
+      "weight": "268g",
+      "technology": "HG-X 10v, SIL-TEC",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-HG54": {
+    "speeds": 10,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-HG54",
+      "links": "116",
+      "weight": "273g",
+      "technology": "HG-X 10v",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-HG93": {
+    "speeds": 9,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-HG93",
+      "links": "116",
+      "weight": "299g",
+      "technology": "HG 9v",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-E6070-9": {
+    "speeds": 9,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-E6070-9",
+      "links": "118 / 126 / 138",
+      "weight": "276g",
+      "technology": "HG 9v E-Bike",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-HG53": {
+    "speeds": 9,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-HG53",
+      "links": "116",
+      "weight": "299g",
+      "technology": "HG 9v",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-HG71": {
+    "speeds": 8,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-HG71",
+      "links": "116 / 138",
+      "weight": "324g",
+      "technology": "HG 6/7/8v, Quick-Link CN-UG51 ou goupille",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-HG40": {
+    "speeds": 8,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-HG40",
+      "links": "116",
+      "weight": "324g",
+      "technology": "HG 6/7/8v, Quick-Link CN-UG51",
+      "note": "Poids catalogue: chaîne 114 maillons"
+    }
+  },
+  "Chaîne CN-NX10": {
+    "speeds": 1,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "CN-NX10",
+      "links": "114",
+      "weight": "358g",
+      "technology": "1/2\" x 1/8\" moyeu interne / single speed",
+      "note": "Poids catalogue: chaîne 114 maillons"
     }
   }
 }

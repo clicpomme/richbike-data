@@ -1,413 +1,368 @@
 {
-  "MZ90": {
+  "MZ 12v (RD-MZ600)": {
     "speeds": 12,
-    "rdRear": {
-      "partNumber": "RDM-MZ90",
-      "weight": "330g",
-      "cageLength": "Long",
-      "maxCassette": "52t",
-      "capacity": {
-        "max": "52t",
-        "maxCassette": "52t",
-        "minCassette": "10t"
-      },
-      "type": "Mécanique"
+    "category": "VTT",
+    "cassette": {
+      "partNumber": "CSMZ903",
+      "options": [
+        "11-51"
+      ],
+      "speeds": "12v",
+      "weight": "497g",
+      "technology": "Spiders alu, 39-45-51T en A7075",
+      "freehubType": "HG",
+      "note": "Aussi CSMZ800 11-51 (économique), CSMZ90X 11-51, CSMZ930 10-51 MicroSpline"
     },
+    "rdRear": {
+      "partNumber": "RD-MZ600 Medium",
+      "weight": "278g",
+      "cageLength": "Medium",
+      "maxCassette": "51t",
+      "capacity": {
+        "max": "40T",
+        "maxCassette": "51t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "clutch": true,
+      "note": "Stabilisateur de chaîne intégré"
+    }
+  },
+  "Cassette CSMZ90X 11-51T": {
+    "speeds": 12,
+    "category": "MTB Performance",
+    "cassette": {
+      "partNumber": "CSMZ90X",
+      "options": [
+        "11-51"
+      ],
+      "speeds": "12v",
+      "weight": "534g",
+      "technology": "A7075 largest 2 sprockets, spider alloy spiders",
+      "freehubType": "HG-M",
+      "note": "Compatibilité: Shimano 12-speed MTB. Finis: X (Metallic Silver)"
+    }
+  },
+  "Cassette CSMZ90 11-51T": {
+    "speeds": 12,
+    "category": "MTB Performance",
     "cassette": {
       "partNumber": "CSMZ90",
       "options": [
-        "10-51"
+        "11-51"
       ],
       "speeds": "12v",
-      "weight": "567g"
-    },
-    "shifters": {
-      "partNumber": "SLM-MZ90",
-      "weight": "140g",
-      "type": "Trigger 12v"
+      "weight": "497g",
+      "technology": "A7075 largest sprocket, spider alloy spiders",
+      "freehubType": "HG-M",
+      "note": "Compatibilité: Shimano 12-speed MTB. Finis: X (Metallic Silver), 1 (Metallic Silver + Black), E (ED Black)"
     }
   },
-  "MZ80": {
+  "Cassette CSMZ93 11-51T": {
     "speeds": 12,
-    "rdRear": {
-      "partNumber": "RDM-MZ80",
-      "weight": "355g",
-      "cageLength": "Long",
-      "maxCassette": "52t",
-      "capacity": {
-        "max": "52t",
-        "maxCassette": "52t",
-        "minCassette": "10t"
-      },
-      "type": "Mécanique"
-    },
+    "category": "MTB Budget",
     "cassette": {
-      "partNumber": "CSMZ80",
+      "partNumber": "CSMZ93",
       "options": [
-        "11-50"
+        "11-51"
       ],
       "speeds": "12v",
-      "weight": "585g"
-    },
-    "shifters": {
-      "partNumber": "SLM-MZ80",
-      "weight": "145g",
-      "type": "Trigger 12v"
+      "weight": "547g",
+      "technology": "A7075 39-45-51T sprockets, spider steel spiders",
+      "freehubType": "HG-M",
+      "note": "Compatibilité: Shimano 12-speed MTB. Finis: E (ED Black), X (Metallic Silver), 1 (Metallic Silver + Black)"
     }
   },
-  "MX8": {
-    "speeds": 11,
-    "rdRear": {
-      "partNumber": "RDM-MX8",
-      "weight": "305g",
-      "cageLength": "Long",
-      "maxCassette": "50t",
-      "capacity": {
-        "max": "50t",
-        "maxCassette": "50t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
+  "Cassette CSRS1 11-30T": {
+    "speeds": 12,
+    "category": "Road",
     "cassette": {
-      "partNumber": "CSMX8",
+      "partNumber": "CSRS1",
       "options": [
-        "11-46",
-        "11-50"
+        "11-30"
       ],
-      "speeds": "11v",
-      "weight": "540g"
-    },
-    "shifters": {
-      "partNumber": "SLM-MX8",
-      "weight": "135g",
-      "type": "Trigger 11v"
+      "speeds": "12v",
+      "weight": "308g",
+      "technology": "spider alloy",
+      "freehubType": "HG-L",
+      "note": "Compatibilité: Shimano 12-speed Road. Finis: X (Metallic Silver)"
     }
   },
-  "MX3": {
+  "Cassette CSRS1 11-34T": {
+    "speeds": 12,
+    "category": "Road",
+    "cassette": {
+      "partNumber": "CSRS1",
+      "options": [
+        "11-34"
+      ],
+      "speeds": "12v",
+      "weight": "356g",
+      "technology": "spider alloy",
+      "freehubType": "HG-L",
+      "note": "Compatibilité: Shimano 12-speed Road. Finis: X (Metallic Silver)"
+    }
+  },
+  "Cassette CSRS1 11-36T": {
+    "speeds": 12,
+    "category": "Road",
+    "cassette": {
+      "partNumber": "CSRS1",
+      "options": [
+        "11-36"
+      ],
+      "speeds": "12v",
+      "weight": "367g",
+      "technology": "spider alloy",
+      "freehubType": "HG-L",
+      "note": "Compatibilité: Shimano 12-speed Road. Finis: X (Metallic Silver)"
+    }
+  },
+  "Cassette CSMX3 11-51T": {
     "speeds": 11,
-    "rdRear": {
-      "partNumber": "RDM-MX3",
-      "weight": "320g",
-      "cageLength": "Long",
-      "maxCassette": "46t",
-      "capacity": {
-        "max": "46t",
-        "maxCassette": "46t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
+    "category": "MTB Performance",
     "cassette": {
       "partNumber": "CSMX3",
       "options": [
-        "11-42",
+        "11-51"
+      ],
+      "speeds": "11v",
+      "weight": "543g",
+      "technology": "A7075 largest 2 sprockets, spider alloy spiders",
+      "freehubType": "HG-M",
+      "note": "Compatibilité: Shimano 11-speed MTB. Finis: X (Metallic Silver)"
+    }
+  },
+  "Cassette CSMX3 11-46T": {
+    "speeds": 11,
+    "category": "MTB Performance",
+    "cassette": {
+      "partNumber": "CSMX3",
+      "options": [
         "11-46"
       ],
       "speeds": "11v",
-      "weight": "505g"
-    },
-    "shifters": {
-      "partNumber": "SLM-MX3",
-      "weight": "140g",
-      "type": "Trigger 11v"
+      "weight": "587g",
+      "technology": "A7075 largest sprocket, spider alloy spiders",
+      "freehubType": "HG-M",
+      "note": "Compatibilité: Shimano 11-speed MTB. Finis: X (Metallic Silver)"
     }
   },
-  "MS8": {
+  "Cassette CSMX3 11-42T": {
     "speeds": 11,
-    "rdRear": {
-      "partNumber": "RDM-MS8",
-      "weight": "285g",
-      "cageLength": "Medium",
-      "maxCassette": "42t",
-      "capacity": {
-        "max": "42t",
-        "maxCassette": "42t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
+    "category": "MTB Performance",
     "cassette": {
-      "partNumber": "CSMS8",
+      "partNumber": "CSMX3",
       "options": [
-        "11-36",
         "11-42"
       ],
       "speeds": "11v",
-      "weight": "395g"
-    },
-    "shifters": {
-      "partNumber": "SLM-MS8",
-      "weight": "130g",
-      "type": "Trigger 11v"
+      "weight": "485g",
+      "technology": "A7075 largest sprocket, spider alloy spiders",
+      "freehubType": "HG-M",
+      "note": "Compatibilité: Shimano 11-speed MTB. Finis: X (Metallic Silver)"
     }
   },
-  "M9": {
-    "speeds": 10,
-    "rdRear": {
-      "partNumber": "RDM-M9",
-      "weight": "340g",
-      "cageLength": "Long",
-      "maxCassette": "46t",
-      "capacity": {
-        "max": "46t",
-        "maxCassette": "46t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
+  "Cassette CSRX1 11-28T": {
+    "speeds": 11,
+    "category": "Road",
     "cassette": {
-      "partNumber": "CSM9",
+      "partNumber": "CSRX1",
       "options": [
-        "11-42",
+        "11-28"
+      ],
+      "speeds": "11v",
+      "weight": "307g",
+      "technology": "spider steel",
+      "freehubType": "HG-L",
+      "note": "Compatibilité: Shimano 11-speed Road. Finis: X (Metallic Silver), E (ED Black)"
+    }
+  },
+  "Cassette CSRX1 11-32T": {
+    "speeds": 11,
+    "category": "Road",
+    "cassette": {
+      "partNumber": "CSRX1",
+      "options": [
+        "11-32"
+      ],
+      "speeds": "11v",
+      "weight": "341g",
+      "technology": "spider steel",
+      "freehubType": "HG-L",
+      "note": "Compatibilité: Shimano 11-speed Road. Finis: X (Metallic Silver), E (ED Black)"
+    }
+  },
+  "Cassette CSRX1 11-42T": {
+    "speeds": 11,
+    "category": "Road/Gravel",
+    "cassette": {
+      "partNumber": "CSRX1",
+      "options": [
+        "11-42"
+      ],
+      "speeds": "11v",
+      "weight": "404g",
+      "technology": "A7075 largest sprocket, spider alloy spiders",
+      "freehubType": "HG-L",
+      "note": "Compatibilité: Shimano 11-speed Road/Gravel. Finis: E (ED Black), X (Metallic Silver)"
+    }
+  },
+  "Cassette CSRX0 11-28T": {
+    "speeds": 11,
+    "category": "Road Performance",
+    "cassette": {
+      "partNumber": "CSRX0",
+      "options": [
+        "11-28"
+      ],
+      "speeds": "11v",
+      "weight": "278g",
+      "technology": "spider alloy",
+      "freehubType": "HG-L",
+      "note": "Compatibilité: Shimano 11-speed Road. Finis: X (Metallic Silver)"
+    }
+  },
+  "Cassette CSMX3 10s 11-46T": {
+    "speeds": 10,
+    "category": "MTB",
+    "cassette": {
+      "partNumber": "CSMX3",
+      "options": [
         "11-46"
       ],
       "speeds": "10v",
-      "weight": "480g"
-    },
-    "shifters": {
-      "partNumber": "SLM-M9",
-      "weight": "145g",
-      "type": "Trigger 10v"
+      "weight": "648g",
+      "technology": "spider alloy spiders",
+      "freehubType": "HG-M",
+      "note": "Compatibilité: Shimano 10-speed MTB. Finis: X (Metallic Silver), E (ED Black)"
     }
   },
-  "CSMZ90X 11-51T": {
-    "type": "Cassette",
-    "speeds": 12,
-    "range": "11-51T",
-    "compatibility": "Shimano 12-speed MTB",
-    "freehubBody": "HG-M",
-    "material": "A7075 largest 2 sprockets",
-    "spider": "Alloy spiders",
-    "lockring": "Alloy",
-    "weight": "534g",
-    "finish": "X (Metallic Silver)",
-    "category": "MTB Performance"
-  },
-  "CSMZ90 11-51T": {
-    "type": "Cassette",
-    "speeds": 12,
-    "range": "11-51T",
-    "compatibility": "Shimano 12-speed MTB",
-    "freehubBody": "HG-M",
-    "material": "A7075 largest sprocket",
-    "spider": "Alloy spiders",
-    "lockring": "Alloy",
-    "weight": "497g",
-    "finish": "X (Metallic Silver), 1 (Metallic Silver + Black), E (ED Black)",
-    "category": "MTB Performance"
-  },
-  "CSMZ93 11-51T": {
-    "type": "Cassette",
-    "speeds": 12,
-    "range": "11-51T",
-    "compatibility": "Shimano 12-speed MTB",
-    "freehubBody": "HG-M",
-    "material": "A7075 39-45-51T sprockets",
-    "spider": "Steel spiders",
-    "lockring": "Alloy",
-    "weight": "547g",
-    "finish": "E (ED Black), X (Metallic Silver), 1 (Metallic Silver + Black)",
-    "category": "MTB Budget"
-  },
-  "CSRS1 11-30T": {
-    "type": "Cassette",
-    "speeds": 12,
-    "range": "11-30T",
-    "compatibility": "Shimano 12-speed Road",
-    "freehubBody": "HG-L",
-    "spider": "Alloy",
-    "lockring": "Alloy",
-    "spacers": "Alloy",
-    "weight": "308g",
-    "finish": "X (Metallic Silver)",
-    "category": "Road"
-  },
-  "CSRS1 11-34T": {
-    "type": "Cassette",
-    "speeds": 12,
-    "range": "11-34T",
-    "compatibility": "Shimano 12-speed Road",
-    "freehubBody": "HG-L",
-    "spider": "Alloy",
-    "lockring": "Alloy",
-    "spacers": "Alloy",
-    "weight": "356g",
-    "finish": "X (Metallic Silver)",
-    "category": "Road"
-  },
-  "CSRS1 11-36T": {
-    "type": "Cassette",
-    "speeds": 12,
-    "range": "11-36T",
-    "compatibility": "Shimano 12-speed Road",
-    "freehubBody": "HG-L",
-    "spider": "Alloy",
-    "lockring": "Alloy",
-    "spacers": "Alloy",
-    "weight": "367g",
-    "finish": "X (Metallic Silver)",
-    "category": "Road"
-  },
-  "CSMX3 11-51T": {
-    "type": "Cassette",
-    "speeds": 11,
-    "range": "11-51T",
-    "compatibility": "Shimano 11-speed MTB",
-    "freehubBody": "HG-M",
-    "material": "A7075 largest 2 sprockets",
-    "spider": "Alloy spiders",
-    "lockring": "Alloy",
-    "spacers": "Alloy",
-    "weight": "543g",
-    "finish": "X (Metallic Silver)",
-    "category": "MTB Performance"
-  },
-  "CSMX3 11-46T": {
-    "type": "Cassette",
-    "speeds": 11,
-    "range": "11-46T",
-    "compatibility": "Shimano 11-speed MTB",
-    "freehubBody": "HG-M",
-    "material": "A7075 largest sprocket",
-    "spider": "Alloy spiders",
-    "lockring": "Alloy",
-    "spacers": "Alloy",
-    "weight": "587g",
-    "finish": "X (Metallic Silver)",
-    "category": "MTB Performance"
-  },
-  "CSMX3 11-42T": {
-    "type": "Cassette",
-    "speeds": 11,
-    "range": "11-42T",
-    "compatibility": "Shimano 11-speed MTB",
-    "freehubBody": "HG-M",
-    "material": "A7075 largest sprocket",
-    "spider": "Alloy spiders",
-    "lockring": "Alloy",
-    "spacers": "Alloy",
-    "weight": "485g",
-    "finish": "X (Metallic Silver)",
-    "category": "MTB Performance"
-  },
-  "CSRX1 11-28T": {
-    "type": "Cassette",
-    "speeds": 11,
-    "range": "11-28T",
-    "compatibility": "Shimano 11-speed Road",
-    "freehubBody": "HG-L",
-    "spider": "Steel",
-    "weight": "307g",
-    "finish": "X (Metallic Silver), E (ED Black)",
-    "category": "Road"
-  },
-  "CSRX1 11-32T": {
-    "type": "Cassette",
-    "speeds": 11,
-    "range": "11-32T",
-    "compatibility": "Shimano 11-speed Road",
-    "freehubBody": "HG-L",
-    "spider": "Steel",
-    "weight": "341g",
-    "finish": "X (Metallic Silver), E (ED Black)",
-    "category": "Road"
-  },
-  "CSRX1 11-42T": {
-    "type": "Cassette",
-    "speeds": 11,
-    "range": "11-42T",
-    "compatibility": "Shimano 11-speed Road/Gravel",
-    "freehubBody": "HG-L",
-    "material": "A7075 largest sprocket",
-    "spider": "Alloy spiders",
-    "lockring": "Alloy",
-    "spacers": "Alloy",
-    "weight": "404g",
-    "finish": "E (ED Black), X (Metallic Silver)",
-    "category": "Road/Gravel"
-  },
-  "CSRX0 11-28T": {
-    "type": "Cassette",
-    "speeds": 11,
-    "range": "11-28T",
-    "compatibility": "Shimano 11-speed Road",
-    "freehubBody": "HG-L",
-    "spider": "Alloy",
-    "lockring": "Alloy",
-    "spacers": "Alloy",
-    "weight": "278g",
-    "finish": "X (Metallic Silver)",
-    "category": "Road Performance"
-  },
-  "CSMX3 10s 11-46T": {
-    "type": "Cassette",
+  "Cassette CSMX3 10s 11-42T": {
     "speeds": 10,
-    "range": "11-46T",
-    "compatibility": "Shimano 10-speed MTB",
-    "freehubBody": "HG-M",
-    "spider": "Alloy spiders",
-    "weight": "648g",
-    "finish": "X (Metallic Silver), E (ED Black)",
-    "category": "MTB"
+    "category": "MTB",
+    "cassette": {
+      "partNumber": "CSMX3",
+      "options": [
+        "11-42"
+      ],
+      "speeds": "10v",
+      "weight": "486g",
+      "technology": "spider alloy spiders",
+      "freehubType": "HG-M",
+      "note": "Compatibilité: Shimano 10-speed MTB. Finis: X (Metallic Silver), E (ED Black)"
+    }
   },
-  "CSMX3 10s 11-42T": {
-    "type": "Cassette",
+  "Cassette CSRS0 11-28T": {
     "speeds": 10,
-    "range": "11-42T",
-    "compatibility": "Shimano 10-speed MTB",
-    "freehubBody": "HG-M",
-    "spider": "Alloy spiders",
-    "weight": "486g",
-    "finish": "X (Metallic Silver), E (ED Black)",
-    "category": "MTB"
+    "category": "Road",
+    "cassette": {
+      "partNumber": "CSRS0",
+      "options": [
+        "11-28"
+      ],
+      "speeds": "10v",
+      "weight": "245g",
+      "technology": "spider alloy",
+      "freehubType": "HG-M",
+      "note": "Compatibilité: Shimano 10-speed Road. Finis: X (Metallic Silver)"
+    }
   },
-  "CSRS0 11-28T": {
-    "type": "Cassette",
+  "Cassette CSRS0 11-32T": {
     "speeds": 10,
-    "range": "11-28T",
-    "compatibility": "Shimano 10-speed Road",
-    "freehubBody": "HG-M",
-    "spider": "Alloy",
-    "spacers": "Alloy",
-    "weight": "245g",
-    "finish": "X (Metallic Silver)",
-    "category": "Road"
+    "category": "Road",
+    "cassette": {
+      "partNumber": "CSRS0",
+      "options": [
+        "11-32"
+      ],
+      "speeds": "10v",
+      "weight": "304g",
+      "technology": "spider alloy",
+      "freehubType": "HG-M",
+      "note": "Compatibilité: Shimano 10-speed Road. Finis: X (Metallic Silver)"
+    }
   },
-  "CSRS0 11-32T": {
-    "type": "Cassette",
-    "speeds": 10,
-    "range": "11-32T",
-    "compatibility": "Shimano 10-speed Road",
-    "freehubBody": "HG-M",
-    "spider": "Alloy",
-    "spacers": "Alloy",
-    "weight": "304g",
-    "finish": "X (Metallic Silver)",
-    "category": "Road"
-  },
-  "CSMX3 9s 11-46T": {
-    "type": "Cassette",
+  "Cassette CSMX3 9s 11-46T": {
     "speeds": 9,
-    "range": "11-46T",
-    "compatibility": "Shimano 9-speed MTB",
-    "freehubBody": "HG-M",
-    "material": "A7075 largest sprocket",
-    "spider": "Alloy",
-    "lockring": "Alloy",
-    "spacers": "Alloy",
-    "weight": "460g",
-    "finish": "E (ED Black + A7075 Black), N (Nickel + A7075 Gray)",
-    "category": "MTB"
+    "category": "MTB",
+    "cassette": {
+      "partNumber": "CSMX3",
+      "options": [
+        "11-46"
+      ],
+      "speeds": "9v",
+      "weight": "460g",
+      "technology": "A7075 largest sprocket, spider alloy",
+      "freehubType": "HG-M",
+      "note": "Compatibilité: Shimano 9-speed MTB. Finis: E (ED Black + A7075 Black), N (Nickel + A7075 Gray)"
+    }
   },
-  "CSM66 11-40T": {
-    "type": "Cassette",
+  "Cassette CSM66 11-40T": {
     "speeds": 8,
-    "range": "11-40T",
-    "compatibility": "Shimano 8-speed MTB",
-    "freehubBody": "HG-M",
-    "weight": "459g",
-    "finish": "N (Nickel), E (ED Black)",
-    "category": "MTB"
+    "category": "MTB",
+    "cassette": {
+      "partNumber": "CSM66",
+      "options": [
+        "11-40"
+      ],
+      "speeds": "8v",
+      "weight": "459g",
+      "freehubType": "HG-M",
+      "note": "Compatibilité: Shimano 8-speed MTB. Finis: N (Nickel), E (ED Black)"
+    }
+  },
+  "Cassette CSMX8 11-46T": {
+    "speeds": 11,
+    "category": "MTB",
+    "cassette": {
+      "partNumber": "CSMX8",
+      "options": [
+        "11-46"
+      ],
+      "speeds": "11v",
+      "weight": "465g",
+      "freehubType": "HG-M",
+      "note": "Compatible Shimano VTT 11v"
+    }
+  },
+  "Cassette CSMS3 11-42T": {
+    "speeds": 10,
+    "category": "MTB",
+    "cassette": {
+      "partNumber": "CSMS3",
+      "options": [
+        "11-42"
+      ],
+      "speeds": "10v",
+      "weight": "427g",
+      "freehubType": "HG-M",
+      "note": "Compatible Shimano VTT 10v"
+    }
+  },
+  "Cassette CSM993 11-50T": {
+    "speeds": 9,
+    "category": "MTB",
+    "cassette": {
+      "partNumber": "CSM993",
+      "options": [
+        "11-50"
+      ],
+      "speeds": "9v",
+      "weight": "542g",
+      "technology": "11-13-15-18-22-28-34-42-50",
+      "freehubType": "HG-M"
+    }
+  },
+  "M9 (9v)": {
+    "speeds": 9,
+    "category": "VTT",
+    "rdRear": {
+      "partNumber": "RD-M900 Medium",
+      "weight": "270g",
+      "cageLength": "Medium",
+      "type": "Mécanique",
+      "note": "Dérailleur 9v, montage direct Shimano"
+    }
   }
 }

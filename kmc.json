@@ -1,365 +1,483 @@
 {
+  "TT12 (12v)": {
+    "speeds": 12,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "TT12",
+      "links": "126",
+      "technology": "TT Racing: efficacité max, plaques chanfreinées",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM 12v",
+        "missingLink": "CL552",
+        "size": "1/2\" x 11/128\""
+      }
+    }
+  },
+  "TT11 (11v)": {
+    "speeds": 11,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "TT11",
+      "links": "118",
+      "technology": "TT Racing",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM 11v",
+        "missingLink": "CL555R",
+        "size": "1/2\" x 11/128\""
+      }
+    }
+  },
+  "DLC12 (12v)": {
+    "speeds": 12,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "DLC12",
+      "links": "126",
+      "technology": "Revêtement DLC, durabilité max",
+      "compatibility": {
+        "derailleurs": "Shimano / Campagnolo 12v",
+        "missingLink": "CL552",
+        "size": "1/2\" x 11/128\""
+      }
+    }
+  },
   "X12 (12v)": {
     "speeds": 12,
+    "category": "Chaîne",
     "chain": {
       "partNumber": "X12",
       "links": "126",
-      "weight": "270g",
-      "technology": "12v standard",
-      "price": "35$",
-      "compatibility": "Shimano/SRAM 12v"
+      "technology": "Hollow pin, Triple X durabilité, non directionnelle",
+      "note": "Couleurs: Ti-N (or), argent, Aurora",
+      "compatibility": {
+        "derailleurs": "Shimano / Campagnolo 12v",
+        "missingLink": "CL552",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
-  "X12 Ti-Nitride Gold (12v)": {
+  "X12SE (12v Eagle)": {
     "speeds": 12,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X12-TiN",
+      "partNumber": "X12SE",
       "links": "126",
-      "weight": "268g",
-      "technology": "Ti-Nitride gold coating",
-      "price": "75$",
-      "compatibility": "Shimano/SRAM 12v"
+      "technology": "Double X durabilité, non directionnelle",
+      "note": "Couleurs: Ti-N/noir, Ti-N, argent, noir",
+      "compatibility": {
+        "derailleurs": "SRAM Eagle 12v (pas Flattop)",
+        "missingLink": "CL552",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
-  "X12 SL Gold (12v)": {
+  "XSL Flat (12/13v Flattop)": {
     "speeds": 12,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X12-SL-Gold",
+      "partNumber": "XSL Flat",
       "links": "126",
-      "weight": "247g",
-      "technology": "DLC gold coating - ultra light",
-      "price": "95$",
-      "compatibility": "Shimano/SRAM 12v"
+      "technology": "Plaques Flattop super légères",
+      "note": "Couleurs: Ti-N, argent, Aurora",
+      "compatibility": {
+        "derailleurs": "SRAM Flattop / T-Type",
+        "missingLink": "CL550F",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
-  "X12 Black (12v)": {
+  "X Flat (12/13v Flattop)": {
     "speeds": 12,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X12-BK",
+      "partNumber": "X Flat",
       "links": "126",
-      "weight": "270g",
-      "technology": "Black coating",
-      "price": "40$",
-      "compatibility": "Shimano/SRAM 12v"
+      "technology": "Plaques Flattop",
+      "note": "Couleurs: Ti-N/noir, Ti-N, noir, argent, Aurora",
+      "compatibility": {
+        "derailleurs": "SRAM Flattop / T-Type",
+        "missingLink": "CL550F",
+        "size": "1/2\" x 11/128\""
+      }
+    }
+  },
+  "e12 (12v eBike)": {
+    "speeds": 12,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "e12",
+      "technology": "eBike: résistance 450kgf, durabilité 3X",
+      "note": "Couleurs: argent, Ti-N, BlackTech",
+      "compatibility": {
+        "derailleurs": "Bosch et eBike Shimano / Campagnolo 12v",
+        "missingLink": "CL552",
+        "size": "1/2\" x 11/128\""
+      }
+    }
+  },
+  "e12SE (12v eBike Eagle)": {
+    "speeds": 12,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "e12SE",
+      "technology": "eBike: résistance 450kgf, durabilité 3X",
+      "compatibility": {
+        "derailleurs": "eBike SRAM Eagle 12v (pas Flattop)",
+        "missingLink": "CL552",
+        "size": "1/2\" x 11/128\""
+      }
+    }
+  },
+  "DLC11 (11v)": {
+    "speeds": 11,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "DLC11",
+      "links": "118",
+      "technology": "Revêtement DLC",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM / Campagnolo 11v",
+        "missingLink": "CL555R",
+        "size": "1/2\" x 11/128\""
+      }
+    }
+  },
+  "X11SL (11v)": {
+    "speeds": 11,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "X11SL",
+      "links": "118",
+      "technology": "Super légère, plaques ajourées, hollow pin",
+      "note": "Couleurs: Ti-N/noir, Ti-N, argent",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM / Campagnolo 11v",
+        "missingLink": "CL555R",
+        "size": "1/2\" x 11/128\""
+      }
+    }
+  },
+  "X11EL (11v)": {
+    "speeds": 11,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "X11EL",
+      "links": "118",
+      "technology": "Extra légère, plaques ajourées",
+      "note": "Couleurs: BlackTech, Ti-N, argent",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM / Campagnolo 11v",
+        "missingLink": "CL555R",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
   "X11 (11v)": {
     "speeds": 11,
+    "category": "Chaîne",
     "chain": {
       "partNumber": "X11",
       "links": "118",
-      "weight": "252g",
-      "technology": "11v standard",
-      "price": "30$",
-      "compatibility": "Shimano/SRAM/Campagnolo 11v"
+      "technology": "Double X durabilité, non directionnelle",
+      "note": "Couleurs: Ti-N, argent/noir, Aurora, couleurs vives",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM / Campagnolo 11v",
+        "missingLink": "CL555R",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
-  "X11-SL DLC (11v)": {
+  "e11 (11v eBike)": {
     "speeds": 11,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X11-SL",
-      "links": "118",
-      "weight": "235g",
-      "technology": "DLC coating - super light",
-      "price": "75$",
-      "compatibility": "Shimano/SRAM 11v"
+      "partNumber": "e11",
+      "technology": "eBike: résistance 450kgf, durabilité 3X",
+      "compatibility": {
+        "derailleurs": "Bosch et eBike 11v",
+        "missingLink": "CL555",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
-  "X11 Ti-Nitride Gold (11v)": {
+  "eGlide (11/10/9v CUES)": {
     "speeds": 11,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X11-TiN",
-      "links": "118",
-      "weight": "245g",
-      "technology": "Ti-Nitride gold coating",
-      "price": "65$",
-      "compatibility": "Shimano/SRAM 11v"
+      "partNumber": "eGlide",
+      "technology": "Triple X durabilité, rivetage Shield Tech",
+      "compatibility": {
+        "derailleurs": "Shimano CUES 11/10/9v",
+        "missingLink": "CL555",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
-  "X11 EL Black/Gold (11v)": {
+  "XGlide (11/10/9v CUES)": {
     "speeds": 11,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X11-EL",
-      "links": "118",
-      "weight": "248g",
-      "technology": "E-Bike optimized - extra strong",
-      "price": "45$",
-      "compatibility": "Shimano/SRAM 11v E-Bike"
+      "partNumber": "XGlide",
+      "technology": "Double X durabilité",
+      "note": "Couleurs: argent, gris",
+      "compatibility": {
+        "derailleurs": "Shimano CUES 11/10/9v",
+        "missingLink": "CL554",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
-  "X11 Turbo Black (11v)": {
-    "speeds": 11,
+  "DLC10 (10v)": {
+    "speeds": 10,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X11-Turbo",
-      "links": "118",
-      "weight": "265g",
-      "technology": "E-Bike heavy duty",
-      "price": "40$",
-      "compatibility": "Shimano/SRAM 11v E-Bike"
+      "partNumber": "DLC10",
+      "links": "116",
+      "technology": "Revêtement DLC",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM / Campagnolo 10v",
+        "missingLink": "CL559R",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
-  "X11-93 (11v)": {
-    "speeds": 11,
+  "X10SL (10v)": {
+    "speeds": 10,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X11-93",
-      "links": "118",
-      "weight": "255g",
-      "technology": "Nickel plating - classic",
-      "price": "28$",
-      "compatibility": "Shimano/SRAM 11v"
+      "partNumber": "X10SL",
+      "links": "116",
+      "technology": "Super légère, plaques ajourées, hollow pin",
+      "note": "Couleurs: Ti-N, argent",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM / Campagnolo 10v",
+        "missingLink": "CL559R",
+        "size": "1/2\" x 11/128\""
+      }
+    }
+  },
+  "X10EL (10v)": {
+    "speeds": 10,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "X10EL",
+      "links": "116",
+      "technology": "Extra légère",
+      "note": "Couleurs: BlackTech, Ti-N, argent",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM / Campagnolo 10v",
+        "missingLink": "CL559R",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
   "X10 (10v)": {
     "speeds": 10,
+    "category": "Chaîne",
     "chain": {
       "partNumber": "X10",
-      "links": "114",
-      "weight": "265g",
-      "technology": "10v standard",
-      "price": "25$",
-      "compatibility": "Shimano/SRAM 10v"
+      "links": "116",
+      "technology": "Double X durabilité, non directionnelle",
+      "note": "Couleurs: Ti-N, argent/noir, Aurora, couleurs vives",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM / Campagnolo 10v",
+        "missingLink": "CL559R",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
-  "X10-SL DLC (10v)": {
+  "e10 (10v eBike)": {
     "speeds": 10,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X10-SL",
-      "links": "114",
-      "weight": "248g",
-      "technology": "DLC coating - super light",
-      "price": "65$",
-      "compatibility": "Shimano/SRAM 10v"
+      "partNumber": "e10",
+      "technology": "eBike: résistance 450kgf",
+      "compatibility": {
+        "derailleurs": "Bosch et eBike 10v",
+        "missingLink": "CL559",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
-  "X10 Ti-Nitride Gold (10v)": {
-    "speeds": 10,
+  "X9SL (9v)": {
+    "speeds": 9,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X10-TiN",
-      "links": "114",
-      "weight": "255g",
-      "technology": "Ti-Nitride gold coating",
-      "price": "55$",
-      "compatibility": "Shimano/SRAM 10v"
-    }
-  },
-  "X10 EL Black (10v)": {
-    "speeds": 10,
-    "chain": {
-      "partNumber": "X10-EL",
-      "links": "114",
-      "weight": "268g",
-      "technology": "E-Bike optimized",
-      "price": "35$",
-      "compatibility": "Shimano/SRAM 10v E-Bike"
-    }
-  },
-  "X10-93 (10v)": {
-    "speeds": 10,
-    "chain": {
-      "partNumber": "X10-93",
-      "links": "114",
-      "weight": "268g",
-      "technology": "Nickel plating",
-      "price": "22$",
-      "compatibility": "Shimano/SRAM 10v"
+      "partNumber": "X9SL",
+      "links": "116",
+      "technology": "Super légère, plaques ajourées, hollow pin",
+      "note": "Couleurs: Ti-N, argent",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM 9v",
+        "missingLink": "CL566",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
   "X9 (9v)": {
     "speeds": 9,
+    "category": "Chaîne",
     "chain": {
       "partNumber": "X9",
       "links": "116",
-      "weight": "275g",
-      "technology": "9v standard",
-      "price": "22$",
-      "compatibility": "Shimano/SRAM 9v"
+      "technology": "X durabilité",
+      "note": "Couleurs: argent, Ti-N, argent/gris, couleurs vives",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM 9v",
+        "missingLink": "CL566",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
-  "X9-SL Nickel (9v)": {
+  "e9 (9v eBike)": {
     "speeds": 9,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X9-SL",
-      "links": "116",
-      "weight": "255g",
-      "technology": "Nickel coating - light",
-      "price": "35$",
-      "compatibility": "Shimano/SRAM 9v"
+      "partNumber": "e9",
+      "technology": "eBike: résistance 450kgf",
+      "compatibility": {
+        "derailleurs": "Bosch et eBike 9v",
+        "missingLink": "CL566",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
-  "X9-93 Grey (9v)": {
+  "Z9 (9v)": {
     "speeds": 9,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X9-93",
+      "partNumber": "Z9",
       "links": "116",
-      "weight": "278g",
-      "technology": "Classic grey finish",
-      "price": "18$",
-      "compatibility": "Shimano/SRAM 9v"
-    }
-  },
-  "X9 EL (9v)": {
-    "speeds": 9,
-    "chain": {
-      "partNumber": "X9-EL",
-      "links": "116",
-      "weight": "285g",
-      "technology": "E-Bike optimized",
-      "price": "30$",
-      "compatibility": "Shimano/SRAM 9v E-Bike"
+      "technology": "Économique",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM 9v",
+        "missingLink": "CL566",
+        "size": "1/2\" x 11/128\""
+      }
     }
   },
   "X8 (8v)": {
     "speeds": 8,
+    "category": "Chaîne",
     "chain": {
       "partNumber": "X8",
-      "links": "114",
-      "weight": "285g",
-      "technology": "8v standard",
-      "price": "20$",
-      "compatibility": "Shimano/SRAM 8v"
+      "links": "116",
+      "technology": "X durabilité, pont double X",
+      "note": "Couleurs: argent, Ti-N, argent/gris",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM 6/7/8v",
+        "missingLink": "CL573",
+        "size": "1/2\" x 3/32\""
+      }
     }
   },
-  "X8-93 Grey (8v)": {
+  "e8 (8v eBike)": {
     "speeds": 8,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X8-93",
-      "links": "114",
-      "weight": "290g",
-      "technology": "Classic grey finish",
-      "price": "16$",
-      "compatibility": "Shimano/SRAM 8v"
+      "partNumber": "e8",
+      "technology": "eBike: résistance 450kgf",
+      "compatibility": {
+        "derailleurs": "Bosch et eBike 8v",
+        "missingLink": "CL573",
+        "size": "1/2\" x 3/32\""
+      }
     }
   },
-  "X8 EL (8v)": {
+  "Z8.3 (8v)": {
     "speeds": 8,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "X8-EL",
-      "links": "114",
-      "weight": "295g",
-      "technology": "E-Bike heavy duty",
-      "price": "28$",
-      "compatibility": "Shimano/SRAM 8v E-Bike"
+      "partNumber": "Z8.3",
+      "links": "116",
+      "technology": "Économique, plaque en Z",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM 6/7/8v",
+        "missingLink": "CL573",
+        "size": "1/2\" x 3/32\""
+      }
     }
   },
-  "Z1 eHPT (Single Speed)": {
-    "speeds": 1,
+  "Z7 (7v)": {
+    "speeds": 7,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "Z1-eHPT",
+      "partNumber": "Z7",
+      "links": "116",
+      "technology": "Économique",
+      "compatibility": {
+        "derailleurs": "Shimano / SRAM 6/7v",
+        "missingLink": "CL573",
+        "size": "1/2\" x 3/32\""
+      }
+    }
+  },
+  "e1 (single speed eBike)": {
+    "speeds": 1,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "e1",
+      "technology": "eBike moyeu interne",
+      "compatibility": {
+        "derailleurs": "Bosch et eBike single speed",
+        "missingLink": "CL573",
+        "size": "1/2\" x 3/32\""
+      }
+    }
+  },
+  "e101 (single speed eBike)": {
+    "speeds": 1,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "e101",
+      "technology": "eBike légère, construction à douilles",
+      "note": "Couleurs: or, argent",
+      "compatibility": {
+        "derailleurs": "Bosch et eBike single speed",
+        "missingLink": "CLX101",
+        "size": "1/2\" x 1/8\""
+      }
+    }
+  },
+  "eCargo1 (single speed cargo)": {
+    "speeds": 1,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "eCargo1",
+      "technology": "Cargo: résistance +1350kgf, anti-déraillement",
+      "compatibility": {
+        "derailleurs": "eCargo single speed",
+        "missingLink": "CL596e",
+        "size": "1/2\" x 1/8\""
+      }
+    }
+  },
+  "Z1eHX Wide / Narrow (single speed)": {
+    "speeds": 1,
+    "category": "Chaîne",
+    "chain": {
+      "partNumber": "Z1eHX Wide / Narrow",
       "links": "112",
-      "weight": "410g",
-      "technology": "E-Bike extreme duty - rust proof",
-      "price": "45$",
-      "compatibility": "Single speed / E-Bike cargo"
+      "technology": "Usage intensif, anti-déraillement",
+      "compatibility": {
+        "derailleurs": "Single speed / eBike",
+        "missingLink": "ZL592 (Wide) / ZL578 (Narrow)",
+        "size": "Wide 1/2\" x 1/8\" / Narrow 1/2\" x 3/32\""
+      }
     }
   },
-  "Z410 (Single Speed)": {
+  "Z1 Wide / Narrow (single speed)": {
     "speeds": 1,
+    "category": "Chaîne",
     "chain": {
-      "partNumber": "Z410",
+      "partNumber": "Z1 Wide / Narrow",
       "links": "112",
-      "weight": "380g",
-      "technology": "BMX / Single speed standard",
-      "price": "18$",
-      "compatibility": "Single speed / BMX / 1x"
+      "technology": "Standard",
+      "compatibility": {
+        "derailleurs": "Single speed / BMX",
+        "missingLink": "Z410SO (Wide) / 408SO (Narrow)",
+        "size": "Wide 1/2\" x 1/8\" / Narrow 1/2\" x 3/32\""
+      }
     }
-  },
-  "Missing Link 12v": {
-    "speeds": 12,
-    "quicklink": {
-      "partNumber": "CL-573R",
-      "weight": "1.5g",
-      "technology": "Réutilisable",
-      "price": "8$",
-      "compatibility": "12v"
-    }
-  },
-  "Missing Link 11v": {
-    "speeds": 11,
-    "quicklink": {
-      "partNumber": "CL-555R",
-      "weight": "1.4g",
-      "technology": "Réutilisable",
-      "price": "7$",
-      "compatibility": "11v"
-    }
-  },
-  "Missing Link 10v": {
-    "speeds": 10,
-    "quicklink": {
-      "partNumber": "CL-566R",
-      "weight": "1.6g",
-      "technology": "Réutilisable",
-      "price": "6$",
-      "compatibility": "9/10v"
-    }
-  },
-  "Missing Link 9v Silver": {
-    "speeds": 9,
-    "quicklink": {
-      "partNumber": "CL-557R-Silver",
-      "weight": "1.7g",
-      "technology": "Réutilisable",
-      "price": "6$",
-      "compatibility": "7/8/9v"
-    }
-  },
-  "Missing Link 9v Gold": {
-    "speeds": 9,
-    "quicklink": {
-      "partNumber": "CL-557R-Gold",
-      "weight": "1.7g",
-      "technology": "Réutilisable - Gold",
-      "price": "7$",
-      "compatibility": "7/8/9v"
-    }
-  },
-  "Missing Link Single Speed": {
-    "speeds": 1,
-    "quicklink": {
-      "partNumber": "CL-571",
-      "weight": "2.2g",
-      "technology": "Heavy duty réutilisable",
-      "price": "6$",
-      "compatibility": "Single speed / 1x"
-    }
-  },
-  "X12 TT": {
-    "type": "Chain",
-    "speeds": 12,
-    "model": "TT12 Racing",
-    "technology": "TT Racing - Ultimate Competitor",
-    "features": [
-      "Enhanced Drivetrain Efficiency",
-      "Farther & Faster",
-      "Tailored forging and heat treatment",
-      "Optimal chamfered plates",
-      "Enhanced shifting design",
-      "Light weight components",
-      "Concise rigidity",
-      "MissingLink included (P41 & P42)"
-    ],
-    "size": "1/2\" x 11/128\"",
-    "compatibility": "Shimano/SRAM 12-speed",
-    "finish": "Premium multi-color",
-    "category": "Premium Racing",
-    "awards": "2025 Taiwan Excellence Silver Award"
-  },
-  "X11 TT": {
-    "type": "Chain",
-    "speeds": 11,
-    "model": "TT11 Racing",
-    "technology": "TT Racing - Ultimate Competitor",
-    "features": [
-      "Enhanced Drivetrain Efficiency",
-      "Farther & Faster",
-      "Enhanced shifting design",
-      "Optimal chamfered plates",
-      "Light weight components",
-      "MissingLink included (P41 & P42)"
-    ],
-    "size": "1/2\" x 11/128\"",
-    "compatibility": "Shimano/SRAM 11-speed",
-    "finish": "Premium multi-color",
-    "category": "Premium Racing"
   }
 }

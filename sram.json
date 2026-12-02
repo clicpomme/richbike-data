@@ -1,25 +1,28 @@
 {
-  "Force eTap AXS": {
+  "RED AXS E1 (2024)": {
     "speeds": 12,
+    "category": "Route",
     "crank": {
-      "partNumber": "FC-FRC-1",
+      "partNumber": "RED AXS E1 (DUB)",
       "chainrings": [
         "50-37",
         "48-35",
         "46-33"
       ],
-      "bcd": "107mm BCD",
+      "bcd": "Direct Mount",
       "cranklengths": [
+        "160",
         "165",
+        "167.5",
         "170",
         "172.5",
         "175"
       ],
-      "weight": "727g",
-      "compatibility": "12v"
+      "compatibility": "12v Flattop",
+      "axleType": "DUB 28.99mm"
     },
     "cassette": {
-      "partNumber": "CS-XG-1270",
+      "partNumber": "XG-1290 E1",
       "options": [
         "10-28",
         "10-30",
@@ -27,133 +30,1208 @@
         "10-36"
       ],
       "speeds": "12v",
-      "weight": "265g",
-      "technology": "XDR"
+      "weight": "208g (10-33, annoncé)",
+      "technology": "X-Dome",
+      "freehubType": "XDR",
+      "note": "Non compatible avec l'ancienne cassette 10-26"
+    },
+    "bb": {
+      "partNumber": "DUB BSA / DUB PF",
+      "standard": "BSA 68mm / Press-fit",
+      "axle": "28.99mm DUB"
+    },
+    "chain": {
+      "partNumber": "RED E1 Flattop",
+      "links": "114",
+      "technology": "Flattop 12v, PowerLock"
+    },
+    "rdRear": {
+      "partNumber": "RED AXS E1",
+      "weight": "262g (sans batterie)",
+      "cageLength": "Medium",
+      "maxCassette": "36t",
+      "capacity": {
+        "maxCassette": "36t",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
+    },
+    "rdFront": {
+      "partNumber": "RED AXS E1",
+      "weight": "145g (sans batterie)",
+      "mounting": "Braze-on",
+      "chainrings": "2x (double)",
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "RED AXS E1 HRD",
+      "type": "Shift-brake sans fil",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "RED AXS E1 HRD",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat Mount",
+      "pads": "SRAM organique / métal",
+      "rotor": "140/160mm Paceline X"
+    }
+  },
+  "Force AXS E1 (2025)": {
+    "speeds": 12,
+    "category": "Route",
+    "crank": {
+      "partNumber": "Force AXS (DUB)",
+      "chainrings": [
+        "50-37",
+        "48-35",
+        "46-33"
+      ],
+      "bcd": "Direct Mount",
+      "cranklengths": [
+        "160",
+        "165",
+        "167.5",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "12v Flattop"
+    },
+    "cassette": {
+      "partNumber": "XG-1270",
+      "options": [
+        "10-28",
+        "10-30",
+        "10-33",
+        "10-36"
+      ],
+      "speeds": "12v",
+      "technology": "X-Dome",
+      "freehubType": "XDR"
     },
     "bb": {
       "partNumber": "DUB BSA",
       "standard": "BSA 68mm",
-      "axle": "28.99mm DUB",
-      "weight": "46g"
+      "axle": "28.99mm DUB"
     },
     "chain": {
-      "partNumber": "PC-RED-12",
+      "partNumber": "Force E1 Flattop",
+      "links": "114",
+      "technology": "Flattop 12v"
+    },
+    "rdRear": {
+      "partNumber": "Force AXS E1",
+      "cageLength": "Medium",
+      "maxCassette": "36t",
+      "capacity": {
+        "maxCassette": "36t",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
+    },
+    "rdFront": {
+      "partNumber": "Force AXS E1",
+      "mounting": "Braze-on",
+      "chainrings": "2x (double)",
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "Force AXS E1 HRD",
+      "type": "Shift-brake sans fil",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "Force AXS HRD",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat Mount",
+      "pads": "SRAM organique / métal",
+      "rotor": "160mm Paceline"
+    }
+  },
+  "Force XPLR AXS E1 (13v)": {
+    "speeds": 13,
+    "category": "Gravel",
+    "cassette": {
+      "partNumber": "XG-1371 XPLR E1",
+      "options": [
+        "10-46"
+      ],
+      "speeds": "13v",
+      "weight": "348g (mesuré)",
+      "technology": "X-Dome 13v",
+      "freehubType": "XDR"
+    },
+    "chain": {
+      "partNumber": "Force E1 Flattop",
+      "technology": "Flattop, compatible 13v XPLR"
+    },
+    "rdRear": {
+      "partNumber": "Force XPLR AXS E1",
+      "cageLength": "Long",
+      "maxCassette": "46t",
+      "capacity": {
+        "maxCassette": "46t",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "Force AXS E1 HRD",
+      "type": "Shift-brake sans fil",
+      "speed": "13v"
+    },
+    "brakes": {
+      "partNumber": "Force AXS HRD",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat Mount",
+      "pads": "SRAM organique / métal",
+      "rotor": "160mm"
+    }
+  },
+  "Rival XPLR AXS E1 (13v)": {
+    "speeds": 13,
+    "category": "Gravel",
+    "cassette": {
+      "partNumber": "XG-1371 XPLR",
+      "options": [
+        "10-46"
+      ],
+      "speeds": "13v",
+      "technology": "13v XPLR",
+      "freehubType": "XDR"
+    },
+    "rdRear": {
+      "partNumber": "Rival XPLR AXS E1",
+      "cageLength": "Long",
+      "maxCassette": "46t",
+      "capacity": {
+        "maxCassette": "46t",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "Rival AXS E1 HRD",
+      "type": "Shift-brake sans fil",
+      "speed": "13v"
+    },
+    "brakes": {
+      "partNumber": "Rival AXS HRD",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat Mount",
+      "pads": "SRAM organique / métal",
+      "rotor": "160mm"
+    }
+  },
+  "Force AXS D2 (2023)": {
+    "speeds": 12,
+    "category": "Route",
+    "crank": {
+      "partNumber": "Force AXS D2 (DUB)",
+      "chainrings": [
+        "50-37",
+        "48-35",
+        "46-33"
+      ],
+      "bcd": "Direct Mount",
+      "cranklengths": [
+        "160",
+        "165",
+        "167.5",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "12v Flattop"
+    },
+    "cassette": {
+      "partNumber": "XG-1270 D2",
+      "options": [
+        "10-28",
+        "10-30",
+        "10-33",
+        "10-36"
+      ],
+      "speeds": "12v",
+      "technology": "X-Dome",
+      "freehubType": "XDR"
+    },
+    "bb": {
+      "partNumber": "DUB BSA",
+      "standard": "BSA 68mm",
+      "axle": "28.99mm DUB"
+    },
+    "chain": {
+      "partNumber": "Force D2 Flattop",
+      "links": "114",
+      "weight": "259g (114 maillons)",
+      "technology": "Flattop 12v"
+    },
+    "rdRear": {
+      "partNumber": "Force AXS D2",
+      "cageLength": "Medium",
+      "maxCassette": "36t",
+      "capacity": {
+        "maxCassette": "36t",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
+    },
+    "rdFront": {
+      "partNumber": "Force AXS D2",
+      "mounting": "Braze-on",
+      "chainrings": "2x (double)",
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "Force AXS D2 HRD",
+      "type": "Shift-brake sans fil",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "Force AXS HRD",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat Mount",
+      "pads": "SRAM organique / métal",
+      "rotor": "160mm"
+    }
+  },
+  "Force XPLR AXS D2 (12v)": {
+    "speeds": 12,
+    "category": "Gravel",
+    "cassette": {
+      "partNumber": "XG-1271 XPLR",
+      "options": [
+        "10-44"
+      ],
+      "speeds": "12v",
+      "weight": "379g (mesuré)",
+      "technology": "X-Dome",
+      "freehubType": "XDR"
+    },
+    "rdRear": {
+      "partNumber": "Force XPLR AXS D2",
+      "weight": "308g (mesuré)",
+      "cageLength": "Long",
+      "maxCassette": "44t",
+      "capacity": {
+        "maxCassette": "44t",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "Force AXS D2 HRD",
+      "type": "Shift-brake sans fil",
+      "speed": "12v"
+    }
+  },
+  "Rival AXS D1": {
+    "speeds": 12,
+    "category": "Route",
+    "crank": {
+      "partNumber": "Rival AXS (DUB)",
+      "chainrings": [
+        "48-35",
+        "46-33"
+      ],
+      "bcd": "Direct Mount",
+      "cranklengths": [
+        "160",
+        "165",
+        "167.5",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "12v Flattop"
+    },
+    "cassette": {
+      "partNumber": "XG-1250",
+      "options": [
+        "10-30",
+        "10-36"
+      ],
+      "speeds": "12v",
+      "technology": "PG",
+      "freehubType": "XDR"
+    },
+    "bb": {
+      "partNumber": "DUB BSA",
+      "standard": "BSA 68mm",
+      "axle": "28.99mm DUB"
+    },
+    "chain": {
+      "partNumber": "Rival Flattop",
       "links": "120",
+      "weight": "271g (120 maillons)",
+      "technology": "Flattop 12v"
+    },
+    "rdRear": {
+      "partNumber": "Rival AXS",
+      "weight": "331g (mesuré)",
+      "cageLength": "Medium",
+      "maxCassette": "36t",
+      "capacity": {
+        "maxCassette": "36t",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil",
+      "note": "XPLR: max 44t avec XG-1251 10-44"
+    },
+    "rdFront": {
+      "partNumber": "Rival AXS",
+      "mounting": "Braze-on",
+      "chainrings": "2x (double)",
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "Rival AXS HRD",
+      "type": "Shift-brake sans fil",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "Rival AXS HRD",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat Mount",
+      "pads": "SRAM organique / métal",
+      "rotor": "160mm"
+    }
+  },
+  "Apex AXS (1x)": {
+    "speeds": 12,
+    "category": "Gravel",
+    "crank": {
+      "partNumber": "Apex 1 (DUB)",
+      "chainrings": [
+        "38T",
+        "40T",
+        "42T",
+        "44T",
+        "46T"
+      ],
+      "bcd": "Direct Mount",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "12v Flattop"
+    },
+    "cassette": {
+      "partNumber": "XG-1251 XPLR / PG-1231 Eagle",
+      "options": [
+        "10-44",
+        "11-50"
+      ],
+      "speeds": "12v",
+      "technology": "PG",
+      "freehubType": "XDR (10-44) / HG (11-50)"
+    },
+    "chain": {
+      "partNumber": "Apex Flattop",
+      "links": "120",
+      "weight": "269g (120 maillons)",
+      "technology": "Flattop 12v"
+    },
+    "rdRear": {
+      "partNumber": "Apex XPLR AXS / Apex Eagle AXS",
+      "weight": "323g (XPLR, mesuré)",
+      "cageLength": "Long",
+      "maxCassette": "44t (XPLR) / 52t (Eagle)",
+      "capacity": {
+        "maxCassette": "44t (XPLR) / 52t (Eagle)",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "Apex AXS HRD",
+      "type": "Shift-brake sans fil",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "Apex HRD",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat Mount",
+      "pads": "SRAM organique",
+      "rotor": "160mm"
+    }
+  },
+  "RED eTap AXS D1 (2019)": {
+    "speeds": 12,
+    "category": "Route",
+    "crank": {
+      "partNumber": "RED AXS D1 (DUB)",
+      "chainrings": [
+        "50-37",
+        "48-35",
+        "46-33"
+      ],
+      "bcd": "Direct Mount",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "weight": "659g",
+      "compatibility": "12v Flattop"
+    },
+    "cassette": {
+      "partNumber": "XG-1290 D1",
+      "options": [
+        "10-26",
+        "10-28",
+        "10-33"
+      ],
+      "speeds": "12v",
+      "weight": "185g",
+      "technology": "X-Dome",
+      "freehubType": "XDR"
+    },
+    "bb": {
+      "partNumber": "DUB BSA",
+      "standard": "BSA 68mm",
+      "axle": "28.99mm DUB"
+    },
+    "chain": {
+      "partNumber": "RED Flattop",
+      "links": "114",
       "weight": "252g",
       "technology": "Flattop 12v"
     },
     "rdRear": {
-      "partNumber": "RD-FRC-eTap-AXS",
-      "weight": "245g",
-      "cageLength": "Medium",
-      "type": "Sans fil eTap AXS",
-      "maxCassette": "36t",
-      "capacity": [
-        "36T",
-        "28T",
-        "10T"
-      ]
+      "partNumber": "RED eTap AXS D1",
+      "weight": "215g",
+      "cageLength": "Short / Medium",
+      "maxCassette": "33t (short) / 36t (medium)",
+      "capacity": {
+        "maxCassette": "33t (short) / 36t (medium)",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
     },
     "rdFront": {
-      "partNumber": "FD-FRC-eTap-AXS",
-      "weight": "145g",
-      "type": "Sans fil eTap AXS",
-      "mounting": "Braze-on / Band",
+      "partNumber": "RED eTap AXS D1",
+      "weight": "132g",
+      "mounting": "Braze-on",
+      "capacity": "13T",
       "chainrings": "2x (double)",
-      "capacity": "13T"
+      "type": "eTap AXS sans fil"
     },
     "shifters": {
-      "partNumber": "SL-FRC-eTap-AXS",
-      "weight": "252g (paire)",
-      "type": "Sans fil eTap AXS",
-      "battery": "CR2032"
+      "partNumber": "RED eTap AXS HRD",
+      "type": "Shift-brake sans fil",
+      "speed": "12v"
     },
     "brakes": {
-      "partNumber": "BR-FRC-eTap-HRD",
-      "weight": "385g",
-      "type": "Hydraulique",
-      "pistons": "2 pistons",
-      "mounting": "Flat Mount"
+      "partNumber": "RED HRD",
+      "type": "Hydraulique à disque",
+      "mounting": "Flat Mount",
+      "pads": "SRAM organique / métal"
     }
   },
-  "Rival eTap AXS": {
+  "XX SL Eagle Transmission": {
+    "speeds": 12,
+    "category": "VTT",
+    "cassette": {
+      "partNumber": "XS-1299",
+      "options": [
+        "10-52"
+      ],
+      "speeds": "12v",
+      "weight": "350g (annoncé)",
+      "technology": "T-Type",
+      "freehubType": "XD"
+    },
+    "chain": {
+      "partNumber": "XX SL T-Type Flattop",
+      "links": "126",
+      "technology": "T-Type Flattop"
+    },
+    "rdRear": {
+      "partNumber": "XX SL Eagle AXS T-Type",
+      "cageLength": "T-Type Full Mount (UDH requis)",
+      "maxCassette": "52t",
+      "capacity": {
+        "maxCassette": "52t",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "AXS Pod Ultimate",
+      "type": "Commande sans fil",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "Level Ultimate / Level Silver Stealth",
+      "type": "Hydraulique 2 pistons",
+      "mounting": "Post mount",
+      "pads": "SRAM organique / métal"
+    }
+  },
+  "XX Eagle Transmission": {
+    "speeds": 12,
+    "category": "VTT",
+    "cassette": {
+      "partNumber": "XS-1297",
+      "options": [
+        "10-52"
+      ],
+      "speeds": "12v",
+      "technology": "T-Type",
+      "freehubType": "XD"
+    },
+    "chain": {
+      "partNumber": "XX T-Type Flattop",
+      "links": "126",
+      "technology": "T-Type Flattop"
+    },
+    "rdRear": {
+      "partNumber": "XX Eagle AXS T-Type",
+      "cageLength": "T-Type Full Mount (UDH requis)",
+      "maxCassette": "52t",
+      "capacity": {
+        "maxCassette": "52t",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "AXS Pod Ultimate",
+      "type": "Commande sans fil",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "Maven / Code",
+      "type": "Hydraulique 4 pistons",
+      "mounting": "Post mount",
+      "pads": "SRAM organique / métal"
+    }
+  },
+  "X0 Eagle Transmission": {
+    "speeds": 12,
+    "category": "VTT",
+    "cassette": {
+      "partNumber": "XS-1295",
+      "options": [
+        "10-52"
+      ],
+      "speeds": "12v",
+      "technology": "T-Type",
+      "freehubType": "XD"
+    },
+    "chain": {
+      "partNumber": "X0 T-Type Flattop",
+      "links": "126",
+      "technology": "T-Type Flattop"
+    },
+    "rdRear": {
+      "partNumber": "X0 Eagle AXS T-Type",
+      "cageLength": "T-Type Full Mount (UDH requis)",
+      "maxCassette": "52t",
+      "capacity": {
+        "maxCassette": "52t",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "AXS Pod",
+      "type": "Commande sans fil",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "Code / Maven",
+      "type": "Hydraulique 4 pistons",
+      "mounting": "Post mount",
+      "pads": "SRAM organique / métal"
+    }
+  },
+  "GX Eagle Transmission": {
+    "speeds": 12,
+    "category": "VTT",
+    "cassette": {
+      "partNumber": "XS-1275",
+      "options": [
+        "10-52"
+      ],
+      "speeds": "12v",
+      "technology": "T-Type",
+      "freehubType": "XD"
+    },
+    "chain": {
+      "partNumber": "GX T-Type Flattop",
+      "links": "126",
+      "technology": "T-Type Flattop"
+    },
+    "rdRear": {
+      "partNumber": "GX Eagle AXS T-Type",
+      "weight": "489g (mesuré)",
+      "cageLength": "T-Type Full Mount (UDH requis)",
+      "maxCassette": "52t",
+      "capacity": {
+        "maxCassette": "52t",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "AXS Pod",
+      "type": "Commande sans fil",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "DB8 / Code",
+      "type": "Hydraulique 4 pistons",
+      "mounting": "Post mount",
+      "pads": "SRAM organique / métal"
+    }
+  },
+  "S1000 Eagle Transmission": {
+    "speeds": 12,
+    "category": "VTT",
+    "cassette": {
+      "partNumber": "XS-1270",
+      "options": [
+        "10-52"
+      ],
+      "speeds": "12v",
+      "weight": "556g (mesuré)",
+      "technology": "T-Type",
+      "freehubType": "HG (seule cassette T-Type sur corps HG)"
+    },
+    "chain": {
+      "partNumber": "Eagle 70 T-Type Flattop",
+      "links": "126",
+      "technology": "T-Type Flattop"
+    },
+    "rdRear": {
+      "partNumber": "S1000 Eagle AXS T-Type",
+      "cageLength": "T-Type Full Mount (UDH requis)",
+      "maxCassette": "52t",
+      "capacity": {
+        "maxCassette": "52t",
+        "minCassette": "10t"
+      },
+      "type": "eTap AXS sans fil"
+    },
+    "shifters": {
+      "partNumber": "AXS Pod",
+      "type": "Commande sans fil",
+      "speed": "12v"
+    }
+  },
+  "Eagle 90 Transmission (mécanique)": {
+    "speeds": 12,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "FC-90-A1",
+      "chainrings": [
+        "30T",
+        "32T",
+        "34T"
+      ],
+      "bcd": "Direct Mount T-Type",
+      "cranklengths": [
+        "155",
+        "160",
+        "165",
+        "170",
+        "175"
+      ],
+      "weight": "734g (165mm, 32T, mesuré)",
+      "compatibility": "12v T-Type"
+    },
+    "cassette": {
+      "partNumber": "XS-1275",
+      "options": [
+        "10-52"
+      ],
+      "speeds": "12v",
+      "technology": "T-Type",
+      "freehubType": "XD"
+    },
+    "chain": {
+      "partNumber": "GX T-Type Flattop",
+      "links": "126",
+      "technology": "T-Type Flattop, compatible eMTB"
+    },
+    "rdRear": {
+      "partNumber": "RD-90-A1",
+      "weight": "390g (mesuré)",
+      "cageLength": "T-Type Full Mount (UDH requis)",
+      "maxCassette": "52t",
+      "capacity": {
+        "maxCassette": "52t",
+        "minCassette": "10t"
+      },
+      "type": "Mécanique (câble)"
+    },
+    "shifters": {
+      "partNumber": "SL-90-A1 / SL-90-PA-A1 (eMTB simple clic)",
+      "type": "Trigger",
+      "speed": "12v",
+      "weight": "132g (mesuré)"
+    }
+  },
+  "Eagle 70 Transmission (mécanique)": {
+    "speeds": 12,
+    "category": "VTT",
+    "crank": {
+      "partNumber": "Eagle 70 Transmission",
+      "chainrings": [
+        "30T",
+        "32T",
+        "34T"
+      ],
+      "bcd": "Direct Mount T-Type (3 vis)",
+      "cranklengths": [
+        "155",
+        "160",
+        "165",
+        "170",
+        "175"
+      ],
+      "compatibility": "12v T-Type"
+    },
+    "cassette": {
+      "partNumber": "XS-1270",
+      "options": [
+        "10-52"
+      ],
+      "speeds": "12v",
+      "weight": "556g (mesuré)",
+      "technology": "T-Type",
+      "freehubType": "HG"
+    },
+    "chain": {
+      "partNumber": "Eagle 70 T-Type Flattop",
+      "links": "126",
+      "technology": "T-Type Flattop"
+    },
+    "rdRear": {
+      "partNumber": "Eagle 70 Transmission",
+      "weight": "413g (mesuré)",
+      "cageLength": "T-Type Full Mount (UDH requis)",
+      "maxCassette": "52t",
+      "capacity": {
+        "maxCassette": "52t",
+        "minCassette": "10t"
+      },
+      "type": "Mécanique (câble)"
+    },
+    "shifters": {
+      "partNumber": "Eagle 70 Transmission",
+      "type": "Trigger",
+      "speed": "12v"
+    }
+  },
+  "XX1 Eagle": {
     "speeds": 12,
     "crank": {
-      "partNumber": "FC-RIV-1",
+      "partNumber": "FC-XX1-1000-1",
       "chainrings": [
-        "50-37",
-        "48-35",
-        "46-33"
+        "32T",
+        "34T",
+        "36T"
       ],
-      "bcd": "107mm BCD",
+      "bcd": "Direct Mount",
       "cranklengths": [
         "165",
         "170",
-        "172.5",
         "175"
       ],
-      "weight": "787g",
+      "weight": "395g (32T)",
       "compatibility": "12v"
     },
     "cassette": {
-      "partNumber": "CS-XG-1250",
+      "partNumber": "CS-XG-1299",
       "options": [
-        "10-28",
-        "10-30",
-        "10-33",
-        "10-36"
+        "10-50",
+        "10-52"
       ],
       "speeds": "12v",
-      "weight": "321g",
-      "technology": "XDR"
+      "weight": "355g (10-50)",
+      "technology": "XG",
+      "freehubType": "XD"
     },
     "bb": {
       "partNumber": "DUB BSA",
-      "standard": "BSA 68mm",
+      "standard": "BSA 68/73mm",
       "axle": "28.99mm DUB",
       "weight": "46g"
     },
     "chain": {
-      "partNumber": "PC-RIV-12",
-      "links": "120",
-      "weight": "268g",
-      "technology": "Flattop 12v"
+      "partNumber": "PC-XX1-EAGLE",
+      "links": "126",
+      "weight": "257g",
+      "technology": "Eagle 12v"
     },
     "rdRear": {
-      "partNumber": "RD-RIV-eTap-AXS",
-      "weight": "303g",
-      "cageLength": "Medium cage",
-      "type": "Sans fil eTap AXS",
-      "maxCassette": "36t",
-      "capacity": [
-        "36T",
-        "28T",
-        "10T"
-      ]
-    },
-    "rdFront": {
-      "partNumber": "FD-RIV-eTap-AXS",
-      "weight": "158g",
-      "type": "Sans fil eTap AXS",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
-      "capacity": "16T"
+      "partNumber": "RD-XX1-EAGLE",
+      "weight": "305g",
+      "cageLength": "Long",
+      "type": "Mécanique 12v",
+      "maxCassette": "52T",
+      "capacity": {
+        "maxCassette": "52T",
+        "minCassette": "10T"
+      }
     },
     "shifters": {
-      "partNumber": "SL-RIV-eTap-AXS",
-      "weight": "289g (paire)",
-      "type": "Sans fil eTap AXS",
-      "battery": "CR2032"
+      "partNumber": "SL-XX1-EAGLE",
+      "weight": "115g",
+      "type": "Trigger 12v"
     },
     "brakes": {
-      "partNumber": "BR-RIV-eTap-HRD",
-      "weight": "412g",
-      "type": "Hydraulique",
-      "pistons": "2 pistons",
-      "mounting": "Flat Mount"
+      "partNumber": "Level Ultimate",
+      "type": "Hydraulique 4 pistons",
+      "rotor": "180/200mm",
+      "weight": "380g (paire)",
+      "technology": "Contact Point Adjust"
     }
   },
-  "XPLR": {
+  "X01 Eagle": {
+    "speeds": 12,
+    "crank": {
+      "partNumber": "FC-X01-1000-1",
+      "chainrings": [
+        "32T",
+        "34T",
+        "36T"
+      ],
+      "bcd": "Direct Mount",
+      "cranklengths": [
+        "165",
+        "170",
+        "175"
+      ],
+      "weight": "420g (32T)",
+      "compatibility": "12v"
+    },
+    "cassette": {
+      "partNumber": "CS-XG-1295",
+      "options": [
+        "10-50",
+        "10-52"
+      ],
+      "speeds": "12v",
+      "weight": "355g (10-50)",
+      "technology": "XG",
+      "freehubType": "XD"
+    },
+    "bb": {
+      "partNumber": "DUB BSA",
+      "standard": "BSA 68/73mm",
+      "axle": "28.99mm DUB",
+      "weight": "46g"
+    },
+    "chain": {
+      "partNumber": "PC-X01-EAGLE",
+      "links": "126",
+      "weight": "268g",
+      "technology": "Eagle 12v"
+    },
+    "rdRear": {
+      "partNumber": "RD-X01-EAGLE",
+      "weight": "309g",
+      "cageLength": "Long",
+      "type": "Mécanique 12v",
+      "maxCassette": "52T",
+      "capacity": {
+        "maxCassette": "52T",
+        "minCassette": "10T"
+      }
+    },
+    "shifters": {
+      "partNumber": "SL-X01-EAGLE",
+      "weight": "121g",
+      "type": "Trigger 12v"
+    },
+    "brakes": {
+      "partNumber": "Level TLM",
+      "type": "Hydraulique 4 pistons",
+      "rotor": "180/200mm",
+      "weight": "395g (paire)",
+      "technology": "Tool-free reach adjust"
+    }
+  },
+  "GX Eagle": {
+    "speeds": 12,
+    "crank": {
+      "partNumber": "FC-GX-1000-1",
+      "chainrings": [
+        "32T",
+        "34T",
+        "36T"
+      ],
+      "bcd": "Direct Mount",
+      "cranklengths": [
+        "165",
+        "170",
+        "175"
+      ],
+      "weight": "465g (32T)",
+      "compatibility": "12v"
+    },
+    "cassette": {
+      "partNumber": "CS-XG-1275",
+      "options": [
+        "10-50",
+        "10-52"
+      ],
+      "speeds": "12v",
+      "weight": "350g (10-50)",
+      "technology": "XG",
+      "freehubType": "XD"
+    },
+    "bb": {
+      "partNumber": "DUB BSA",
+      "standard": "BSA 68/73mm",
+      "axle": "28.99mm DUB",
+      "weight": "46g"
+    },
+    "chain": {
+      "partNumber": "PC-GX-EAGLE",
+      "links": "126",
+      "weight": "285g",
+      "technology": "Eagle 12v"
+    },
+    "rdRear": {
+      "partNumber": "RD-GX-EAGLE",
+      "weight": "361g",
+      "cageLength": "Long",
+      "type": "Mécanique 12v",
+      "maxCassette": "52T",
+      "capacity": {
+        "maxCassette": "52T",
+        "minCassette": "10T"
+      }
+    },
+    "shifters": {
+      "partNumber": "SL-GX-EAGLE",
+      "weight": "128g",
+      "type": "Trigger 12v"
+    },
+    "brakes": {
+      "partNumber": "Level",
+      "type": "Hydraulique 4 pistons",
+      "rotor": "180/200mm",
+      "weight": "410g (paire)"
+    }
+  },
+  "NX Eagle": {
+    "speeds": 12,
+    "crank": {
+      "partNumber": "FC-NX-1000-1",
+      "chainrings": [
+        "30T",
+        "32T",
+        "34T"
+      ],
+      "bcd": "Direct Mount",
+      "cranklengths": [
+        "165",
+        "170",
+        "175"
+      ],
+      "weight": "505g (32T)",
+      "compatibility": "12v"
+    },
+    "cassette": {
+      "partNumber": "CS-PG-1230",
+      "options": [
+        "11-50"
+      ],
+      "speeds": "12v",
+      "weight": "615g",
+      "technology": "PG",
+      "freehubType": "HG"
+    },
+    "bb": {
+      "partNumber": "DUB BSA",
+      "standard": "BSA 68/73mm",
+      "axle": "28.99mm DUB",
+      "weight": "46g"
+    },
+    "chain": {
+      "partNumber": "PC-NX-EAGLE",
+      "links": "126",
+      "weight": "295g",
+      "technology": "Eagle 12v"
+    },
+    "rdRear": {
+      "partNumber": "RD-NX-EAGLE",
+      "weight": "390g",
+      "cageLength": "Long",
+      "type": "Mécanique 12v",
+      "maxCassette": "50T",
+      "capacity": {
+        "maxCassette": "50T",
+        "minCassette": "11T"
+      }
+    },
+    "shifters": {
+      "partNumber": "SL-NX-EAGLE",
+      "weight": "145g",
+      "type": "Trigger 12v"
+    },
+    "brakes": {
+      "partNumber": "Level T",
+      "type": "Hydraulique 2 pistons",
+      "rotor": "160/180mm",
+      "weight": "355g (paire)"
+    }
+  },
+  "SX Eagle": {
+    "speeds": 12,
+    "crank": {
+      "partNumber": "FC-SX-1000-1",
+      "chainrings": [
+        "30T",
+        "32T"
+      ],
+      "bcd": "Direct Mount",
+      "cranklengths": [
+        "165",
+        "170",
+        "175"
+      ],
+      "weight": "580g (32T)",
+      "compatibility": "12v"
+    },
+    "cassette": {
+      "partNumber": "CS-PG-1210",
+      "options": [
+        "11-50"
+      ],
+      "speeds": "12v",
+      "weight": "640g",
+      "technology": "PG",
+      "freehubType": "HG"
+    },
+    "bb": {
+      "partNumber": "DUB BSA",
+      "standard": "BSA 68/73mm",
+      "axle": "28.99mm DUB",
+      "weight": "46g"
+    },
+    "chain": {
+      "partNumber": "PC-SX-EAGLE",
+      "links": "126",
+      "weight": "308g",
+      "technology": "Eagle 12v"
+    },
+    "rdRear": {
+      "partNumber": "RD-SX-EAGLE",
+      "weight": "420g",
+      "cageLength": "Long",
+      "type": "Mécanique 12v",
+      "maxCassette": "50T",
+      "capacity": {
+        "maxCassette": "50T",
+        "minCassette": "11T"
+      }
+    },
+    "shifters": {
+      "partNumber": "SL-SX-EAGLE",
+      "weight": "155g",
+      "type": "Trigger 12v"
+    },
+    "brakes": {
+      "partNumber": "Level T",
+      "type": "Hydraulique 2 pistons",
+      "rotor": "160/180mm",
+      "weight": "355g (paire)"
+    }
+  },
+  "XX1 Eagle AXS": {
+    "speeds": 12,
+    "type": "MTB",
+    "rdRear": {
+      "partNumber": "RD-XX1-EA",
+      "type": "eTap AXS",
+      "technology": "Wireless Eagle",
+      "maxCassette": "52T"
+    },
+    "shifters": {
+      "partNumber": "XX1 Eagle AXS",
+      "type": "Wireless"
+    },
+    "cassette": {
+      "partNumber": "XG-1299",
+      "speeds": "12v",
+      "options": [
+        "10-52"
+      ]
+    },
+    "brakes": {
+      "type": "Hydraulique 4 pistons"
+    },
+    "chain": {
+      "partNumber": "PC-XX1 Eagle",
+      "speeds": 12
+    }
+  },
+  "X01 Eagle AXS": {
+    "speeds": 12,
+    "type": "MTB",
+    "rdRear": {
+      "partNumber": "RD-X01-EA",
+      "type": "eTap AXS",
+      "technology": "Wireless Eagle"
+    },
+    "shifters": {
+      "partNumber": "X01 Eagle AXS",
+      "type": "Wireless"
+    },
+    "cassette": {
+      "partNumber": "XG-1295",
+      "speeds": "12v",
+      "options": [
+        "10-52"
+      ]
+    },
+    "brakes": {
+      "type": "Hydraulique 4 pistons"
+    },
+    "chain": {
+      "partNumber": "PC-X01 Eagle",
+      "speeds": 12
+    }
+  },
+  "GX Eagle AXS": {
+    "speeds": 12,
+    "type": "MTB",
+    "rdRear": {
+      "partNumber": "RD-GX-EA",
+      "type": "eTap AXS",
+      "technology": "Wireless Eagle"
+    },
+    "shifters": {
+      "partNumber": "GX Eagle AXS",
+      "type": "Wireless"
+    },
+    "cassette": {
+      "partNumber": "XG-1275",
+      "speeds": "12v",
+      "options": [
+        "10-52"
+      ]
+    },
+    "brakes": {
+      "type": "Hydraulique 4 pistons"
+    },
+    "chain": {
+      "partNumber": "PC-GX Eagle",
+      "speeds": 12
+    }
+  },
+  "XPLR mécanique (Apex/Rival 1 12v)": {
     "speeds": 12,
     "crank": {
       "partNumber": "FC-XPLR-1",
@@ -198,11 +1276,10 @@
       "cageLength": "Long",
       "type": "Mécanique 12v Gravel",
       "maxCassette": "44T",
-      "capacity": [
-        "44T",
-        "44T",
-        "10T"
-      ]
+      "capacity": {
+        "maxCassette": "44T",
+        "minCassette": "10T"
+      }
     },
     "shifters": {
       "partNumber": "SL-XPLR",
@@ -210,7 +1287,7 @@
       "type": "Trigger 12v"
     },
     "brakes": {
-      "partNumber": "RED-eTap-HRD",
+      "partNumber": "Apex / Rival HRD",
       "type": "Hydraulique à disque",
       "rotor": "140/160mm",
       "weight": "340g (paire)",
@@ -267,11 +1344,10 @@
       "cageLength": "Medium",
       "type": "Mécanique 11v",
       "maxCassette": "32T",
-      "capacity": [
-        "32T",
-        "28T",
-        "11T"
-      ]
+      "capacity": {
+        "maxCassette": "32T",
+        "minCassette": "11T"
+      }
     },
     "rdFront": {
       "partNumber": "FD-FRC-22",
@@ -286,20 +1362,10 @@
     },
     "brakes": {
       "partNumber": "BR-FRC-22-HRD",
-      "weight": "385g",
-      "type": "Hydraulique",
-      "pistons": "2 pistons",
+      "type": "Hydraulique à disque",
       "mounting": "Flat Mount",
-      "rimBrake": true,
-      "brakeSurface": "Jante (rim brake)"
-    },
-    "brakePads": {
-      "partNumber": "Force Brake Pads",
-      "type": "Patins route",
-      "material": "SwissStop compound",
-      "weight": "40g (paire)",
-      "compatibility": "Jantes alu/carbone",
-      "conditions": "Toutes conditions"
+      "pads": "SRAM organique / métal",
+      "note": "Version jante: étriers mécaniques, patins SwissStop"
     }
   },
   "Rival 22": {
@@ -350,11 +1416,10 @@
       "cageLength": "Medium",
       "type": "Mécanique 11v",
       "maxCassette": "32T",
-      "capacity": [
-        "32T",
-        "28T",
-        "11T"
-      ]
+      "capacity": {
+        "maxCassette": "32T",
+        "minCassette": "11T"
+      }
     },
     "rdFront": {
       "partNumber": "FD-RIV-22",
@@ -369,20 +1434,10 @@
     },
     "brakes": {
       "partNumber": "BR-RIV-22-HRD",
-      "weight": "405g",
-      "type": "Hydraulique",
-      "pistons": "2 pistons",
+      "type": "Hydraulique à disque",
       "mounting": "Flat Mount",
-      "rimBrake": true,
-      "brakeSurface": "Jante (rim brake)"
-    },
-    "brakePads": {
-      "partNumber": "Rival Brake Pads",
-      "type": "Patins route",
-      "material": "SwissStop compound",
-      "weight": "42g (paire)",
-      "compatibility": "Jantes alu",
-      "conditions": "Toutes conditions"
+      "pads": "SRAM organique / métal",
+      "note": "Version jante: étriers mécaniques, patins SwissStop"
     }
   },
   "Apex": {
@@ -432,11 +1487,10 @@
       "cageLength": "Medium",
       "type": "Mécanique 11v",
       "maxCassette": "32T",
-      "capacity": [
-        "32T",
-        "28T",
-        "11T"
-      ]
+      "capacity": {
+        "maxCassette": "32T",
+        "minCassette": "11T"
+      }
     },
     "rdFront": {
       "partNumber": "FD-APEX",
@@ -502,11 +1556,10 @@
       "cageLength": "Long",
       "type": "Mécanique 11v mono",
       "maxCassette": "42T",
-      "capacity": [
-        "42T",
-        "42T",
-        "11T"
-      ]
+      "capacity": {
+        "maxCassette": "42T",
+        "minCassette": "11T"
+      }
     },
     "shifters": {
       "partNumber": "SL-APEX-1",
@@ -518,325 +1571,6 @@
       "type": "Hydraulique à disque",
       "rotor": "140/160mm",
       "weight": "385g (paire)"
-    }
-  },
-  "GX Eagle": {
-    "speeds": 12,
-    "crank": {
-      "partNumber": "FC-GX-1000-1",
-      "chainrings": [
-        "32T",
-        "34T",
-        "36T"
-      ],
-      "bcd": "Direct Mount",
-      "cranklengths": [
-        "165",
-        "170",
-        "175"
-      ],
-      "weight": "465g (32T)",
-      "compatibility": "12v"
-    },
-    "cassette": {
-      "partNumber": "CS-XG-1275",
-      "options": [
-        "10-50",
-        "10-52"
-      ],
-      "speeds": "12v",
-      "weight": "350g (10-50)",
-      "technology": "XG"
-    },
-    "bb": {
-      "partNumber": "DUB BSA",
-      "standard": "BSA 68/73mm",
-      "axle": "28.99mm DUB",
-      "weight": "46g"
-    },
-    "chain": {
-      "partNumber": "PC-GX-EAGLE",
-      "links": "126",
-      "weight": "285g",
-      "technology": "Eagle 12v"
-    },
-    "rdRear": {
-      "partNumber": "RD-GX-EAGLE",
-      "weight": "361g",
-      "cageLength": "Long",
-      "type": "Mécanique 12v",
-      "maxCassette": "52T",
-      "capacity": [
-        "52T",
-        "50T",
-        "10T"
-      ]
-    },
-    "shifters": {
-      "partNumber": "SL-GX-EAGLE",
-      "weight": "128g",
-      "type": "Trigger 12v"
-    },
-    "brakes": {
-      "partNumber": "Level",
-      "type": "Hydraulique 4 pistons",
-      "rotor": "180/200mm",
-      "weight": "410g (paire)"
-    }
-  },
-  "X01 Eagle": {
-    "speeds": 12,
-    "crank": {
-      "partNumber": "FC-X01-1000-1",
-      "chainrings": [
-        "32T",
-        "34T",
-        "36T"
-      ],
-      "bcd": "Direct Mount",
-      "cranklengths": [
-        "165",
-        "170",
-        "175"
-      ],
-      "weight": "420g (32T)",
-      "compatibility": "12v"
-    },
-    "cassette": {
-      "partNumber": "CS-XG-1295",
-      "options": [
-        "10-50",
-        "10-52"
-      ],
-      "speeds": "12v",
-      "weight": "355g (10-50)",
-      "technology": "XG"
-    },
-    "bb": {
-      "partNumber": "DUB BSA",
-      "standard": "BSA 68/73mm",
-      "axle": "28.99mm DUB",
-      "weight": "46g"
-    },
-    "chain": {
-      "partNumber": "PC-X01-EAGLE",
-      "links": "126",
-      "weight": "268g",
-      "technology": "Eagle 12v"
-    },
-    "rdRear": {
-      "partNumber": "RD-X01-EAGLE",
-      "weight": "309g",
-      "cageLength": "Long",
-      "type": "Mécanique 12v",
-      "maxCassette": "52T",
-      "capacity": [
-        "52T",
-        "50T",
-        "10T"
-      ]
-    },
-    "shifters": {
-      "partNumber": "SL-X01-EAGLE",
-      "weight": "121g",
-      "type": "Trigger 12v"
-    },
-    "brakes": {
-      "partNumber": "Level TLM",
-      "type": "Hydraulique 4 pistons",
-      "rotor": "180/200mm",
-      "weight": "395g (paire)",
-      "technology": "Tool-free reach adjust"
-    }
-  },
-  "XX1 Eagle": {
-    "speeds": 12,
-    "crank": {
-      "partNumber": "FC-XX1-1000-1",
-      "chainrings": [
-        "32T",
-        "34T",
-        "36T"
-      ],
-      "bcd": "Direct Mount",
-      "cranklengths": [
-        "165",
-        "170",
-        "175"
-      ],
-      "weight": "395g (32T)",
-      "compatibility": "12v"
-    },
-    "cassette": {
-      "partNumber": "CS-XG-1299",
-      "options": [
-        "10-50",
-        "10-52"
-      ],
-      "speeds": "12v",
-      "weight": "355g (10-50)",
-      "technology": "XG"
-    },
-    "bb": {
-      "partNumber": "DUB BSA",
-      "standard": "BSA 68/73mm",
-      "axle": "28.99mm DUB",
-      "weight": "46g"
-    },
-    "chain": {
-      "partNumber": "PC-XX1-EAGLE",
-      "links": "126",
-      "weight": "257g",
-      "technology": "Eagle 12v"
-    },
-    "rdRear": {
-      "partNumber": "RD-XX1-EAGLE",
-      "weight": "305g",
-      "cageLength": "Long",
-      "type": "Mécanique 12v",
-      "maxCassette": "52T",
-      "capacity": [
-        "52T",
-        "50T",
-        "10T"
-      ]
-    },
-    "shifters": {
-      "partNumber": "SL-XX1-EAGLE",
-      "weight": "115g",
-      "type": "Trigger 12v"
-    },
-    "brakes": {
-      "partNumber": "Level Ultimate",
-      "type": "Hydraulique 4 pistons",
-      "rotor": "180/200mm",
-      "weight": "380g (paire)",
-      "technology": "Contact Point Adjust"
-    }
-  },
-  "NX Eagle": {
-    "speeds": 12,
-    "crank": {
-      "partNumber": "FC-NX-1000-1",
-      "chainrings": [
-        "30T",
-        "32T",
-        "34T"
-      ],
-      "bcd": "Direct Mount",
-      "cranklengths": [
-        "165",
-        "170",
-        "175"
-      ],
-      "weight": "505g (32T)",
-      "compatibility": "12v"
-    },
-    "cassette": {
-      "partNumber": "CS-PG-1230",
-      "options": [
-        "11-50"
-      ],
-      "speeds": "12v",
-      "weight": "615g",
-      "technology": "PG"
-    },
-    "bb": {
-      "partNumber": "DUB BSA",
-      "standard": "BSA 68/73mm",
-      "axle": "28.99mm DUB",
-      "weight": "46g"
-    },
-    "chain": {
-      "partNumber": "PC-NX-EAGLE",
-      "links": "126",
-      "weight": "295g",
-      "technology": "Eagle 12v"
-    },
-    "rdRear": {
-      "partNumber": "RD-NX-EAGLE",
-      "weight": "390g",
-      "cageLength": "Long",
-      "type": "Mécanique 12v",
-      "maxCassette": "50T",
-      "capacity": [
-        "50T",
-        "50T",
-        "11T"
-      ]
-    },
-    "shifters": {
-      "partNumber": "SL-NX-EAGLE",
-      "weight": "145g",
-      "type": "Trigger 12v"
-    },
-    "brakes": {
-      "partNumber": "Level T",
-      "type": "Hydraulique 2 pistons",
-      "rotor": "160/180mm",
-      "weight": "355g (paire)"
-    }
-  },
-  "SX Eagle": {
-    "speeds": 12,
-    "crank": {
-      "partNumber": "FC-SX-1000-1",
-      "chainrings": [
-        "30T",
-        "32T"
-      ],
-      "bcd": "Direct Mount",
-      "cranklengths": [
-        "165",
-        "170",
-        "175"
-      ],
-      "weight": "580g (32T)",
-      "compatibility": "12v"
-    },
-    "cassette": {
-      "partNumber": "CS-PG-1210",
-      "options": [
-        "11-50"
-      ],
-      "speeds": "12v",
-      "weight": "640g",
-      "technology": "PG"
-    },
-    "bb": {
-      "partNumber": "DUB BSA",
-      "standard": "BSA 68/73mm",
-      "axle": "28.99mm DUB",
-      "weight": "46g"
-    },
-    "chain": {
-      "partNumber": "PC-SX-EAGLE",
-      "links": "126",
-      "weight": "308g",
-      "technology": "Eagle 12v"
-    },
-    "rdRear": {
-      "partNumber": "RD-SX-EAGLE",
-      "weight": "420g",
-      "cageLength": "Long",
-      "type": "Mécanique 12v",
-      "maxCassette": "50T",
-      "capacity": [
-        "50T",
-        "50T",
-        "11T"
-      ]
-    },
-    "shifters": {
-      "partNumber": "SL-SX-EAGLE",
-      "weight": "155g",
-      "type": "Trigger 12v"
-    },
-    "brakes": {
-      "partNumber": "Level T",
-      "type": "Hydraulique 2 pistons",
-      "rotor": "160/180mm",
-      "weight": "355g (paire)"
     }
   },
   "RED eTap": {
@@ -860,7 +1594,7 @@
       "compatibility": "11v"
     },
     "cassette": {
-      "partNumber": "CS-XG-1190",
+      "partNumber": "XG-1190",
       "options": [
         "11-26",
         "11-28",
@@ -869,7 +1603,8 @@
       ],
       "speeds": "11v",
       "weight": "155g",
-      "technology": "XDR"
+      "technology": "OpenGlide",
+      "freehubType": "HG (11v route)"
     },
     "bb": {
       "partNumber": "GXP BSA",
@@ -889,11 +1624,10 @@
       "cageLength": "Medium cage",
       "type": "Sans fil eTap (11v)",
       "maxCassette": "32T",
-      "capacity": [
-        "32T",
-        "28T",
-        "11T"
-      ]
+      "capacity": {
+        "maxCassette": "32T",
+        "minCassette": "11T"
+      }
     },
     "rdFront": {
       "partNumber": "FD-RED-eTap",
@@ -910,84 +1644,6 @@
     "brakes": {
       "partNumber": "BR-RED-HRD",
       "weight": "345g",
-      "type": "Hydraulique",
-      "pistons": "4 pistons",
-      "mounting": "Flat Mount"
-    }
-  },
-  "RED eTap AXS": {
-    "speeds": 12,
-    "crank": {
-      "partNumber": "FC-RED-1",
-      "chainrings": [
-        "50-37",
-        "48-35",
-        "46-33"
-      ],
-      "bcd": "107mm BCD",
-      "cranklengths": [
-        "165",
-        "170",
-        "172.5",
-        "175"
-      ],
-      "weight": "659g",
-      "compatibility": "12v"
-    },
-    "cassette": {
-      "partNumber": "CS-XG-1290",
-      "options": [
-        "10-26",
-        "10-28",
-        "10-30",
-        "10-33",
-        "10-36"
-      ],
-      "speeds": "12v",
-      "weight": "185g",
-      "technology": "XDR"
-    },
-    "bb": {
-      "partNumber": "DUB BSA",
-      "standard": "BSA 68mm",
-      "axle": "28.99mm DUB",
-      "weight": "46g"
-    },
-    "chain": {
-      "partNumber": "PC-RED-12",
-      "links": "120",
-      "weight": "252g",
-      "technology": "Flattop 12v"
-    },
-    "rdRear": {
-      "partNumber": "RD-RED-eTap-AXS",
-      "weight": "215g",
-      "cageLength": "Short",
-      "type": "Sans fil eTap AXS",
-      "maxCassette": "33t (short), 36t (medium)",
-      "capacity": [
-        "33-36T",
-        "28T",
-        "10T"
-      ]
-    },
-    "rdFront": {
-      "partNumber": "FD-RED-eTap-AXS",
-      "weight": "132g",
-      "type": "Sans fil eTap AXS",
-      "mounting": "Braze-on / Band",
-      "chainrings": "2x (double)",
-      "capacity": "13T"
-    },
-    "shifters": {
-      "partNumber": "SL-RED-eTap-AXS",
-      "weight": "234g (paire)",
-      "type": "Sans fil eTap AXS",
-      "battery": "CR2032"
-    },
-    "brakes": {
-      "partNumber": "BR-RED-eTap-HRD",
-      "weight": "358g",
       "type": "Hydraulique",
       "pistons": "4 pistons",
       "mounting": "Flat Mount"
@@ -1038,11 +1694,10 @@
       "cageLength": "Medium",
       "type": "Mécanique 10v",
       "maxCassette": "32T",
-      "capacity": [
-        "32T",
-        "28T",
-        "12T"
-      ]
+      "capacity": {
+        "maxCassette": "32T",
+        "minCassette": "12T"
+      }
     },
     "rdFront": {
       "partNumber": "FD-APEX-10",
@@ -1133,11 +1788,10 @@
       "cageLength": "Medium",
       "type": "Mécanique 10v",
       "maxCassette": "32T",
-      "capacity": [
-        "32T",
-        "28T",
-        "12T"
-      ]
+      "capacity": {
+        "maxCassette": "32T",
+        "minCassette": "12T"
+      }
     },
     "rdFront": {
       "partNumber": "FD-RIVAL",
@@ -1191,343 +1845,24 @@
       "mounting": "Dual Pull"
     }
   },
-  "RED AXS": {
-    "speeds": 12,
-    "type": "Road",
-    "rdRear": {
-      "partNumber": "RD-RED-E-1",
-      "type": "Di2 électronique",
-      "technology": "eTap AXS wireless",
-      "maxCog": "36T"
-    },
-    "rdFront": {
-      "partNumber": "FD-RED-E-1",
-      "type": "eTap AXS"
-    },
-    "shifters": {
-      "partNumber": "RED eTap AXS",
-      "type": "Wireless hydraulic",
-      "technology": "eTap AXS"
-    },
-    "cassette": {
-      "partNumber": "XG-1290",
-      "range": "10-28T, 10-33T",
-      "speeds": 12
-    },
-    "brakes": {
-      "type": "Hydraulique à disque",
-      "technology": "eTap AXS"
-    },
-    "chain": {
-      "partNumber": "PC-RED",
-      "speeds": 12
-    }
-  },
-  "Apex AXS": {
-    "speeds": 12,
-    "type": "Road",
-    "rdRear": {
-      "partNumber": "RD-APX-E-D1",
-      "type": "eTap AXS",
-      "technology": "Wireless"
-    },
-    "rdFront": null,
-    "shifters": {
-      "partNumber": "Apex eTap AXS",
-      "type": "Wireless hydraulic"
-    },
-    "cassette": {
-      "partNumber": "XG-1290",
-      "range": "10-44T, 10-52T",
-      "speeds": 12
-    },
-    "brakes": {
-      "type": "Hydraulique à disque"
-    },
-    "chain": {
-      "partNumber": "PC-1210",
-      "speeds": 12
-    }
-  },
-  "RED XPLR AXS": {
-    "speeds": 12,
-    "type": "Gravel",
-    "rdRear": {
-      "partNumber": "RD-RED-E-D1",
-      "type": "eTap AXS",
-      "technology": "XPLR",
-      "maxCog": "44T"
-    },
-    "rdFront": null,
-    "shifters": {
-      "partNumber": "RED eTap AXS",
-      "type": "Wireless hydraulic"
-    },
-    "cassette": {
-      "partNumber": "XG-1271",
-      "range": "10-44T",
-      "speeds": 12
-    },
-    "brakes": {
-      "type": "Hydraulique à disque"
-    },
-    "chain": {
-      "partNumber": "PC-RED",
-      "speeds": 12
-    }
-  },
-  "Force XPLR AXS": {
-    "speeds": 12,
-    "type": "Gravel",
-    "rdRear": {
-      "partNumber": "RD-FRC-E-D1",
-      "type": "eTap AXS",
-      "technology": "XPLR"
-    },
-    "rdFront": null,
-    "shifters": {
-      "partNumber": "Force eTap AXS",
-      "type": "Wireless hydraulic"
-    },
-    "cassette": {
-      "partNumber": "XG-1271",
-      "range": "10-44T",
-      "speeds": 12
-    },
-    "brakes": {
-      "type": "Hydraulique à disque"
-    },
-    "chain": {
-      "partNumber": "PC-1271",
-      "speeds": 12
-    }
-  },
-  "Rival XPLR AXS": {
-    "speeds": 12,
-    "type": "Gravel",
-    "rdRear": {
-      "partNumber": "RD-RIV-E-D1",
-      "type": "eTap AXS",
-      "technology": "XPLR"
-    },
-    "rdFront": null,
-    "shifters": {
-      "partNumber": "Rival eTap AXS",
-      "type": "Wireless hydraulic"
-    },
-    "cassette": {
-      "partNumber": "XG-1271",
-      "range": "10-44T",
-      "speeds": 12
-    },
-    "brakes": {
-      "type": "Hydraulique à disque"
-    },
-    "chain": {
-      "partNumber": "PC-1271",
-      "speeds": 12
-    }
-  },
-  "Apex 1x12": {
-    "speeds": 12,
-    "type": "Gravel",
-    "rdRear": {
-      "partNumber": "RD-APX-1-D1",
-      "type": "Mécanique"
-    },
-    "rdFront": null,
-    "shifters": {
-      "partNumber": "Apex 1",
-      "type": "Hydraulic"
-    },
-    "cassette": {
-      "partNumber": "XG-1250",
-      "range": "11-50T",
-      "speeds": 12
-    },
-    "brakes": {
-      "type": "Hydraulique à disque"
-    },
-    "chain": {
-      "partNumber": "PC-1210",
-      "speeds": 12
-    }
-  },
-  "XX1 Eagle AXS": {
-    "speeds": 12,
-    "type": "MTB",
-    "rdRear": {
-      "partNumber": "RD-XX1-EA",
-      "type": "eTap AXS",
-      "technology": "Wireless Eagle",
-      "maxCog": "52T"
-    },
-    "rdFront": null,
-    "shifters": {
-      "partNumber": "XX1 Eagle AXS",
-      "type": "Wireless"
-    },
-    "cassette": {
-      "partNumber": "XG-1299",
-      "range": "10-52T",
-      "speeds": 12
-    },
-    "brakes": {
-      "type": "Hydraulique 4 pistons"
-    },
-    "chain": {
-      "partNumber": "PC-XX1 Eagle",
-      "speeds": 12
-    }
-  },
-  "X01 Eagle AXS": {
-    "speeds": 12,
-    "type": "MTB",
-    "rdRear": {
-      "partNumber": "RD-X01-EA",
-      "type": "eTap AXS",
-      "technology": "Wireless Eagle"
-    },
-    "rdFront": null,
-    "shifters": {
-      "partNumber": "X01 Eagle AXS",
-      "type": "Wireless"
-    },
-    "cassette": {
-      "partNumber": "XG-1295",
-      "range": "10-52T",
-      "speeds": 12
-    },
-    "brakes": {
-      "type": "Hydraulique 4 pistons"
-    },
-    "chain": {
-      "partNumber": "PC-X01 Eagle",
-      "speeds": 12
-    }
-  },
-  "GX Eagle AXS": {
-    "speeds": 12,
-    "type": "MTB",
-    "rdRear": {
-      "partNumber": "RD-GX-EA",
-      "type": "eTap AXS",
-      "technology": "Wireless Eagle"
-    },
-    "rdFront": null,
-    "shifters": {
-      "partNumber": "GX Eagle AXS",
-      "type": "Wireless"
-    },
-    "cassette": {
-      "partNumber": "XG-1275",
-      "range": "10-52T",
-      "speeds": 12
-    },
-    "brakes": {
-      "type": "Hydraulique 4 pistons"
-    },
-    "chain": {
-      "partNumber": "PC-GX Eagle",
-      "speeds": 12
-    }
-  },
-  "XX Eagle Transmission": {
-    "speeds": 12,
-    "type": "MTB",
-    "rdRear": {
-      "partNumber": "RD-XX-SLE-D1",
-      "type": "T-Type Transmission",
-      "technology": "Wireless Universal Hangerless"
-    },
-    "rdFront": null,
-    "shifters": {
-      "partNumber": "XX Eagle Transmission",
-      "type": "Wireless AXS Pod"
-    },
-    "cassette": {
-      "partNumber": "XS-9931 T-Type",
-      "range": "10-52T",
-      "speeds": 12,
-      "technology": "T-Type"
-    },
-    "brakes": {
-      "type": "Hydraulique 4 pistons"
-    },
-    "chain": {
-      "partNumber": "T-Type Flattop",
-      "speeds": 12
-    }
-  },
-  "X0 Eagle Transmission": {
-    "speeds": 12,
-    "type": "MTB",
-    "rdRear": {
-      "partNumber": "RD-X0-E-D1",
-      "type": "T-Type Transmission",
-      "technology": "Wireless Universal Hangerless"
-    },
-    "rdFront": null,
-    "shifters": {
-      "partNumber": "X0 Eagle Transmission",
-      "type": "Wireless AXS Pod"
-    },
-    "cassette": {
-      "partNumber": "XS-8931 T-Type",
-      "range": "10-52T",
-      "speeds": 12
-    },
-    "brakes": {
-      "type": "Hydraulique 4 pistons"
-    },
-    "chain": {
-      "partNumber": "T-Type Flattop",
-      "speeds": 12
-    }
-  },
-  "GX Eagle Transmission": {
-    "speeds": 12,
-    "type": "MTB",
-    "rdRear": {
-      "partNumber": "RD-GX-E-D2",
-      "type": "T-Type Transmission",
-      "technology": "Wireless Universal Hangerless"
-    },
-    "rdFront": null,
-    "shifters": {
-      "partNumber": "GX Eagle Transmission",
-      "type": "Wireless AXS Pod"
-    },
-    "cassette": {
-      "partNumber": "XS-7931 T-Type",
-      "range": "10-52T",
-      "speeds": 12
-    },
-    "brakes": {
-      "type": "Hydraulique 2 pistons"
-    },
-    "chain": {
-      "partNumber": "T-Type Flattop",
-      "speeds": 12
-    }
-  },
   "Force 1": {
     "speeds": 11,
     "type": "Road/CX",
     "rdRear": {
       "partNumber": "RD-FRC-1",
       "type": "Mécanique",
-      "maxCog": "42T"
+      "maxCassette": "42T"
     },
-    "rdFront": null,
     "shifters": {
       "partNumber": "Force 1",
       "type": "Hydraulic"
     },
     "cassette": {
       "partNumber": "XG-1190",
-      "range": "10-42T",
-      "speeds": 11
+      "speeds": "11v",
+      "options": [
+        "10-42"
+      ]
     },
     "brakes": {
       "type": "Hydraulique à disque"
@@ -1543,17 +1878,18 @@
     "rdRear": {
       "partNumber": "RD-RIV-1",
       "type": "Mécanique",
-      "maxCog": "42T"
+      "maxCassette": "42T"
     },
-    "rdFront": null,
     "shifters": {
       "partNumber": "Rival 1",
       "type": "Hydraulic"
     },
     "cassette": {
       "partNumber": "PG-1130",
-      "range": "11-42T",
-      "speeds": 11
+      "speeds": "11v",
+      "options": [
+        "11-42"
+      ]
     },
     "brakes": {
       "type": "Hydraulique à disque"
@@ -1571,15 +1907,16 @@
       "type": "Mécanique",
       "clutch": true
     },
-    "rdFront": null,
     "shifters": {
       "partNumber": "GX Trigger",
       "type": "Trigger"
     },
     "cassette": {
       "partNumber": "PG-1150",
-      "range": "10-42T",
-      "speeds": 11
+      "speeds": "11v",
+      "options": [
+        "10-42"
+      ]
     },
     "brakes": {
       "type": "Hydraulique 2 pistons"
@@ -1607,8 +1944,10 @@
     },
     "cassette": {
       "partNumber": "PG-1150",
-      "range": "10-42T",
-      "speeds": 11
+      "speeds": "11v",
+      "options": [
+        "10-42"
+      ]
     },
     "brakes": {
       "type": "Hydraulique 2 pistons"
@@ -1626,15 +1965,16 @@
       "type": "Mécanique",
       "clutch": true
     },
-    "rdFront": null,
     "shifters": {
       "partNumber": "NX Trigger",
       "type": "Trigger"
     },
     "cassette": {
       "partNumber": "PG-1130",
-      "range": "11-42T",
-      "speeds": 11
+      "speeds": "11v",
+      "options": [
+        "11-42"
+      ]
     },
     "brakes": {
       "type": "Hydraulique 2 pistons"

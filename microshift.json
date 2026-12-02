@@ -1,605 +1,622 @@
 {
-  "Advent X": {
+  "Advent X (1x10)": {
     "speeds": 10,
-    "rdRear": {
-      "partNumber": "RD-M619S",
-      "weight": "395g",
-      "cageLength": "Long",
-      "maxCassette": "48t",
-      "capacity": {
-        "max": "48t",
-        "maxCassette": "48t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "shifters": {
-      "partNumber": "SL-M9295",
-      "weight": "145g",
-      "type": "Trigger 10v"
-    },
+    "category": "VTT",
     "cassette": {
-      "partNumber": "CS-H103",
+      "partNumber": "CS-H104 / CS-G104 / CS-EH104",
       "options": [
-        "11-42",
         "11-48"
       ],
       "speeds": "10v",
-      "weight": "450g"
+      "weight": "662g (H104) / 424g (G104 spider alu)",
+      "technology": "11-13-15-18-21-24-28-34-40-48",
+      "freehubType": "HG"
     },
-    "crank": {
-      "partNumber": "FC-M9219S",
-      "chainrings": [
-        "30T",
-        "32T",
-        "34T"
-      ],
-      "bcd": "Direct Mount",
-      "cranklengths": [
-        "165",
-        "170",
-        "175"
-      ],
-      "weight": "585g (32T)",
-      "compatibility": "10v mono-plateau"
-    },
-    "bb": {
-      "partNumber": "BB-M619",
-      "standard": "BSA 68/73mm",
-      "axle": "24mm",
-      "weight": "95g"
-    },
-    "chain": {
-      "partNumber": "CN-M9219",
-      "links": "116",
-      "weight": "285g",
-      "technology": "10v"
-    }
-  },
-  "Sword": {
-    "speeds": 10,
     "rdRear": {
-      "partNumber": "RD-R819S",
-      "weight": "248g",
+      "partNumber": "RD-M6205AM-B (cage alu) / RD-M6205GM-B (cage acier)",
+      "weight": "302g / 377g",
       "cageLength": "Medium",
-      "maxCassette": "46t",
+      "maxCassette": "48t",
       "capacity": {
-        "max": "46t",
-        "maxCassette": "46t",
+        "max": "37T",
+        "maxCassette": "48t",
         "minCassette": "11t"
       },
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "FD-R819F",
-      "weight": "95g",
-      "mounting": "Braze-on"
+      "type": "Mécanique",
+      "clutch": true
     },
     "shifters": {
-      "partNumber": "SL-R819",
-      "weight": "345g (paire)",
-      "type": "Drop bar 10v"
-    },
-    "cassette": {
-      "partNumber": "CS-H101",
-      "options": [
-        "11-34",
-        "11-36"
-      ],
-      "speeds": "10v",
-      "weight": "350g"
-    },
-    "crank": {
-      "partNumber": "FC-R8199S",
-      "chainrings": [
-        "50-34",
-        "52-36"
-      ],
-      "bcd": "110mm BCD",
-      "cranklengths": [
-        "165",
-        "170",
-        "172.5",
-        "175"
-      ],
-      "weight": "715g (50-34)",
-      "compatibility": "10v double plateau"
-    },
-    "bb": {
-      "partNumber": "BB-R819",
-      "standard": "BSA 68mm",
-      "axle": "24mm",
-      "weight": "85g"
-    },
-    "chain": {
-      "partNumber": "CN-R819",
-      "links": "116",
-      "weight": "268g",
-      "technology": "10v"
+      "partNumber": "SL-M9505-R / SL-M9605-R (Pro) / SL-M9605-ER (eBike)",
+      "type": "Trail Trigger",
+      "speed": "10v",
+      "weight": "119-120g",
+      "note": "Compatible Advent X / Sword seulement"
     }
   },
-  "Centos": {
-    "speeds": 11,
-    "rdRear": {
-      "partNumber": "RD-R11",
-      "weight": "235g",
-      "cageLength": "Medium",
-      "maxCassette": "32t",
-      "capacity": {
-        "max": "32t",
-        "maxCassette": "32t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "FD-R11",
-      "weight": "90g",
-      "mounting": "Braze-on"
-    },
-    "shifters": {
-      "partNumber": "SL-R11",
-      "weight": "320g (paire)",
-      "type": "Drop bar 11v"
-    },
-    "cassette": {
-      "partNumber": "CS-G11",
-      "options": [
-        "11-28",
-        "11-32"
-      ],
-      "speeds": "11v",
-      "weight": "285g"
-    },
-    "crank": {
-      "partNumber": "FC-R11",
-      "chainrings": [
-        "50-34",
-        "52-36",
-        "53-39"
-      ],
-      "bcd": "110mm BCD",
-      "cranklengths": [
-        "165",
-        "170",
-        "172.5",
-        "175"
-      ],
-      "weight": "695g (50-34)",
-      "compatibility": "11v double plateau"
-    },
-    "bb": {
-      "partNumber": "BB-R11",
-      "standard": "BSA 68mm",
-      "axle": "24mm",
-      "weight": "82g"
-    },
-    "chain": {
-      "partNumber": "CN-R11",
-      "links": "116",
-      "weight": "252g",
-      "technology": "11v"
-    }
-  },
-  "Marvo LT": {
+  "Advent (1x9)": {
     "speeds": 9,
-    "rdRear": {
-      "partNumber": "RD-M819S",
-      "weight": "312g",
-      "cageLength": "Long",
-      "maxCassette": "46t",
-      "capacity": {
-        "max": "46t",
-        "maxCassette": "46t",
-        "minCassette": "11t"
-      },
-      "type": "Mécanique"
-    },
-    "shifters": {
-      "partNumber": "SL-M8195",
-      "weight": "155g",
-      "type": "Trigger 9v"
-    },
+    "category": "VTT",
     "cassette": {
-      "partNumber": "CS-H09",
+      "partNumber": "CS-H093 / CS-H093A / CS-EH093",
       "options": [
-        "11-40",
+        "11-38",
+        "11-42",
         "11-46"
       ],
       "speeds": "9v",
-      "weight": "475g"
+      "weight": "440g (H093A 11-42) / 530g (11-42) / 588g (11-46)",
+      "technology": "HG",
+      "freehubType": "HG"
     },
-    "crank": {
-      "partNumber": "FC-M8195",
-      "chainrings": [
-        "30T",
-        "32T"
-      ],
-      "bcd": "Direct Mount",
-      "cranklengths": [
-        "165",
-        "170",
-        "175"
-      ],
-      "weight": "610g (32T)",
-      "compatibility": "9v mono-plateau"
-    },
-    "bb": {
-      "partNumber": "BB-M819",
-      "standard": "BSA 68/73mm",
-      "axle": "24mm",
-      "weight": "98g"
-    },
-    "chain": {
-      "partNumber": "CN-M819",
-      "links": "116",
-      "weight": "295g",
-      "technology": "9v"
-    }
-  },
-  "Advent": {
-    "speeds": 9,
-    "type": "MTB",
     "rdRear": {
-      "partNumber": "RD-M619M-B",
+      "partNumber": "RD-M6195M-B (clutch) / RD-M619M-B",
+      "weight": "384g / 314g",
+      "cageLength": "Medium",
+      "maxCassette": "46t",
+      "capacity": {
+        "max": "41T",
+        "maxCassette": "46t",
+        "minCassette": "11t"
+      },
       "type": "Mécanique",
-      "capacity": "41T",
-      "maxCog": "40-46T",
       "clutch": true,
-      "weight": "314g"
-    },
-    "rdFront": null,
-    "shifters": {
-      "right": {
-        "partNumber": "SL-M9195-R",
-        "type": "Trail Trigger",
-        "compatibility": "Advent only",
-        "weight": "120g"
-      },
-      "left": null
-    },
-    "cassette": {
-      "partNumber": "CS-H093",
-      "speeds": 9,
-      "range": "11-42T",
-      "teeth": "11-13-15-18-21-24-28-34-42",
-      "weight": "530g"
-    },
-    "chain": {
-      "partNumber": "Compatible Shimano 9v",
-      "speeds": 9,
-      "weight": "~275g"
-    },
-    "brakes": null,
-    "bottomBracket": null
-  },
-  "Sword Black": {
-    "speeds": 9,
-    "type": "Gravel/Road",
-    "rdRear": {
-      "partNumber": "RD-G7900M",
-      "type": "Mécanique",
-      "capacity": "37T",
-      "maxCog": "42-48T",
-      "cage": "Medium",
-      "weight": "344g"
+      "note": "Cage longue: RD-M6195L / RD-M619L (capacité 47T). Super short: RD-M6195S (max 38t, capacité 27T, 361g)"
     },
     "rdFront": {
-      "partNumber": "FD-G7920-F",
-      "type": "Mécanique",
-      "chainline": "47mm",
-      "capacity": "17T",
-      "maxChainring": "46-52T",
-      "weight": "110g"
+      "partNumber": "FD-T492B",
+      "weight": "159g",
+      "mounting": "Collier 34.9mm, dual pull",
+      "capacity": "16T",
+      "chainrings": "2x9 (max 44-48T)",
+      "type": "Mécanique"
     },
     "shifters": {
-      "right": {
-        "partNumber": "SB-G7900-R",
-        "type": "Drop Bar",
-        "compatibility": "Sword/Advent cable pull",
-        "reach": "Adjustable",
-        "weight": "282g"
-      },
-      "left": {
-        "partNumber": "SB-G7920-2L",
-        "type": "Drop Bar Double",
-        "weight": "280g"
-      }
-    },
-    "cassette": {
-      "partNumber": "Compatible CS-H093",
-      "speeds": 9,
-      "range": "11-42T",
-      "weight": "~530g"
-    },
-    "chain": {
-      "partNumber": "Compatible Shimano 9v",
-      "speeds": 9,
-      "weight": "~275g"
-    },
-    "brakes": {
-      "partNumber": "SB-G7900-L",
-      "type": "Brake Lever",
-      "weight": "206g"
-    },
-    "bottomBracket": {
-      "partNumber": "Square Taper compatible",
-      "type": "Square Taper",
-      "width": "68/73mm"
+      "partNumber": "SL-M9195-R (Trail Trigger) / SL-M6195-R (Quick Trigger Pro)",
+      "type": "Trigger",
+      "speed": "9v",
+      "weight": "120-130g",
+      "note": "Compatible Advent / Sword Black seulement"
     }
   },
-  "Centos 10": {
-    "speeds": 10,
-    "type": "Road",
-    "rdRear": {
-      "partNumber": "Compatible Shimano 10v",
-      "type": "Mécanique",
-      "compatibility": "Shimano Road 10-speed (Tiagra 4700)"
+  "Acolyte (1x8)": {
+    "speeds": 8,
+    "category": "VTT",
+    "cassette": {
+      "partNumber": "CS-H083",
+      "options": [
+        "11-38",
+        "11-42",
+        "12-42",
+        "12-46"
+      ],
+      "speeds": "8v",
+      "weight": "421g (11-38) / 505g (11-42) / 576g (12-46)",
+      "technology": "HG",
+      "freehubType": "HG"
     },
-    "rdFront": {
-      "partNumber": "Compatible Shimano 10v",
+    "rdRear": {
+      "partNumber": "RD-M5185M-B (clutch) / RD-M5180M-B",
+      "weight": "387g / 311g",
+      "cageLength": "Medium",
+      "maxCassette": "46t",
+      "capacity": {
+        "max": "41T",
+        "maxCassette": "46t",
+        "minCassette": "11t"
+      },
       "type": "Mécanique",
-      "compatibility": "Shimano Road 10-speed"
+      "clutch": true,
+      "note": "Super short: RD-M5185S / RD-M5180S (max 38t, capacité 27T)"
     },
     "shifters": {
-      "right": {
-        "partNumber": "SB-R402K",
-        "type": "Integrated Drop Bar",
-        "routing": "External cable",
-        "reach": "Standard/Short",
-        "compatibility": "Shimano Road 10-speed 4600",
-        "weight": "~380g"
-      },
-      "left": {
-        "partNumber": "SB-R403K (3x) / SB-R402K (2x)",
-        "type": "Integrated Drop Bar",
-        "weight": "~380g"
-      }
-    },
-    "cassette": {
-      "partNumber": "CS-H100",
-      "speeds": 10,
-      "range": "11-28T, 11-32T, 11-34T, 11-36T",
-      "weight": "~280g"
-    },
-    "chain": {
-      "partNumber": "Compatible Shimano 10v",
-      "speeds": 10,
-      "weight": "~270g"
-    },
-    "brakes": null,
-    "bottomBracket": null
+      "partNumber": "SL-M6185-R / SL-M6285-R (indicateur)",
+      "type": "Quick Trigger Pro",
+      "speed": "8v",
+      "weight": "122-130g",
+      "note": "Compatible Acolyte seulement"
+    }
   },
   "XLE 11": {
     "speeds": 11,
-    "type": "MTB",
-    "rdRear": {
-      "partNumber": "RD-M665M",
-      "type": "Mécanique",
-      "capacity": "41T",
-      "maxCog": "40-46T",
-      "cage": "Medium",
-      "clutch": true,
-      "weight": "379g"
-    },
-    "rdFront": null,
-    "shifters": {
-      "right": {
-        "partNumber": "SL-M851-R",
-        "type": "Xpress Plus",
-        "compatibility": "Shimano Mountain 11-speed",
-        "weight": "112g"
-      },
-      "left": {
-        "partNumber": "SL-M851-2 (2x)",
-        "type": "Xpress Plus",
-        "weight": "225g"
-      }
-    },
+    "category": "VTT",
     "cassette": {
-      "partNumber": "CS-H113",
-      "speeds": 11,
-      "range": "11-40T, 11-42T, 11-46T",
-      "teeth": "11-13-15-18-21-24-28-32-36-40-46",
-      "weight": "686g (11-46T)"
+      "partNumber": "CS-H113 / CS-G113 / CS-EH113",
+      "options": [
+        "11-40",
+        "11-42",
+        "11-46"
+      ],
+      "speeds": "11v",
+      "weight": "686g (H113 11-46) / 499g (G113 11-46)",
+      "technology": "HG",
+      "freehubType": "HG"
     },
-    "chain": {
-      "partNumber": "Compatible Shimano 11v",
-      "speeds": 11,
-      "weight": "~250g"
+    "rdRear": {
+      "partNumber": "RD-M665M (clutch) / RD-M665L",
+      "weight": "379g / 380g",
+      "cageLength": "Medium / Long",
+      "maxCassette": "46t",
+      "capacity": {
+        "max": "41T (M) / 47T (L)",
+        "maxCassette": "46t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "clutch": true,
+      "note": "Compatible Shimano VTT 10/11v"
     },
-    "brakes": null,
-    "bottomBracket": null
+    "shifters": {
+      "partNumber": "SL-M851-R / SL-M851-2",
+      "type": "Xpress Plus",
+      "speed": "11v",
+      "weight": "112g (droite) / 225g (paire)",
+      "note": "Compatible Shimano VTT 11v"
+    }
   },
   "XLE 10": {
     "speeds": 10,
-    "type": "MTB",
-    "rdRear": {
-      "partNumber": "RD-M665M",
-      "type": "Mécanique",
-      "capacity": "41T",
-      "maxCog": "40-46T",
-      "cage": "Medium",
-      "clutch": true,
-      "weight": "373g"
-    },
-    "rdFront": null,
-    "shifters": {
-      "right": {
-        "partNumber": "SL-M850-R",
-        "type": "Xpress Plus",
-        "compatibility": "Shimano Mountain 10-speed",
-        "weight": "112g"
-      },
-      "left": {
-        "partNumber": "SL-M850-2 (2x) / SL-M850-3 (3x)",
-        "type": "Xpress Plus",
-        "weight": "225g (2x)"
-      }
-    },
+    "category": "VTT",
     "cassette": {
-      "partNumber": "CS-H103",
-      "speeds": 10,
-      "range": "11-40T, 11-42T",
-      "weight": "~600g"
+      "partNumber": "CS-H100 / CS-G100 / CS-H103",
+      "options": [
+        "11-32",
+        "11-34",
+        "11-36",
+        "11-40",
+        "11-42"
+      ],
+      "speeds": "10v",
+      "weight": "351g (11-32) / 446g (11-36) / 595g (H103 11-40)",
+      "technology": "HG",
+      "freehubType": "HG"
     },
-    "chain": {
-      "partNumber": "Compatible Shimano 10v",
-      "speeds": 10,
-      "weight": "~270g"
-    },
-    "brakes": null,
-    "bottomBracket": null
-  },
-  "Acolyte": {
-    "speeds": 8,
-    "type": "MTB",
     "rdRear": {
-      "partNumber": "RD-M36S",
-      "type": "Mécanique",
-      "cage": "Short",
-      "weight": "~290g"
-    },
-    "rdFront": null,
-    "shifters": {
-      "right": {
-        "partNumber": "SL-M6180-R",
-        "type": "Quick Trigger",
-        "compatibility": "8-speed",
-        "weight": "~120g"
+      "partNumber": "RD-M665M / RD-M66M / RD-M62L / RD-M61L",
+      "weight": "373g / 301g / 285g / 281g",
+      "cageLength": "Medium / Long",
+      "maxCassette": "46t",
+      "capacity": {
+        "max": "41T à 47T",
+        "maxCassette": "46t",
+        "minCassette": "11t"
       },
-      "left": null
-    },
-    "cassette": {
-      "partNumber": "CS-H081",
-      "speeds": 8,
-      "range": "11-28T, 11-32T, 11-34T",
-      "weight": "~300g"
-    },
-    "chain": {
-      "partNumber": "Compatible Shimano 8v",
-      "speeds": 8,
-      "weight": "~290g"
-    },
-    "brakes": null,
-    "bottomBracket": null
-  },
-  "R10": {
-    "speeds": 10,
-    "type": "Road",
-    "rdRear": {
-      "partNumber": "Compatible Shimano 10v",
       "type": "Mécanique",
-      "compatibility": "Shimano Road 10-speed (Tiagra 4700)"
-    },
-    "rdFront": {
-      "partNumber": "Compatible Shimano 10v",
-      "type": "Mécanique"
+      "note": "Compatible Shimano VTT 10v"
     },
     "shifters": {
-      "right": {
-        "partNumber": "SB-R402K",
-        "type": "Integrated Drop Bar",
-        "routing": "External cable",
-        "reach": "Standard/Short",
-        "weight": "~380g"
-      },
-      "left": {
-        "partNumber": "SB-R402K (2x) / SB-R403K (3x)",
-        "type": "Integrated Drop Bar",
-        "weight": "~380g"
-      }
-    },
-    "cassette": {
-      "partNumber": "CS-H100",
-      "speeds": 10,
-      "range": "11-25T, 11-28T, 11-32T, 11-34T, 11-36T",
-      "weight": "~280g"
-    },
-    "chain": {
-      "partNumber": "Compatible Shimano 10v",
-      "speeds": 10,
-      "weight": "~270g"
-    },
-    "brakes": null,
-    "bottomBracket": null
+      "partNumber": "SL-M850-R / SL-M850-2 / SL-M850-3",
+      "type": "Xpress Plus",
+      "speed": "10v",
+      "weight": "112g (droite) / 225g (paire)"
+    }
   },
-  "R9": {
+  "Marvo LT (9v)": {
     "speeds": 9,
-    "type": "Road",
-    "rdRear": {
-      "partNumber": "Compatible Shimano 9v",
-      "type": "Mécanique"
-    },
-    "rdFront": {
-      "partNumber": "Compatible Shimano 9v",
-      "type": "Mécanique"
-    },
-    "shifters": {
-      "right": {
-        "partNumber": "SB-R492",
-        "type": "Integrated Drop Bar",
-        "routing": "External cable",
-        "reach": "Standard/Short",
-        "weight": "~380g"
-      },
-      "left": {
-        "partNumber": "SB-R492 (2x) / SB-R493 (3x)",
-        "type": "Integrated Drop Bar",
-        "weight": "~380g"
-      }
-    },
+    "category": "VTT",
     "cassette": {
       "partNumber": "CS-H092",
-      "speeds": 9,
-      "range": "11-25T, 11-28T, 11-32T, 11-34T, 11-36T",
-      "weight": "~300g"
+      "options": [
+        "11-32",
+        "11-34",
+        "11-36"
+      ],
+      "speeds": "9v",
+      "weight": "337g (11-32) / 442g (11-36)",
+      "technology": "HG",
+      "freehubType": "HG"
     },
-    "chain": {
-      "partNumber": "Compatible Shimano 9v",
-      "speeds": 9,
-      "weight": "~275g"
-    },
-    "brakes": null,
-    "bottomBracket": null
-  },
-  "R8": {
-    "speeds": 8,
-    "type": "Road",
     "rdRear": {
-      "partNumber": "Compatible Shimano 8v",
-      "type": "Mécanique"
+      "partNumber": "RD-M46L / RD-M46S",
+      "weight": "317g / 307g",
+      "cageLength": "Long / Short",
+      "maxCassette": "36t",
+      "capacity": {
+        "max": "45T (L) / 39T (S)",
+        "maxCassette": "36t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "note": "Compatible Shimano VTT 9v"
     },
     "rdFront": {
-      "partNumber": "Compatible Shimano 8v",
+      "partNumber": "FD-M462B (2x) / FD-M43 (3x)",
+      "weight": "154g / 150g",
+      "mounting": "Collier 34.9mm, dual pull",
+      "capacity": "14T (2x) / 22T (3x)",
       "type": "Mécanique"
     },
     "shifters": {
-      "right": {
-        "partNumber": "SB-R482",
-        "type": "Integrated Drop Bar",
-        "routing": "External cable",
-        "reach": "Standard/Short",
-        "weight": "~380g"
+      "partNumber": "SL-M859 / SL-M759 (indicateur)",
+      "type": "Xpress Plus",
+      "speed": "9v",
+      "weight": "225g / 271g (paire)"
+    }
+  },
+  "Mezzo (7/8/9v)": {
+    "speeds": 8,
+    "category": "VTT",
+    "cassette": {
+      "partNumber": "CS-H082 / CS-H081",
+      "options": [
+        "11-32",
+        "11-34",
+        "12-32"
+      ],
+      "speeds": "8v",
+      "weight": "318g (11-32) / 344g (11-34)",
+      "technology": "HG",
+      "freehubType": "HG"
+    },
+    "rdRear": {
+      "partNumber": "RD-M36L / RD-M36S",
+      "weight": "306g / 293g",
+      "cageLength": "Long / Short",
+      "maxCassette": "36t",
+      "capacity": {
+        "max": "45T (L) / 39T (S)",
+        "maxCassette": "36t",
+        "minCassette": "11t"
       },
-      "left": {
-        "partNumber": "SB-R482 (2x) / SB-R483 (3x)",
-        "type": "Integrated Drop Bar",
-        "weight": "~380g"
-      }
+      "type": "Mécanique",
+      "note": "Compatible Shimano VTT 8/9v"
+    },
+    "rdFront": {
+      "partNumber": "FD-T382 / FD-M382B / FD-M282",
+      "weight": "141-170g",
+      "mounting": "Collier 34.9mm, dual pull",
+      "capacity": "10-16T",
+      "chainrings": "2x8",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "TS39-8R / TS39-9R",
+      "type": "Thumb-Tap",
+      "speed": "8v / 9v",
+      "weight": "145g"
+    }
+  },
+  "Sword (2x10 / 1x10)": {
+    "speeds": 10,
+    "category": "Gravel",
+    "crank": {
+      "partNumber": "FC-G7000",
+      "chainrings": [
+        "40T",
+        "42T",
+        "46-29",
+        "48-31"
+      ],
+      "bcd": "110 asym. (1x) / 110/80 asym. (2x)",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "weight": "795-815g (1x) / 930-960g (2x)",
+      "compatibility": "Axe 24mm, ligne de chaîne 50mm (1x) / 47mm (2x)"
     },
     "cassette": {
-      "partNumber": "CS-H081",
-      "speeds": 8,
-      "range": "11-28T, 11-32T, 11-34T",
-      "weight": "~280g"
+      "partNumber": "CS-H104 / CS-G104 / CS-G105 / CS-H105",
+      "options": [
+        "11-38",
+        "11-48"
+      ],
+      "speeds": "10v",
+      "weight": "336g (G105 11-38) / 453g (H105 11-38) / 662g (H104 11-48)",
+      "technology": "HG",
+      "freehubType": "HG"
     },
-    "chain": {
-      "partNumber": "Compatible Shimano 8v",
-      "speeds": 8,
-      "weight": "~290g"
+    "rdRear": {
+      "partNumber": "RD-G7005M (1x) / RD-G7025L (2x)",
+      "weight": "308g / 329g",
+      "cageLength": "Medium / Long",
+      "maxCassette": "48t (1x) / 38t (2x)",
+      "capacity": {
+        "max": "37T (1x) / 45T (2x)",
+        "maxCassette": "48t (1x) / 38t (2x)",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "clutch": true
     },
-    "brakes": null,
-    "bottomBracket": null
+    "rdFront": {
+      "partNumber": "FD-G7020-F / FD-G7020-B",
+      "weight": "108g / 131g",
+      "mounting": "Braze-on / Collier",
+      "capacity": "17T",
+      "chainrings": "2x10 (ligne 47mm, max 46-52T)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SB-G7000-R-B / SB-G7020-2L-B",
+      "type": "Drop bar, reach ajustable",
+      "speed": "10v",
+      "weight": "256g (droite) / 252g (gauche)",
+      "note": "Levier frein seul gauche: SB-G7000-L (176g)"
+    }
+  },
+  "Sword Black (2x9 / 1x9)": {
+    "speeds": 9,
+    "category": "Gravel",
+    "crank": {
+      "partNumber": "FC-G7900",
+      "chainrings": [
+        "40T",
+        "42T",
+        "46-29",
+        "48-31"
+      ],
+      "bcd": "110 asym. (1x) / 110/80 asym. (2x)",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "weight": "705-715g (1x) / 845-870g (2x)",
+      "compatibility": "Carré JIS, boîtier 68x113mm"
+    },
+    "cassette": {
+      "partNumber": "CS-H093 / CS-H093A",
+      "options": [
+        "11-38",
+        "11-42",
+        "11-46"
+      ],
+      "speeds": "9v",
+      "weight": "488g (11-38) / 530g (11-42) / 588g (11-46)",
+      "technology": "HG",
+      "freehubType": "HG"
+    },
+    "bb": {
+      "partNumber": "Carré JIS 68x113mm",
+      "standard": "BSA 68mm",
+      "axle": "Carré JIS"
+    },
+    "rdRear": {
+      "partNumber": "RD-G7900M (1x) / RD-G7920L (2x)",
+      "weight": "344g / 348g",
+      "cageLength": "Medium / Long",
+      "maxCassette": "48t (1x) / 38t (2x)",
+      "capacity": {
+        "max": "37T (1x) / 45T (2x)",
+        "maxCassette": "48t (1x) / 38t (2x)",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "rdFront": {
+      "partNumber": "FD-G7920-F / FD-G7920-B",
+      "weight": "110g / 131g",
+      "mounting": "Braze-on / Collier",
+      "capacity": "17T",
+      "chainrings": "2x9 (ligne 47mm, max 46-52T)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SB-G7900-R / SB-G7920-2L",
+      "type": "Drop bar",
+      "speed": "9v",
+      "weight": "282g (droite) / 280g (gauche)",
+      "note": "Levier frein seul gauche: SB-G7900-L (206g). Compatible Sword / Advent"
+    }
+  },
+  "Centos 11 (route 2x11)": {
+    "speeds": 11,
+    "category": "Route",
+    "cassette": {
+      "partNumber": "CS-H110 / CS-G110",
+      "options": [
+        "11-25",
+        "11-28",
+        "11-32",
+        "11-34"
+      ],
+      "speeds": "11v",
+      "weight": "264g (G110 11-25) / 403g (H110 11-34)",
+      "technology": "HG",
+      "freehubType": "HG (route 11v)"
+    },
+    "rdRear": {
+      "partNumber": "RD-R58S",
+      "weight": "194g",
+      "cageLength": "Short",
+      "maxCassette": "30t",
+      "capacity": {
+        "max": "35T",
+        "maxCassette": "30t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "note": "Compatible Shimano route 11v"
+    },
+    "rdFront": {
+      "partNumber": "FD-R58-F-BK / FD-R58-B-BK",
+      "weight": "95g / 119g",
+      "mounting": "Braze-on / Collier",
+      "capacity": "16T",
+      "chainrings": "2x11 (max 46-52T)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SB-R512B-R / SB-R512B-L",
+      "type": "Drop bar, câbles internes, reach ajustable",
+      "speed": "11v",
+      "weight": "248g / 246g"
+    }
+  },
+  "Centos 10 (Tiagra 4700)": {
+    "speeds": 10,
+    "category": "Route",
+    "cassette": {
+      "partNumber": "CS-G100",
+      "options": [
+        "11-25",
+        "11-28"
+      ],
+      "speeds": "10v",
+      "weight": "239g (11-25) / 225g (11-28)",
+      "technology": "HG",
+      "freehubType": "HG"
+    },
+    "rdRear": {
+      "partNumber": "RD-R55S",
+      "weight": "194g",
+      "cageLength": "Short",
+      "maxCassette": "30t",
+      "capacity": {
+        "max": "35T",
+        "maxCassette": "30t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "note": "Compatible Shimano Tiagra 4700"
+    },
+    "rdFront": {
+      "partNumber": "FD-R552-F / FD-R552-B",
+      "weight": "96g / 119g",
+      "mounting": "Braze-on / Collier",
+      "capacity": "16T",
+      "chainrings": "2x10 (max 46-52T)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SB-R502B-R / SB-R502B-L",
+      "type": "Drop bar, câbles internes, reach ajustable",
+      "speed": "10v",
+      "weight": "248g / 246g"
+    }
+  },
+  "R10 (Shimano 4600)": {
+    "speeds": 10,
+    "category": "Route",
+    "cassette": {
+      "partNumber": "CS-H100",
+      "options": [
+        "11-25",
+        "11-28",
+        "11-32",
+        "11-34"
+      ],
+      "speeds": "10v",
+      "weight": "274g (11-25) / 377g (11-34)",
+      "technology": "HG",
+      "freehubType": "HG"
+    },
+    "rdRear": {
+      "partNumber": "RD-R47S-BK / RD-R47L-BK / RD-R51M-BK",
+      "weight": "218g / 226g / 220g",
+      "cageLength": "Short / Long / Medium",
+      "maxCassette": "28t (S, L) / 34t (M)",
+      "capacity": {
+        "max": "35T à 39T",
+        "maxCassette": "28t (S, L) / 34t (M)",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "note": "Compatible Shimano route 4600"
+    },
+    "rdFront": {
+      "partNumber": "FD-R712 (2x) / FD-R730, FD-R732 (3x)",
+      "weight": "96-144g",
+      "mounting": "Braze-on / Collier",
+      "capacity": "16T (2x) / 20-22T (3x)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SB-R402K-R / SB-R402K-L / SB-R403K-L (triple)",
+      "type": "Drop bar, câbles externes",
+      "speed": "10v",
+      "weight": "230g / 226g",
+      "note": "Versions reach court: SB-R402K(S)"
+    }
+  },
+  "R9 (route 9v)": {
+    "speeds": 9,
+    "category": "Route",
+    "cassette": {
+      "partNumber": "CS-H092",
+      "options": [
+        "11-25",
+        "11-28",
+        "11-32",
+        "11-34",
+        "12-25"
+      ],
+      "speeds": "9v",
+      "weight": "273g (11-25) / 363g (11-34)",
+      "technology": "HG",
+      "freehubType": "HG"
+    },
+    "rdRear": {
+      "partNumber": "RD-R42S-BK / RD-R42L-BK / RD-R43M",
+      "weight": "265g / 288g / 291g",
+      "cageLength": "Short / Long / Medium",
+      "maxCassette": "28t (S, L) / 34t (M)",
+      "capacity": {
+        "max": "33T à 39T",
+        "maxCassette": "28t (S, L) / 34t (M)",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "rdFront": {
+      "partNumber": "FD-R352 (2x) / FD-R353 (3x)",
+      "weight": "100-140g",
+      "mounting": "Braze-on / Collier",
+      "capacity": "16T (2x) / 20T (3x)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SB-R490-R / SB-R492-L / SB-R493-L (triple)",
+      "type": "Drop bar, câbles externes",
+      "speed": "9v",
+      "weight": "230g / 226g"
+    }
+  },
+  "R8 (route 8v)": {
+    "speeds": 8,
+    "category": "Route",
+    "cassette": {
+      "partNumber": "CS-H082 / CS-H081",
+      "options": [
+        "11-28",
+        "11-32",
+        "11-34",
+        "12-25",
+        "12-28",
+        "12-32"
+      ],
+      "speeds": "8v",
+      "weight": "270g (11-28) / 344g (11-34)",
+      "technology": "HG",
+      "freehubType": "HG"
+    },
+    "rdRear": {
+      "partNumber": "RD-R32S / RD-R32L",
+      "weight": "266g / 290g",
+      "cageLength": "Short / Long",
+      "maxCassette": "28t",
+      "capacity": {
+        "max": "33T (S) / 39T (L)",
+        "maxCassette": "28t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique"
+    },
+    "rdFront": {
+      "partNumber": "FD-R252 (2x) / FD-R253 (3x)",
+      "weight": "100-141g",
+      "mounting": "Braze-on / Collier",
+      "capacity": "16T (2x) / 20T (3x)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "SB-R480-R / SB-R482-L / SB-R483-L (triple)",
+      "type": "Drop bar, câbles externes",
+      "speed": "8v",
+      "weight": "230g / 226g"
+    }
   }
 }
