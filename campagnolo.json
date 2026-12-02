@@ -251,5 +251,374 @@
       "mounting": "Flat mount",
       "rotor": "140/160mm"
     }
+  },
+  "Super Record 12 (mécanique)": {
+    "speeds": 12,
+    "category": "Route",
+    "crank": {
+      "partNumber": "Super Record Ultra-Torque",
+      "chainrings": [
+        "53-39",
+        "52-36",
+        "50-34"
+      ],
+      "bcd": "145mm (4 bras)",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "12v",
+      "axleType": "Ultra-Torque"
+    },
+    "cassette": {
+      "partNumber": "Super Record 12",
+      "options": [
+        "11-29",
+        "11-32",
+        "11-34"
+      ],
+      "speeds": "12v",
+      "weight": "env. 266g",
+      "technology": "11-29: 11-12-13-14-15-16-17-19-21-23-26-29",
+      "freehubType": "Campagnolo FW (même largeur que 11v)",
+      "note": "11-34: dérailleur 2020+ requis (étiquette FG, cage marquée 29-34). Les dérailleurs 2019 et avant touchent le pignon de 34"
+    },
+    "chain": {
+      "partNumber": "Super Record 12",
+      "technology": "Chaîne 12v Campagnolo (plus étroite que la 11v)"
+    },
+    "rdRear": {
+      "partNumber": "Super Record 12",
+      "cageLength": "Medium (72,5mm), galets 12 dents, 3D Embrace",
+      "maxCassette": "34t (modèle 2020+) / 32t (avant 2020)",
+      "capacity": {
+        "maxCassette": "34t (modèle 2020+) / 32t (avant 2020)",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "note": "Cage avec carbone"
+    },
+    "rdFront": {
+      "partNumber": "Super Record 12",
+      "mounting": "Braze-on",
+      "chainrings": "2x (double)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "Super Record Ergopower Ultra-Shift",
+      "type": "Ergopower mécanique, bouton pouce",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "Super Record (jante) / Super Record DB",
+      "type": "Étrier double pivot ou hydraulique à disque",
+      "mounting": "Standard / Direct mount / Flat mount",
+      "rotor": "AFS 140/160mm (DB)"
+    }
+  },
+  "Record 12 (mécanique)": {
+    "speeds": 12,
+    "category": "Route",
+    "crank": {
+      "partNumber": "Record Ultra-Torque",
+      "chainrings": [
+        "53-39",
+        "52-36",
+        "50-34"
+      ],
+      "bcd": "145mm (4 bras)",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "12v",
+      "axleType": "Ultra-Torque"
+    },
+    "cassette": {
+      "partNumber": "Record 12",
+      "options": [
+        "11-29",
+        "11-32",
+        "11-34"
+      ],
+      "speeds": "12v",
+      "weight": "env. 266g",
+      "technology": "11-32: 11-12-13-14-15-16-17-19-22-25-28-32",
+      "freehubType": "Campagnolo FW (même largeur que 11v)",
+      "note": "11-34: dérailleur 2020+ requis (étiquette FG, cage marquée 29-34). Les dérailleurs 2019 et avant touchent le pignon de 34"
+    },
+    "chain": {
+      "partNumber": "Record 12",
+      "technology": "Chaîne 12v Campagnolo (plus étroite que la 11v)"
+    },
+    "rdRear": {
+      "partNumber": "Record 12",
+      "cageLength": "Medium (72,5mm), galets 12 dents, 3D Embrace",
+      "maxCassette": "34t (modèle 2020+) / 32t (avant 2020)",
+      "capacity": {
+        "maxCassette": "34t (modèle 2020+) / 32t (avant 2020)",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "note": "Corps technopolymère, cage alu"
+    },
+    "rdFront": {
+      "partNumber": "Record 12",
+      "mounting": "Braze-on",
+      "chainrings": "2x (double)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "Record Ergopower Ultra-Shift",
+      "type": "Ergopower mécanique, bouton pouce",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "Record (jante) / Record DB",
+      "type": "Étrier double pivot ou hydraulique à disque",
+      "mounting": "Standard / Direct mount / Flat mount",
+      "rotor": "AFS 140/160mm (DB)"
+    }
+  },
+  "Chorus 12 (mécanique)": {
+    "speeds": 12,
+    "category": "Route / Gravel",
+    "crank": {
+      "partNumber": "Chorus Ultra-Torque",
+      "chainrings": [
+        "52-36",
+        "50-34",
+        "48-32"
+      ],
+      "bcd": "123mm (plateaux spécifiques Chorus)",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "weight": "728g (172.5mm, 48-32)",
+      "compatibility": "12v",
+      "note": "Le petit plateau se fixe sur le grand: plateaux non interchangeables avec Record / Super Record"
+    },
+    "cassette": {
+      "partNumber": "Chorus 12",
+      "options": [
+        "11-29",
+        "11-32",
+        "11-34"
+      ],
+      "speeds": "12v",
+      "weight": "310g (11-29)",
+      "technology": "11-29: 11-12-13-14-15-16-17-19-21-23-26-29",
+      "freehubType": "Campagnolo FW (même largeur que 11v)"
+    },
+    "chain": {
+      "partNumber": "Chorus 12",
+      "links": "114",
+      "technology": "Chaîne 12v Campagnolo (plus étroite que la 11v)"
+    },
+    "rdRear": {
+      "partNumber": "Chorus 12",
+      "cageLength": "Medium, galets 12 dents, 3D Embrace",
+      "maxCassette": "34t",
+      "capacity": {
+        "maxCassette": "34t",
+        "minCassette": "11t"
+      },
+      "type": "Mécanique",
+      "note": "Un seul dérailleur pour 11-29, 11-32 et 11-34"
+    },
+    "rdFront": {
+      "partNumber": "Chorus 12",
+      "weight": "94g",
+      "mounting": "Braze-on",
+      "chainrings": "2x (double)",
+      "type": "Mécanique"
+    },
+    "shifters": {
+      "partNumber": "Chorus Ergopower Ultra-Shift",
+      "type": "Ergopower mécanique: monte jusqu'à 3 pignons, descend jusqu'à 5",
+      "speed": "12v",
+      "weight": "362g"
+    },
+    "brakes": {
+      "partNumber": "Chorus Skeleton (jante) / Chorus DB",
+      "type": "Étrier double pivot ou hydraulique à disque",
+      "mounting": "Standard / Direct mount / Flat mount",
+      "rotor": "160mm (DB)"
+    }
+  },
+  "Super Record EPS 12 (filaire)": {
+    "speeds": 12,
+    "category": "Route",
+    "crank": {
+      "partNumber": "Super Record Ultra-Torque",
+      "chainrings": [
+        "53-39",
+        "52-36",
+        "50-34"
+      ],
+      "bcd": "145mm (4 bras)",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "12v"
+    },
+    "cassette": {
+      "partNumber": "Super Record 12",
+      "options": [
+        "11-29",
+        "11-32"
+      ],
+      "speeds": "12v",
+      "freehubType": "Campagnolo FW (même largeur que 11v)"
+    },
+    "chain": {
+      "partNumber": "Super Record 12",
+      "technology": "Chaîne 12v Campagnolo (plus étroite que la 11v)"
+    },
+    "rdRear": {
+      "partNumber": "Super Record EPS 12",
+      "cageLength": "Medium (72,5mm), galets 12 dents",
+      "maxCassette": "32t",
+      "capacity": {
+        "maxCassette": "32t",
+        "minCassette": "11t"
+      },
+      "type": "Électronique filaire EPS",
+      "note": "Câblage interne seulement. Réglages via app MyCampy"
+    },
+    "rdFront": {
+      "partNumber": "Super Record EPS 12",
+      "mounting": "Braze-on",
+      "chainrings": "2x (double)",
+      "type": "Électronique filaire EPS"
+    },
+    "shifters": {
+      "partNumber": "Super Record EPS Ergopower",
+      "type": "Électronique filaire, bouton MODE",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "Super Record (jante) / DB",
+      "type": "Étrier double pivot ou hydraulique à disque"
+    }
+  },
+  "Super Record Wireless (12v, 2023)": {
+    "speeds": 12,
+    "category": "Route",
+    "crank": {
+      "partNumber": "Super Record Wireless (carbone creux)",
+      "chainrings": [
+        "50-34",
+        "48-32",
+        "45-29"
+      ],
+      "bcd": "4 bras",
+      "cranklengths": [
+        "165",
+        "170",
+        "172.5",
+        "175"
+      ],
+      "compatibility": "12v, facteur Q 147,5mm"
+    },
+    "cassette": {
+      "partNumber": "Super Record Wireless",
+      "options": [
+        "10-25",
+        "10-27",
+        "10-29"
+      ],
+      "speeds": "12v",
+      "technology": "13-25/27/29 monobloc, 3 premiers pignons séparés",
+      "freehubType": "N3W (Campagnolo)"
+    },
+    "bb": {
+      "partNumber": "Ekar Pro-Tech",
+      "standard": "BSA / ITA selon cadre",
+      "axle": "Ultra-Torque"
+    },
+    "chain": {
+      "partNumber": "Super Record 12 (C-Link)",
+      "technology": "Chaîne 12v Campagnolo (plus étroite que la 11v), premier maillon rapide C-Link"
+    },
+    "rdRear": {
+      "partNumber": "Super Record Wireless",
+      "weight": "296g (avec batterie, mesuré)",
+      "cageLength": "Unique (toutes cassettes)",
+      "maxCassette": "29t",
+      "capacity": {
+        "maxCassette": "29t",
+        "minCassette": "10t"
+      },
+      "type": "Électronique sans fil"
+    },
+    "rdFront": {
+      "partNumber": "Super Record Wireless",
+      "weight": "159g (avec batterie, mesuré)",
+      "mounting": "Braze-on",
+      "chainrings": "2x (double)",
+      "type": "Électronique sans fil"
+    },
+    "shifters": {
+      "partNumber": "Super Record Wireless Ergopower",
+      "type": "Shift-brake sans fil (sans bouton pouce)",
+      "speed": "12v"
+    },
+    "brakes": {
+      "partNumber": "Super Record Wireless",
+      "type": "Hydraulique à disque seulement",
+      "mounting": "Flat mount",
+      "rotor": "AFS 140/160mm"
+    }
+  },
+  "Super Record S Wireless (12v)": {
+    "speeds": 12,
+    "category": "Route",
+    "cassette": {
+      "partNumber": "Super Record S Wireless",
+      "options": [
+        "10-27",
+        "10-29",
+        "11-32"
+      ],
+      "speeds": "12v",
+      "freehubType": "N3W (Campagnolo)",
+      "note": "Pas de 10-25 sur ce groupe"
+    },
+    "rdRear": {
+      "partNumber": "Super Record S Wireless",
+      "cageLength": "Unique",
+      "maxCassette": "32t",
+      "capacity": {
+        "maxCassette": "32t",
+        "minCassette": "10t"
+      },
+      "type": "Électronique sans fil"
+    },
+    "shifters": {
+      "partNumber": "Super Record S Wireless Ergopower",
+      "type": "Shift-brake sans fil",
+      "speed": "12v"
+    },
+    "crank": {
+      "partNumber": "Super Record S Wireless",
+      "chainrings": [
+        "50-34",
+        "48-32",
+        "45-29"
+      ],
+      "bcd": "4 bras",
+      "compatibility": "12v, compatible capteur HPPM"
+    }
   }
 }
