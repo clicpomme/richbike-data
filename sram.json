@@ -148,7 +148,6 @@
       "rotor": "160mm Paceline"
     }
   },
-<<<<<<< HEAD
   "RED XPLR AXS E1 (13v)": {
     "speeds": 13,
     "category": "Gravel",
@@ -191,8 +190,6 @@
       "pads": "SRAM organique / métal"
     }
   },
-=======
->>>>>>> 1bc1a19924275357468cd1897d099f69b75d9cf2
   "Force XPLR AXS E1 (13v)": {
     "speeds": 13,
     "category": "Gravel",
@@ -202,13 +199,14 @@
         "10-46"
       ],
       "speeds": "13v",
-      "weight": "348g (mesuré)",
-      "technology": "X-Dome 13v",
-      "freehubType": "XDR"
+      "weight": "346g",
+      "technology": "10-11-12-13-15-17-19-21-24-28-32-38-46 (460%)",
+      "freehubType": "XDR",
+      "note": "1x seulement, dérailleur XPLR 13v requis. Chaînes Flattop route D1/E1 compatibles"
     },
     "chain": {
       "partNumber": "Force E1 Flattop",
-      "technology": "Flattop, compatible 13v XPLR"
+      "technology": "Flattop route E1"
     },
     "rdRear": {
       "partNumber": "RD-FRC-1E-E1 (Force XPLR AXS E1)",
@@ -240,13 +238,19 @@
     "speeds": 13,
     "category": "Gravel",
     "cassette": {
-      "partNumber": "XG-1371 XPLR",
+      "partNumber": "XG-1351 XPLR E1",
       "options": [
         "10-46"
       ],
       "speeds": "13v",
-      "technology": "13v XPLR",
-      "freehubType": "XDR"
+      "weight": "383g",
+      "technology": "10-11-12-13-15-17-19-21-24-28-32-38-46 (460%), finition nickel chrome",
+      "freehubType": "XDR",
+      "note": "1x seulement, dérailleur XPLR 13v requis. Chaînes Flattop route D1/E1 compatibles"
+    },
+    "chain": {
+      "partNumber": "Rival E1 Flattop",
+      "technology": "Flattop route E1"
     },
     "rdRear": {
       "partNumber": "Rival XPLR AXS E1",
