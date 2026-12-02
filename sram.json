@@ -148,51 +148,6 @@
       "rotor": "160mm Paceline"
     }
   },
-<<<<<<< HEAD
-  "RED XPLR AXS E1 (13v)": {
-    "speeds": 13,
-    "category": "Gravel",
-    "cassette": {
-      "partNumber": "XG-1391 (CS-XG-1391-E1)",
-      "options": [
-        "10-46"
-      ],
-      "speeds": "13v",
-      "weight": "288g",
-      "technology": "10-11-12-13-15-17-19-21-24-28-32-38-46 (460%)",
-      "freehubType": "XDR",
-      "note": "1x seulement, dérailleur XPLR 13v requis. Chaînes Flattop route D1/E1 compatibles"
-    },
-    "chain": {
-      "partNumber": "RED E1 Flattop",
-      "technology": "Flattop route E1"
-    },
-    "rdRear": {
-      "partNumber": "RED XPLR AXS E1",
-      "weight": "375g",
-      "cageLength": "Full Mount (UDH requis)",
-      "maxCassette": "46t",
-      "capacity": {
-        "maxCassette": "46t",
-        "minCassette": "10t"
-      },
-      "type": "eTap AXS sans fil",
-      "note": "13v seulement: cassette XPLR 10-46 + chaîne Flattop route. Non rétrocompatible 12v"
-    },
-    "shifters": {
-      "partNumber": "RED AXS E1 HRD",
-      "type": "Shift-brake sans fil",
-      "speed": "13v"
-    },
-    "brakes": {
-      "partNumber": "RED AXS E1 HRD",
-      "type": "Hydraulique à disque",
-      "mounting": "Flat Mount",
-      "pads": "SRAM organique / métal"
-    }
-  },
-=======
->>>>>>> 1bc1a19924275357468cd1897d099f69b75d9cf2
   "Force XPLR AXS E1 (13v)": {
     "speeds": 13,
     "category": "Gravel",
@@ -211,17 +166,14 @@
       "technology": "Flattop, compatible 13v XPLR"
     },
     "rdRear": {
-      "partNumber": "RD-FRC-1E-E1 (Force XPLR AXS E1)",
-      "weight": "418g (fabricant)",
-      "cageLength": "Full Mount (UDH requis)",
+      "partNumber": "Force XPLR AXS E1",
+      "cageLength": "Long",
       "maxCassette": "46t",
       "capacity": {
-        "max": "36T",
         "maxCassette": "46t",
         "minCassette": "10t"
       },
-      "type": "eTap AXS sans fil",
-      "note": "13v seulement: cassette XPLR 10-46 + chaîne Flattop route D1/E1"
+      "type": "eTap AXS sans fil"
     },
     "shifters": {
       "partNumber": "Force AXS E1 HRD",
@@ -250,15 +202,13 @@
     },
     "rdRear": {
       "partNumber": "Rival XPLR AXS E1",
-      "cageLength": "Full Mount (UDH requis)",
+      "cageLength": "Long",
       "maxCassette": "46t",
       "capacity": {
-        "max": "36T",
         "maxCassette": "46t",
         "minCassette": "10t"
       },
-      "type": "eTap AXS sans fil",
-      "note": "13v seulement: cassette XPLR 10-46 + chaîne Flattop route D1/E1"
+      "type": "eTap AXS sans fil"
     },
     "shifters": {
       "partNumber": "Rival AXS E1 HRD",
