@@ -6,7 +6,7 @@ Ce repo contient les données de composants vélo pour l'onglet Spécifications 
 ## 📦 Fichiers
 
 - shimano.json - 59 entrées (groupes route, gravel, VTT, CUES + chaînes seules)
-- sram.json - 40 entrées (AXS E1/D2/D1, XPLR 13v, Eagle Transmission, Eagle, 11v)
+- sram.json - 41 entrées (AXS E1/D2/D1, XPLR 13v, Eagle Transmission, Eagle, 11v)
 - microshift.json - 14 groupes (catalogue 2025)
 - sunrace.json - 24 entrées (groupe MZ, cassettes)
 - kmc.json - 34 chaînes (catalogue 2025-2026)
